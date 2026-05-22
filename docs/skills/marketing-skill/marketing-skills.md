@@ -1,6 +1,6 @@
 ---
 title: "Marketing Skills Division — Agent Skill for Marketing"
-description: "42 marketing agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw, and 6 more coding agents. 7 pods: content, SEO, CRO."
+description: "42 marketing agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw, and 6 more coding agents. 7 pods: content, SEO, CRO."
 ---
 
 # Marketing Skills Division
@@ -8,7 +8,7 @@ description: "42 marketing agent skills and plugins for Claude Code, Codex, Gemi
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `marketing-skills`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/marketing-skills/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/marketing-skills/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

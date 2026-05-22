@@ -1,13 +1,13 @@
 ---
 title: "/cs-partner-tier — Slash Command for AI Coding Agents"
-description: "Partner tier classification (Referral / Reseller / OEM / SI / Strategic) + joint GTM plan + revshare model. NOT technical sale and NOT channel. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Partner tier classification (Referral / Reseller / OEM / SI / Strategic) + joint GTM plan + revshare model. NOT technical sale and NOT channel. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-partner-tier
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-partner-tier.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-partner-tier.md">Source</a></span>
 </div>
 
 

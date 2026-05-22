@@ -49,33 +49,6 @@ Your leverage points are steps 1-3. By the time generation happens, you've eithe
 
 ---
 
-### ChatGPT (with Browsing / Search)
-
-**What it is:** OpenAI's ChatGPT has web browsing capability (via Bing) plus its own live search product. When users ask factual questions or enable browsing, it retrieves and cites web sources.
-
-**How it selects sources:**
-- Uses Bing's index (Microsoft partnership) — Bing crawl and indexing quality matters
-- GPTBot also crawls independently for training data (distinct from search citations)
-- For search-backed answers: pulls several sources, synthesizes, cites inline
-- Prefers authoritative domains — news outlets, Wikipedia, academic sources, established company blogs
-- Content with clear, extractable answers wins over dense narrative
-
-**Citation behavior:**
-- Inline citations in the answer ("according to [Source]")
-- Sources panel at the bottom
-- Not all cited sources get equal weight in the synthesis
-
-**What to prioritize for ChatGPT:**
-1. Ensure Bing has indexed your pages (submit to Bing Webmaster Tools)
-2. Allow `GPTBot` in robots.txt
-3. Structure content with explicit definition and step patterns
-4. Author attribution with credentials helps — include author bylines
-5. Original data and research get preferential citation
-
-**Bing indexing check:** Bing Webmaster Tools → URL Inspection
-
----
-
 ### Perplexity
 
 **What it is:** AI-native search engine built on real-time web retrieval. Every answer cites sources with a numbered reference panel. Among the most transparent about citation.
@@ -127,29 +100,12 @@ Your leverage points are steps 1-3. By the time generation happens, you've eithe
 
 ---
 
-### Google Gemini
-
-**What it is:** Google's AI assistant, separate from Google Search but increasingly integrated. Uses Google's web index.
-
-**How it selects sources:**
-- Full access to Google's index
-- Similar selection criteria to Google AI Overviews but different interface
-- Schema markup influences what Gemini can understand about your content type
-- Prefers content that directly answers conversational queries
-
-**What to prioritize for Gemini:**
-- Same fundamentals as Google AI Overviews (they share the index)
-- Conversational phrasing in your content helps — Gemini handles voice/chat-style queries
-- Allow `Google-Extended` in robots.txt (covers both AI Overviews and Gemini)
-
----
-
 ### Microsoft Copilot
 
 **What it is:** Microsoft's AI assistant integrated into Bing, Windows, Office 365, and Edge. Uses Bing's index.
 
 **How it selects sources:**
-- Bing index (same as ChatGPT browsing)
+- Bing index (same as Bing Search)
 - Integrated into productivity contexts — Office documents, business queries
 - B2B and professional content performs particularly well
 - Bing's relevance signals apply
@@ -167,7 +123,7 @@ Your leverage points are steps 1-3. By the time generation happens, you've eithe
 
 ## Cross-Platform Summary
 
-| Signal | Google AI Overviews | ChatGPT | Perplexity | Claude | Copilot |
+| Signal | Google AI Overviews  | Perplexity | Claude | Copilot |
 |---|---|---|---|---|---|
 | Must rank in traditional search | ✅ Yes | Bing only | No | No | Bing only |
 | Bot to allow | Google-Extended | GPTBot | PerplexityBot | ClaudeBot | (via Bing) |

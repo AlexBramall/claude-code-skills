@@ -1,6 +1,6 @@
 ---
 title: "Chief of Staff — Agent Skill for Executives"
-description: "C-suite orchestration layer. Routes founder questions to the right advisor role(s), triggers multi-role board meetings for complex decisions. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "C-suite orchestration layer. Routes founder questions to the right advisor role(s), triggers multi-role board meetings for complex decisions. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Chief of Staff
@@ -8,7 +8,7 @@ description: "C-suite orchestration layer. Routes founder questions to the right
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `chief-of-staff`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/chief-of-staff/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/chief-of-staff/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

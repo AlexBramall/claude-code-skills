@@ -1,6 +1,6 @@
 ---
 title: "RAG Architect — Agent Skill for Codex & OpenClaw"
-description: "Use when the user asks to design RAG pipelines, optimize retrieval strategies, choose embedding models, implement vector search, or build knowledge. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user asks to design RAG pipelines, optimize retrieval strategies, choose embedding models, implement vector search, or build knowledge. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # RAG Architect
@@ -8,7 +8,7 @@ description: "Use when the user asks to design RAG pipelines, optimize retrieval
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `rag-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/rag-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/rag-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

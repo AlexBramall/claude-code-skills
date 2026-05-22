@@ -1,13 +1,13 @@
 ---
 title: "/cs-syllabus — Slash Command for AI Coding Agents"
-description: "/cs:syllabus <syllabus-file-or-paste> — Generate curated supplementary reading list from any course syllabus. 3-Q grill-me (input format + audience +. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "/cs:syllabus <syllabus-file-or-paste> — Generate curated supplementary reading list from any course syllabus. 3-Q grill-me (input format + audience +. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-syllabus
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/research/syllabus/commands/cs-syllabus.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/research/syllabus/commands/cs-syllabus.md">Source</a></span>
 </div>
 
 
@@ -138,9 +138,9 @@ python ../skills/syllabus/scripts/citation_tracker.py --action close --session N
 
 ## Related
 
-- Agent: [`cs-syllabus`](https://github.com/alirezarezvani/claude-skills/tree/main/research/syllabus/agents/cs-syllabus.md)
-- Skill: [`syllabus`](https://github.com/alirezarezvani/claude-skills/tree/main/research/syllabus/skills/syllabus/SKILL.md)
-- Source spec: [`megaprompts/10-syllabus-megaprompt.md`](https://github.com/alirezarezvani/claude-skills/tree/main/megaprompts/10-syllabus-megaprompt.md)
+- Agent: [`cs-syllabus`](https://github.com/alexbramall/claude-skills/tree/main/research/syllabus/agents/cs-syllabus.md)
+- Skill: [`syllabus`](https://github.com/alexbramall/claude-skills/tree/main/research/syllabus/skills/syllabus/SKILL.md)
+- Source spec: [`megaprompts/10-syllabus-megaprompt.md`](https://github.com/alexbramall/claude-skills/tree/main/megaprompts/10-syllabus-megaprompt.md)
 - Siblings: `/cs:litreview`, `/cs:grants`, `/cs:patent`, `/cs:dossier`, `/cs:pulse`
 
 ---

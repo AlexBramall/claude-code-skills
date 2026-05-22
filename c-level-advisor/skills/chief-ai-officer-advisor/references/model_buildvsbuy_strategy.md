@@ -8,7 +8,7 @@ Pair with `scripts/model_buildvsbuy_calculator.py` for use-case-specific TCO.
 
 ### Path 1: Frontier API (default, 80% of use cases)
 
-**What it is:** Call Claude, GPT, Gemini, or similar via API. Pay per token. No infrastructure.
+**What it is:** Call Claude, GPT, or similar via API. Pay per token. No infrastructure.
 
 **Use when:**
 - Use case is well-served by general capability (chat, summarization, classification, code, writing)
@@ -19,7 +19,7 @@ Pair with `scripts/model_buildvsbuy_calculator.py` for use-case-specific TCO.
 - Team has 0-1 ML engineers
 
 **Why it dominates at startup scale:**
-- Frontier APIs in 2026 are 10–100x more capable than any in-house fine-tune. Model cards show Claude 3.5 Sonnet, GPT-4o, and Gemini 2.5 outperform fine-tuned Llama 3.1 70B on most reasoning benchmarks by 20–40 points.
+- Frontier APIs in 2026 are 10–100x more capable than any in-house fine-tune. Model cards show Claude 3.5 Sonnet and GPT-4o outperform fine-tuned Llama 3.1 70B on most reasoning benchmarks by 20–40 points.
 - Zero infrastructure overhead. No GPUs, no MLOps, no on-call.
 - Pay-as-you-go scales linearly; no capacity planning.
 - Vendor handles security patches, weight updates, alignment improvements.
@@ -125,7 +125,6 @@ This reference is about the strategic choice between API / fine-tune / build, no
 
 - Anthropic, "Model Cards for Claude 3.5 Sonnet, Claude 4 family" — published model performance and capability disclosures
 - OpenAI, "GPT-4 Technical Report" (arXiv:2303.08774, 2023) and subsequent model spec releases
-- Google DeepMind, "Gemini: A Family of Highly Capable Multimodal Models" (2023, updated 2024-2026)
 - Meta AI, "Llama 3.1: Open Foundation and Instruction Models" (2024)
 - Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models" (arXiv:2106.09685, 2021)
 - Ouyang et al., "Training Language Models to Follow Instructions with Human Feedback" (RLHF, 2022)

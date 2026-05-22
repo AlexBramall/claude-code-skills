@@ -1,6 +1,6 @@
 ---
 title: "Founder Development Coach — Agent Skill for Executives"
-description: "Personal leadership development for founders and first-time CEOs. Covers founder archetype identification, delegation frameworks, energy management. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Personal leadership development for founders and first-time CEOs. Covers founder archetype identification, delegation frameworks, energy management. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Founder Development Coach
@@ -8,7 +8,7 @@ description: "Personal leadership development for founders and first-time CEOs. 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `founder-coach`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/founder-coach/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/founder-coach/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

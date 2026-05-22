@@ -8,7 +8,7 @@ This plugin is the **surface layer** on top of the 28 c-level skills already in 
 2. **Slash-command invocation** — `/cs:cfo-review`, `/cs:boardroom`, `/cs:founder-mode`
 3. **Strategic sprint pipeline** — Brief → Boardroom → Decide → Execute → Post-mortem
 4. **Multi-role boardroom** — 6-phase deliberation across all C-roles in one command
-5. **Cross-model consensus** — high-stakes memos reviewed by Claude + Codex/Gemini
+5. **Cross-model consensus** — high-stakes memos reviewed by Claude + Codex
 
 Built to outclass YC Garry Tan's `gstack` by extending the same patterns (slash-first, forcing questions, artifact handoffs) into the **business** domain: real CFO, CMO, CRO, General Counsel, Compliance — not just software-shipping personas.
 
@@ -51,7 +51,7 @@ Existing `cs-ceo-advisor` and `cs-cto-advisor` live in `/agents/c-level/` and in
 **Meta + safety (4)**
 - `/cs:founder-mode` — auto-routes to the right C-role
 - `/cs:onboard` — founder interview, populates `~/.claude/company-context.md`
-- `/cs:cross-eval` — multi-model consensus (Claude + Codex/Gemini, graceful degradation)
+- `/cs:cross-eval` — multi-model consensus (Claude + Codex, graceful degradation)
 - `/cs:freeze` — locks a strategic decision for cooldown period
 
 ## Design Principles

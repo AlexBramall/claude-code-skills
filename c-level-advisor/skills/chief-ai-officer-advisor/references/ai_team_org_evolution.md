@@ -26,7 +26,7 @@ This shifts hiring from role-taxonomy to capability-shipping. AI org grows in re
 
 **Don't hire:** AI engineer, ML engineer, research scientist. They will have nothing to do because the capabilities aren't validated.
 
-**Tooling:** Direct API calls (Anthropic, OpenAI, Gemini); a notebook for prompt iteration; basic eval-by-eyeball.
+**Tooling:** Direct API calls (Anthropic, OpenAI); a notebook for prompt iteration; basic eval-by-eyeball.
 
 **When to move to stage 2:** Specific AI capabilities are in product roadmap with PMF signals AND the founder is spending >30% of week on AI integration work.
 

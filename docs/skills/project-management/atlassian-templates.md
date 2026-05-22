@@ -1,6 +1,6 @@
 ---
 title: "Atlassian Template & Files Creator Expert — Agent Skill for PM"
-description: "Atlassian Template and Files Creator/Modifier expert for creating, modifying, and managing Jira and Confluence templates, blueprints, custom layouts. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Atlassian Template and Files Creator/Modifier expert for creating, modifying, and managing Jira and Confluence templates, blueprints, custom layouts. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Atlassian Template & Files Creator Expert
@@ -8,7 +8,7 @@ description: "Atlassian Template and Files Creator/Modifier expert for creating,
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-clipboard-check-outline: Project Management</span>
 <span class="meta-badge">:material-identifier: `atlassian-templates`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/atlassian-templates/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/project-management/skills/atlassian-templates/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

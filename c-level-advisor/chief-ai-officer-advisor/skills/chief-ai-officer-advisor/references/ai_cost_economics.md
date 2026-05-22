@@ -19,7 +19,7 @@ Per million tokens, USD:
 | Tier | Example models | Input | Output |
 |---|---|---|---|
 | Frontier-premium | Claude Sonnet 4.6, GPT-4o-tier | $3.00 | $15.00 |
-| Frontier-economy | Gemini 2.5 Flash, Claude Haiku 4.5-tier | $1.25 | $5.00 |
+| Frontier-economy | Claude Haiku 4.5-tier | $1.25 | $5.00 |
 | Open-hosted | Llama 3.1 70B / Qwen 2.5 72B via Together, Fireworks, OpenRouter | $0.50 | $1.50 |
 | Open-economy | 8B-13B-class hosted | $0.10 | $0.30 |
 
@@ -136,7 +136,7 @@ If your utilization is 30% instead of 70%, your effective cost per token roughly
 
 ### 4. Long-Context Pricing
 - Many providers charge differently above 100K-200K context
-- 1M-token context (Gemini, Claude) priced higher per token
+- 1M-token context (Claude) priced higher per token
 
 ### 5. Data Residency
 - EU customers may require EU-only inference (Claude EU, Azure OpenAI EU regions, Vertex EU)

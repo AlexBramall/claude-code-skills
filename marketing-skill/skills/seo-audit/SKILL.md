@@ -4,7 +4,7 @@ description: When the user wants to audit, review, or diagnose SEO issues on the
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: marketing
   updated: 2026-03-06
 ---
@@ -111,7 +111,7 @@ Same format as above
 ## Related Skills
 
 - **programmatic-seo** — WHEN: user wants to build SEO pages at scale after the audit identifies keyword gaps. WHEN NOT: don't use for diagnosing existing issues; stay in seo-audit mode.
-- **ai-seo** — WHEN: user wants to optimize for AI answer engines (SGE, Perplexity, ChatGPT) in addition to traditional search. WHEN NOT: don't use for purely technical crawl/indexation issues.
+- **ai-seo** — WHEN: user wants to optimize for AI answer engines (SGE, Perplexity) in addition to traditional search. WHEN NOT: don't use for purely technical crawl/indexation issues.
 - **schema-markup** — WHEN: audit reveals missing structured data opportunities (FAQ, HowTo, Product, Review schemas). WHEN NOT: don't use as a standalone fix when core technical SEO is broken.
 - **site-architecture** — WHEN: audit uncovers poor internal linking, orphan pages, or crawl depth issues that need a structural redesign. WHEN NOT: don't involve when the audit scope is limited to on-page or content issues.
 - **content-strategy** — WHEN: audit reveals thin content, keyword gaps, or lack of topical authority requiring a content plan. WHEN NOT: don't use when the problem is purely technical (robots.txt, redirects, speed).

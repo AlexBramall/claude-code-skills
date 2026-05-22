@@ -1,6 +1,6 @@
 ---
 name: "cs-aeo"
-description: "/cs:aeo — Answer Engine Optimization workflow. Audit content for E-E-A-T + structure signals that drive LLM citation (ChatGPT, Perplexity, Claude, Gemini, Mistral). Optimize content in 3 modes (conservative/balanced/aggressive). Track which LLMs cite which pages via local ledger. Industry-aware thresholds (8 industries with YMYL calibration). Distinct from SEO — refuses to optimize one at expense of the other."
+description: "/cs:aeo — Answer Engine Optimization workflow. Audit content for E-E-A-T + structure signals that drive LLM citation (Perplexity, Claude, Mistral). Optimize content in 3 modes (conservative/balanced/aggressive). Track which LLMs cite which pages via local ledger. Industry-aware thresholds (8 industries with YMYL calibration). Distinct from SEO — refuses to optimize one at expense of the other."
 ---
 
 # /cs:aeo — Answer Engine Optimization
@@ -143,7 +143,7 @@ Content for YMYL topics scoring below threshold is unlikely to be cited regardle
 ## Trigger Phrases
 
 - "AEO audit"
-- "optimize for ChatGPT / Perplexity / Claude / Gemini"
+- "optimize for Perplexity / Claude / Mistral"
 - "get cited by [LLM]"
 - "LLM citation strategy"
 - "answer engine optimization"
@@ -157,7 +157,7 @@ Content for YMYL topics scoring below threshold is unlikely to be cited regardle
 - Agent: [`cs-aeo`](../agents/cs-aeo.md)
 - Skill: [`aeo`](../skills/aeo/SKILL.md)
 - Companion: `/cs:seo-audit` (SEO + AEO often run together)
-- Source: ported from [`alirezarezvani/aeo-box`](https://github.com/alirezarezvani/aeo-box)
+- Source: ported from [`alexbramall/aeo-box`](https://github.com/alexbramall/aeo-box)
 
 ---
 

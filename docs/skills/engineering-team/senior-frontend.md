@@ -1,6 +1,6 @@
 ---
 title: "Senior Frontend — Agent Skill & Codex Plugin"
-description: "Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Senior Frontend
@@ -8,7 +8,7 @@ description: "Frontend development skill for React, Next.js, TypeScript, and Tai
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `senior-frontend`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/senior-frontend/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/senior-frontend/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

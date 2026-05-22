@@ -1,13 +1,13 @@
 ---
 title: "/flag-cleanup — Slash Command for AI Coding Agents"
-description: "Run the quarterly feature-flag cleanup workflow on the current repo. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Run the quarterly feature-flag cleanup workflow on the current repo. Slash command for Claude Code, Codex CLI."
 ---
 
 # /flag-cleanup
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/flag-cleanup.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/flag-cleanup.md">Source</a></span>
 </div>
 
 

@@ -1,6 +1,6 @@
 ---
 title: "cs-commercial-orchestrator — Margin-protective Commercial lead — AI Coding Agent & Codex Skill"
-description: "Margin-protective Commercial lead. Routes per-deal-and-packaging inquiries (pricing / deal / partner / channel / policy / RFP / forecast) to the. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Margin-protective Commercial lead. Routes per-deal-and-packaging inquiries (pricing / deal / partner / channel / policy / RFP / forecast) to the. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # cs-commercial-orchestrator — Margin-protective Commercial lead
@@ -8,7 +8,7 @@ description: "Margin-protective Commercial lead. Routes per-deal-and-packaging i
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Commercial</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/agents/cs-commercial-orchestrator.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/agents/cs-commercial-orchestrator.md">Source</a></span>
 </div>
 
 

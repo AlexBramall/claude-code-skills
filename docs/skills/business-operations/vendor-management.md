@@ -1,6 +1,6 @@
 ---
 title: "Vendor Management — Operational Third-Party Performance — Claude Code Plugin & Agent Skill"
-description: "Use when reviewing, scoring, or auditing third-party SaaS / vendor relationships — running a vendor scorecard, tracking SLA compliance, classifying. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when reviewing, scoring, or auditing third-party SaaS / vendor relationships — running a vendor scorecard, tracking SLA compliance, classifying. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Vendor Management — Operational Third-Party Performance
@@ -8,7 +8,7 @@ description: "Use when reviewing, scoring, or auditing third-party SaaS / vendor
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `vendor-management`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/vendor-management/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/vendor-management/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

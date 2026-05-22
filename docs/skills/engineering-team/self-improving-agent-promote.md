@@ -1,6 +1,6 @@
 ---
 title: "/si:promote — Graduate Learnings to Rules — Agent Skill & Codex Plugin"
-description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /si:promote — Graduate Learnings to Rules
@@ -8,7 +8,7 @@ description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.m
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `promote`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/self-improving-agent/skills/promote/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/self-improving-agent/skills/promote/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

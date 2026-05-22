@@ -1,6 +1,6 @@
 ---
 title: "Schema Markup Implementation — Agent Skill for Marketing"
-description: "When the user wants to implement, audit, or validate structured data (schema markup) on their website. Use when the user mentions 'structured data,'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to implement, audit, or validate structured data (schema markup) on their website. Use when the user mentions 'structured data,'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Schema Markup Implementation
@@ -8,7 +8,7 @@ description: "When the user wants to implement, audit, or validate structured da
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `schema-markup`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/schema-markup/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/schema-markup/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -153,7 +153,7 @@ These are the ones that actually matter — the errors that kill rich results el
 
 This is increasingly the reason to care about schema — not just Google rich results.
 
-AI search systems (Google AI Overviews, Perplexity, ChatGPT Search, Bing Copilot) use structured data to understand content faster and more reliably. When your content has clean schema:
+AI search systems (Google AI Overviews, Perplexity Search, Bing Copilot) use structured data to understand content faster and more reliably. When your content has clean schema:
 
 - **AI systems parse your content type** — they know it's a HowTo vs an opinion piece vs a product listing
 - **FAQPage schema increases citation likelihood** — AI systems love structured Q&A they can pull directly

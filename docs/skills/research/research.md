@@ -1,6 +1,6 @@
 ---
 title: "Research — Hybrid Router + Fallback — Agent Skill for Research Workflows"
-description: "Default entry point for any research request — a hybrid router that classifies the question deterministically and either delegates to a specialist. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Default entry point for any research request — a hybrid router that classifies the question deterministically and either delegates to a specialist. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Research — Hybrid Router + Fallback
@@ -8,7 +8,7 @@ description: "Default entry point for any research request — a hybrid router t
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-magnify: Research</span>
 <span class="meta-badge">:material-identifier: `research`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/research/research/skills/research/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/research/research/skills/research/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -326,5 +326,5 @@ All routing decisions + overrides also logged to `~/.research_sessions/<session>
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/13-research-megaprompt.md`](https://github.com/alirezarezvani/claude-skills/tree/main/megaprompts/13-research-megaprompt.md)
+**Source spec:** [`megaprompts/13-research-megaprompt.md`](https://github.com/alexbramall/claude-skills/tree/main/megaprompts/13-research-megaprompt.md)
 **Build pattern:** Path B (direct conversion)

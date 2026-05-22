@@ -1,6 +1,6 @@
 ---
 title: "cs-bizops-orchestrator — Process-obsessed BizOps lead — AI Coding Agent & Codex Skill"
-description: "Process-obsessed BizOps lead. Routes internal-operations inquiries (process / vendor / capacity / comms / SOP / procurement) to the right sub-skill. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Process-obsessed BizOps lead. Routes internal-operations inquiries (process / vendor / capacity / comms / SOP / procurement) to the right sub-skill. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # cs-bizops-orchestrator — Process-obsessed BizOps lead
@@ -8,7 +8,7 @@ description: "Process-obsessed BizOps lead. Routes internal-operations inquiries
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Business Operations</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/agents/cs-bizops-orchestrator.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/agents/cs-bizops-orchestrator.md">Source</a></span>
 </div>
 
 

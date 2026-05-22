@@ -1,6 +1,6 @@
 ---
 title: "AI Coding Personas — Startup CTO, Growth Marketer, Solo Founder"
-description: "3 persona-based AI coding agents with curated Claude Code skill loadouts, decision frameworks, and distinct communication styles for Codex, Gemini CLI, and OpenClaw."
+description: "3 persona-based AI coding agents with curated Claude Code skill loadouts, decision frameworks, and distinct communication styles for Codex, and OpenClaw."
 ---
 
 <div class="domain-header" markdown>
@@ -67,8 +67,5 @@ cp agents/personas/startup-cto.md ~/.claude/agents/
 
 ### Create Your Own
 
-Use the [TEMPLATE.md](https://github.com/alirezarezvani/claude-skills/blob/main/agents/personas/TEMPLATE.md) to create custom personas with your own identity, skills, and workflows.
+Use the [TEMPLATE.md](https://github.com/alexbramall/claude-skills/blob/main/agents/personas/TEMPLATE.md) to create custom personas with your own identity, skills, and workflows.
 
-### Try in ChatGPT
-
-Don't use Claude Code or Codex? Try our [Custom GPTs](../custom-gpts.md) — the Solo Founder persona is available as a free Custom GPT in ChatGPT.

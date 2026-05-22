@@ -1,6 +1,6 @@
 ---
 title: "TDD Guide — Agent Skill & Codex Plugin"
-description: "Test-driven development skill for writing unit tests, generating test fixtures and mocks, analyzing coverage gaps, and guiding red-green-refactor. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Test-driven development skill for writing unit tests, generating test fixtures and mocks, analyzing coverage gaps, and guiding red-green-refactor. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # TDD Guide
@@ -8,7 +8,7 @@ description: "Test-driven development skill for writing unit tests, generating t
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `tdd-guide`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/tdd-guide/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/tdd-guide/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

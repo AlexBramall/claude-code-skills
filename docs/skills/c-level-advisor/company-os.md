@@ -1,6 +1,6 @@
 ---
 title: "Company Operating System — Agent Skill for Executives"
-description: "The meta-framework for how a company runs — the connective tissue between all C-suite roles. Covers operating system selection (EOS, Scaling Up. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "The meta-framework for how a company runs — the connective tissue between all C-suite roles. Covers operating system selection (EOS, Scaling Up. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Company Operating System
@@ -8,7 +8,7 @@ description: "The meta-framework for how a company runs — the connective tissu
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `company-os`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/company-os/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/company-os/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Grill with Docs — Agent Skill for Codex & OpenClaw"
-description: "Docs-anchored grilling session — challenges a plan against the project's existing language (CONTEXT.md) and recorded decisions (docs/adr/), and. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Docs-anchored grilling session — challenges a plan against the project's existing language (CONTEXT.md) and recorded decisions (docs/adr/), and. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Grill with Docs
@@ -8,7 +8,7 @@ description: "Docs-anchored grilling session — challenges a plan against the p
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `grill-with-docs`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -132,14 +132,14 @@ The additions below are **not** part of Matt's upstream skill. They operationali
 
 ### References (citations behind each rule)
 
-- [`references/ubiquitous_language.md`](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/ubiquitous_language.md) — why a glossary belongs in source control (Evans, Vernon, Khononov, Wlaschin, Brandolini, Avram & Marinescu, Fowler)
-- [`references/adr_practice.md`](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/adr_practice.md) — when an ADR earns its keep (Nygard, Tyree & Akerman, Zimmermann Y-statements, MADR, ThoughtWorks Radar, adr-tools, Backstage)
-- [`references/context_md_as_artifact.md`](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/context_md_as_artifact.md) — CONTEXT.md as living artifact (Khononov on language drift, Kernighan on naming, BoundedContext bliki, Confluent on data contracts, Brandolini on EventStorming glossary)
+- [`references/ubiquitous_language.md`](https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/ubiquitous_language.md) — why a glossary belongs in source control (Evans, Vernon, Khononov, Wlaschin, Brandolini, Avram & Marinescu, Fowler)
+- [`references/adr_practice.md`](https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/adr_practice.md) — when an ADR earns its keep (Nygard, Tyree & Akerman, Zimmermann Y-statements, MADR, ThoughtWorks Radar, adr-tools, Backstage)
+- [`references/context_md_as_artifact.md`](https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/skills/grill-with-docs/references/context_md_as_artifact.md) — CONTEXT.md as living artifact (Khononov on language drift, Kernighan on naming, BoundedContext bliki, Confluent on data contracts, Brandolini on EventStorming glossary)
 
 ### Companion
 
-- Agent: `cs-grill-with-docs` (see [`agents/cs-grill-with-docs.md`](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/agents/cs-grill-with-docs.md))
-- Command: `/cs:grill-with-docs` (see [`commands/cs-grill-with-docs.md`](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/grill-with-docs/commands/cs-grill-with-docs.md))
+- Agent: `cs-grill-with-docs` (see [`agents/cs-grill-with-docs.md`](https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/agents/cs-grill-with-docs.md))
+- Command: `/cs:grill-with-docs` (see [`commands/cs-grill-with-docs.md`](https://github.com/alexbramall/claude-skills/tree/main/engineering/grill-with-docs/commands/cs-grill-with-docs.md))
 
 ---
 

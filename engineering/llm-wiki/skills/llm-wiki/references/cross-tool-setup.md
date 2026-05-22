@@ -12,7 +12,7 @@ The LLM Wiki plugin is tool-agnostic. The **scripts** are pure Python stdlib and
 | Cursor (legacy) | `.cursorrules` | Older Cursor versions |
 | Google Antigravity | `AGENTS.md` | Uses the standard `AGENTS.md` convention |
 | OpenCode / Pi | `AGENTS.md` | Same convention |
-| Gemini CLI | `AGENTS.md` | Same convention |
+ | `AGENTS.md` | Same convention |
 | Aider | `CONVENTIONS.md` or `.aider.conf.yml` | Point Aider at `CLAUDE.md` with `--read CLAUDE.md` |
 
 **Recommendation:** ship **both** `CLAUDE.md` and `AGENTS.md` in every vault. `init_vault.py --tool all` does this by default.

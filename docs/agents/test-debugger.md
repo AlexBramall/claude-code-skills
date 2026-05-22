@@ -1,6 +1,6 @@
 ---
 title: "Test Debugger Agent — AI Coding Agent & Codex Skill"
-description: "Diagnoses flaky or failing Playwright tests using systematic taxonomy. Invoked by /pw:fix when a test needs deep analysis including running tests. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Diagnoses flaky or failing Playwright tests using systematic taxonomy. Invoked by /pw:fix when a test needs deep analysis including running tests. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Test Debugger Agent
@@ -8,7 +8,7 @@ description: "Diagnoses flaky or failing Playwright tests using systematic taxon
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro/agents/test-debugger.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/playwright-pro/agents/test-debugger.md">Source</a></span>
 </div>
 
 

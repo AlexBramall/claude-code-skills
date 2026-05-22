@@ -1,6 +1,6 @@
 ---
 title: "SaaS Scaffolder — Agent Skill for Product Teams"
-description: "Generates complete, production-ready SaaS project boilerplate including authentication, database schemas, billing integration, API routes, and a. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Generates complete, production-ready SaaS project boilerplate including authentication, database schemas, billing integration, API routes, and a. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # SaaS Scaffolder
@@ -8,7 +8,7 @@ description: "Generates complete, production-ready SaaS project boilerplate incl
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `saas-scaffolder`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/saas-scaffolder/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/saas-scaffolder/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

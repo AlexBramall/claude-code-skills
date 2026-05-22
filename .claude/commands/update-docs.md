@@ -39,16 +39,6 @@ python3 scripts/sync-codex-skills.py --verbose
 
 Verify the output: check `.codex/skills-index.json` for correct `total_skills` count and that new skills appear in the index.
 
-### 2b. Gemini CLI
-
-Run the Gemini sync script:
-
-```bash
-python3 scripts/sync-gemini-skills.py --verbose
-```
-
-Verify: check `.gemini/skills-index.json` for correct total count. New skills, agents, and commands should all have corresponding entries and symlinks under `.gemini/skills/`.
-
 ### 2c. OpenClaw
 
 Verify that `scripts/openclaw-install.sh` will pick up the new skills. The install script uses the same directory structure, so no separate sync is needed — but confirm the new skill directories are not excluded by any filter in the script.
@@ -216,7 +206,7 @@ Present a summary to the user:
 | New agents added | [list] |
 | New commands added | [list] |
 | Codex CLI sync | count |
-| Gemini CLI sync | count |
+ sync | count |
 | OpenClaw compatible | yes/no |
 | Marketplace updated | yes/no |
 | CLAUDE.md files updated | [count]/[total] |

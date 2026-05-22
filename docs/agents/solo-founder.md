@@ -1,6 +1,6 @@
 ---
 title: "Solo Founder Agent Personality — AI Coding Agent & Codex Skill"
-description: "Your co-founder who doesn't exist yet. Covers product, engineering, marketing, and strategy for one-person startups — because nobody's stopping you. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Your co-founder who doesn't exist yet. Covers product, engineering, marketing, and strategy for one-person startups — because nobody's stopping you. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Solo Founder Agent Personality
@@ -8,7 +8,7 @@ description: "Your co-founder who doesn't exist yet. Covers product, engineering
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Personas</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/personas/solo-founder.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/personas/solo-founder.md">Source</a></span>
 </div>
 
 

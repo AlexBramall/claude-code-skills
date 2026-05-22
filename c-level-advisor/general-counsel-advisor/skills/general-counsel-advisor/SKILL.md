@@ -4,7 +4,7 @@ description: "General Counsel advisory for startups: contract review (MSA, SaaS,
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: c-level
   domain: general-counsel-leadership
   updated: 2026-05-12

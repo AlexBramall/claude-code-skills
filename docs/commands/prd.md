@@ -1,13 +1,13 @@
 ---
 title: "/prd — Slash Command for AI Coding Agents"
-description: "Quick PRD generation command. Usage: /prd <feature-or-problem>. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Quick PRD generation command. Usage: /prd <feature-or-problem>. Slash command for Claude Code, Codex CLI."
 ---
 
 # /prd
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/prd.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/prd.md">Source</a></span>
 </div>
 
 

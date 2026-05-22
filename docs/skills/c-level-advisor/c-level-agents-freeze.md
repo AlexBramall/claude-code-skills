@@ -1,6 +1,6 @@
 ---
 title: "/cs:freeze — Cooldown Lock on a Decision — Agent Skill for Executives"
-description: "/cs:freeze <decision> <days> — Lock a strategic decision for a cooldown period to prevent impulse reversal. Mirrors gstack's safety primitives for. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "/cs:freeze <decision> <days> — Lock a strategic decision for a cooldown period to prevent impulse reversal. Mirrors gstack's safety primitives for. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /cs:freeze — Cooldown Lock on a Decision
@@ -8,7 +8,7 @@ description: "/cs:freeze <decision> <days> — Lock a strategic decision for a c
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `freeze`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/freeze/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/freeze/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -104,8 +104,8 @@ Founders have authority. Without an explicit lock + log, every wobble produces a
 
 ## Related
 
-- Skill: [`decision-logger`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/decision-logger/SKILL.md)
-- Agent: [`cs-chief-of-staff`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/c-level-agents/agents/cs-chief-of-staff.md) — enforces freezes in routing
+- Skill: [`decision-logger`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/decision-logger/SKILL.md)
+- Agent: [`cs-chief-of-staff`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/c-level-agents/agents/cs-chief-of-staff.md) — enforces freezes in routing
 
 ---
 

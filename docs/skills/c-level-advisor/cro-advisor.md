@@ -1,6 +1,6 @@
 ---
 title: "CRO Advisor — Agent Skill for Executives"
-description: "Revenue leadership for B2B SaaS companies. Revenue forecasting, sales model design, pricing strategy, net revenue retention, and sales team scaling. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Revenue leadership for B2B SaaS companies. Revenue forecasting, sales model design, pricing strategy, net revenue retention, and sales team scaling. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # CRO Advisor
@@ -8,7 +8,7 @@ description: "Revenue leadership for B2B SaaS companies. Revenue forecasting, sa
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `cro-advisor`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/cro-advisor/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/cro-advisor/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

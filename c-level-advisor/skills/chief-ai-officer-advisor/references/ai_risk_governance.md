@@ -78,7 +78,7 @@ If you build a general-purpose AI model (foundation model), additional obligatio
 - Training-data summary
 - Compliance with EU copyright (especially text-and-data-mining opt-outs)
 
-If your model is "systemic risk" (training compute > 10^25 FLOP, currently includes GPT-4, Claude, Gemini, Llama 3.1 405B+):
+If your model is "systemic risk" (training compute > 10^25 FLOP, currently includes GPT-4, Claude, Llama 3.1 405B+):
 - Model evaluation
 - Systemic risk assessment + mitigation
 - Cybersecurity protections

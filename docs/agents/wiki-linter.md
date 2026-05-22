@@ -1,6 +1,6 @@
 ---
 title: "wiki-linter — AI Coding Agent & Codex Skill"
-description: "Dispatched sub-agent that runs a periodic health check on an LLM Wiki vault. Runs mechanical checks via scripts (orphans, broken links, stale pages. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Dispatched sub-agent that runs a periodic health check on an LLM Wiki vault. Runs mechanical checks via scripts (orphans, broken links, stale pages. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # wiki-linter
@@ -8,7 +8,7 @@ description: "Dispatched sub-agent that runs a periodic health check on an LLM W
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-wiki/agents/wiki-linter.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/llm-wiki/agents/wiki-linter.md">Source</a></span>
 </div>
 
 

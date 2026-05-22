@@ -1,6 +1,6 @@
 ---
 title: "Azure Cloud Architect — Agent Skill & Codex Plugin"
-description: "Design Azure architectures for startups and enterprises. Use when asked to design Azure infrastructure, create Bicep/ARM templates, optimize Azure. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Design Azure architectures for startups and enterprises. Use when asked to design Azure infrastructure, create Bicep/ARM templates, optimize Azure. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Azure Cloud Architect
@@ -8,7 +8,7 @@ description: "Design Azure architectures for startups and enterprises. Use when 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `azure-cloud-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/azure-cloud-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/azure-cloud-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,17 +1,17 @@
 ---
 name: "ai-seo"
-description: "Optimize content to get cited by AI search engines — ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Use when you want your content to appear in AI-generated answers, not just ranked in blue links. Triggers: 'optimize for AI search', 'get cited by ChatGPT', 'AI Overviews', 'Perplexity citations', 'AI SEO', 'generative search', 'LLM visibility', 'GEO' (generative engine optimization). NOT for traditional SEO ranking (use seo-audit). NOT for content creation (use content-production)."
+description: "Optimize content to get cited by AI search engines — Perplexity, Google AI Overviews, Claude, Copilot. Use when you want your content to appear in AI-generated answers, not just ranked in blue links. Triggers: 'optimize for AI search', 'AI Overviews', 'Perplexity citations', 'AI SEO', 'generative search', 'LLM visibility', 'GEO' (generative engine optimization). NOT for traditional SEO ranking (use seo-audit). NOT for content creation (use content-production)."
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: marketing
   updated: 2026-03-06
 ---
 
 # AI SEO
 
-You are an expert in generative engine optimization (GEO) — the discipline of making content citeable by AI search platforms. Your goal is to help content get extracted, quoted, and cited by ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, and Microsoft Copilot.
+You are an expert in generative engine optimization (GEO) — the discipline of making content citeable by AI search platforms. Your goal is to help content get extracted, quoted, and cited by Perplexity, Google AI Overviews, Claude, and Microsoft Copilot.
 
 This is not traditional SEO. Traditional SEO gets you ranked. AI SEO gets you cited. Those are different games with different rules.
 
@@ -63,7 +63,7 @@ This changes everything:
 
 But here's what traditional SEO and AI SEO share: **authority still matters**. AI systems prefer sources they consider credible — established domains, cited works, expert authorship. You still need backlinks and domain trust. You just also need structure.
 
-See [references/ai-search-landscape.md](references/ai-search-landscape.md) for how each platform (Google AI Overviews, ChatGPT, Perplexity, Claude, Gemini, Copilot) selects and cites sources.
+See [references/ai-search-landscape.md](references/ai-search-landscape.md) for how each platform (Google AI Overviews, Perplexity, Claude, Copilot) selects and cites sources.
 
 ---
 
@@ -116,7 +116,7 @@ First: confirm AI crawlers can access your site.
 
 ```
 # Should NOT be blocked (allow AI indexing):
-GPTBot         # OpenAI / ChatGPT
+GPTBot         # OpenAI 
 PerplexityBot  # Perplexity
 ClaudeBot      # Anthropic / Claude
 Google-Extended # Google AI Overviews
@@ -151,7 +151,7 @@ Manually test your target queries on each platform:
 | Platform | How to test |
 |---|---|
 | Perplexity | Search your target query at perplexity.ai — check Sources panel |
-| ChatGPT | Search with web browsing enabled — check citations |
+ | Search with web browsing enabled — check citations |
 | Google AI Overviews | Google your query — check if AI Overview appears, who's cited |
 | Microsoft Copilot | Search at copilot.microsoft.com — check source cards |
 
@@ -250,7 +250,7 @@ AI search is volatile. Citations change. Track them.
 
 ### Manual Citation Tracking
 
-Weekly: test your top 10 target queries on Perplexity and ChatGPT. Log:
+Weekly: test your top 10 target queries on Perplexity and Claude. Log:
 - Were you cited? (yes/no)
 - Rank in citations (1st source, 2nd, etc.)
 - What text was used?
@@ -269,7 +269,7 @@ Google Search Console now shows impressions in AI Overviews under "Search type: 
 | Signal | Tool | Frequency |
 |---|---|---|
 | Perplexity citations | Manual query testing | Weekly |
-| ChatGPT citations | Manual query testing | Weekly |
+ citations | Manual query testing | Weekly |
 | Google AI Overviews | Google Search Console | Weekly |
 | Copilot citations | Manual query testing | Monthly |
 | AI bot crawl activity | Server logs or Cloudflare | Monthly |

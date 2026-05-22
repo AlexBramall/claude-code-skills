@@ -77,7 +77,6 @@ Auth detection:
 AI/LLM detection:
   "openai" in dependencies                -> OpenAI
   "@anthropic-ai/sdk" in dependencies     -> Claude API
-  "@google/generative-ai" in deps         -> Gemini
 ```
 
 Report detected stack before proceeding. This determines which checks

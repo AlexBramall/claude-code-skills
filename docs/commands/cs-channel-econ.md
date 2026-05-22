@@ -1,13 +1,13 @@
 ---
 title: "/cs-channel-econ — Slash Command for AI Coding Agents"
-description: "Direct vs partner-led channel economics — fully-loaded cost-to-serve, channel ROI, optimal channel mix. NOT partnership structure (sibling. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Direct vs partner-led channel economics — fully-loaded cost-to-serve, channel ROI, optimal channel mix. NOT partnership structure (sibling. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-channel-econ
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-channel-econ.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-channel-econ.md">Source</a></span>
 </div>
 
 

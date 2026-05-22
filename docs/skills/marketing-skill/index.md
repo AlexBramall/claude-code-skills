@@ -1,6 +1,6 @@
 ---
 title: "Marketing Skills — Agent Skills & Codex Plugins"
-description: "46 marketing skills — marketing agent skill and Claude Code plugin for content, SEO, CRO, and growth. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+description: "46 marketing skills — marketing agent skill and Claude Code plugin for content, SEO, CRO, and growth. Works with Claude Code, Codex CLI, and OpenClaw."
 ---
 
 <div class="domain-header" markdown>
@@ -33,7 +33,7 @@ description: "46 marketing skills — marketing agent skill and Claude Code plug
 
     ---
 
-    Get your content cited by ChatGPT, Perplexity, Claude, Gemini, and Mistral as the authoritative source.
+    Get your content cited by Perplexity, Claude, and Mistral as the authoritative source.
 
 -   **[AI SEO](ai-seo.md)**
 

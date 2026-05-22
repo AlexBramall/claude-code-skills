@@ -1,6 +1,6 @@
 ---
 title: "Hub Coordinator Agent — AI Coding Agent & Codex Skill"
-description: "Coordinator for AgentHub multi-agent collaboration sessions. Dispatches N parallel subagents in isolated git worktrees via the Agent tool, monitors. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Coordinator for AgentHub multi-agent collaboration sessions. Dispatches N parallel subagents in isolated git worktrees via the Agent tool, monitors. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Hub Coordinator Agent
@@ -8,7 +8,7 @@ description: "Coordinator for AgentHub multi-agent collaboration sessions. Dispa
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/agents/hub-coordinator.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/agents/hub-coordinator.md">Source</a></span>
 </div>
 
 

@@ -51,7 +51,7 @@ This plugin ships as a Claude Code plugin with `hooks.json` wiring:
 
 ```bash
 # In Claude Code:
-/plugin marketplace add alirezarezvani/claude-skills
+/plugin marketplace add alexbramall/claude-skills
 /plugin install security-guidance@claude-code-skills
 ```
 
@@ -113,7 +113,7 @@ tail -f ~/.claude/security-warnings-log.txt
 
 ## Source + Attribution
 
-This plugin is ported from David Dworken's MIT-licensed implementation in [`alirezarezvani/aeo-box`](https://github.com/alirezarezvani/aeo-box/tree/main/.claude/plugins/security-guidance).
+This plugin is ported from David Dworken's MIT-licensed implementation in [`alexbramall/aeo-box`](https://github.com/alexbramall/aeo-box/tree/main/.claude/plugins/security-guidance).
 
 **Verbatim:** the original 9 patterns (GitHub Actions, child_process.exec, new Function, eval, dangerouslySetInnerHTML, document.write, innerHTML, pickle, os.system) are preserved with their exact warning text.
 
@@ -156,5 +156,5 @@ The cache prevents nag-spam but is per-session. Don't rely on "I dismissed this 
 ---
 
 **Version:** 2.7.3
-**Source:** Ported from [`alirezarezvani/aeo-box`](https://github.com/alirezarezvani/aeo-box) `.claude/plugins/security-guidance/` (originally by David Dworken at Anthropic, MIT)
+**Source:** Ported from [`alexbramall/aeo-box`](https://github.com/alexbramall/aeo-box) `.claude/plugins/security-guidance/` (originally by David Dworken at Anthropic, MIT)
 **License:** MIT

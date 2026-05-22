@@ -4,7 +4,7 @@ description: "Chief Customer Officer advisory for startups: retention decomposit
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: c-level
   domain: chief-customer-officer-leadership
   updated: 2026-05-13

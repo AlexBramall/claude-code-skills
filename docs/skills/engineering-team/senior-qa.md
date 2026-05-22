@@ -1,6 +1,6 @@
 ---
 title: "Senior QA Engineer — Agent Skill & Codex Plugin"
-description: "Generates unit tests, integration tests, and E2E tests for React/Next.js applications. Scans components to create Jest + React Testing Library test. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Generates unit tests, integration tests, and E2E tests for React/Next.js applications. Scans components to create Jest + React Testing Library test. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Senior QA Engineer
@@ -8,7 +8,7 @@ description: "Generates unit tests, integration tests, and E2E tests for React/N
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `senior-qa`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/senior-qa/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/senior-qa/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

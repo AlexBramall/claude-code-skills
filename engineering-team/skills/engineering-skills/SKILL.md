@@ -1,8 +1,8 @@
 ---
 name: "engineering-skills"
-description: "23 engineering agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw, and 6 more tools. Architecture, frontend, backend, QA, DevOps, security, AI/ML, data engineering, Playwright, Stripe, AWS, MS365. 30+ Python tools (stdlib-only)."
+description: "23 engineering agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw, and 6 more tools. Architecture, frontend, backend, QA, DevOps, security, AI/ML, data engineering, Playwright, Stripe, AWS, MS365. 30+ Python tools (stdlib-only)."
 version: 1.1.0
-author: Alireza Rezvani
+author: Alex Bramall
 license: MIT
 tags:
   - engineering
@@ -31,7 +31,7 @@ agents:
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/engineering-team
+npx agent-skills-cli add alexbramall/claude-skills/engineering-team
 ```
 
 ## Skills Overview

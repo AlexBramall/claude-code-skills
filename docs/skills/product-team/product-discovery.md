@@ -1,6 +1,6 @@
 ---
 title: "Product Discovery — Agent Skill for Product Teams"
-description: "Use when validating product opportunities, mapping assumptions, planning discovery sprints, or testing problem-solution fit before committing. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when validating product opportunities, mapping assumptions, planning discovery sprints, or testing problem-solution fit before committing. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Product Discovery
@@ -8,7 +8,7 @@ description: "Use when validating product opportunities, mapping assumptions, pl
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `product-discovery`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/product-discovery/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/product-discovery/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

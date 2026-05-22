@@ -116,7 +116,7 @@ The vault's **schema** lives in CLAUDE.md (Claude Code) or AGENTS.md (Codex/Curs
 
 ```
 CLAUDE.md       → Claude Code
-AGENTS.md       → Codex CLI, Cursor, Antigravity, OpenCode, Gemini CLI
+AGENTS.md       → Codex CLI, Cursor, Antigravity, OpenCode
 .cursorrules    → legacy Cursor (pre-AGENTS.md)
 ```
 

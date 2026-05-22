@@ -1,6 +1,6 @@
 ---
 title: "partnerships-architect — Claude Code Plugin & Agent Skill"
-description: "Use when a startup is approached by a prospective partner and someone has to decide should we sign this partner, at what partner tier (referral /. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when a startup is approached by a prospective partner and someone has to decide should we sign this partner, at what partner tier (referral /. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # partnerships-architect
@@ -8,7 +8,7 @@ description: "Use when a startup is approached by a prospective partner and some
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-handshake-outline: Commercial</span>
 <span class="meta-badge">:material-identifier: `partnerships-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/partnerships-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/skills/partnerships-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

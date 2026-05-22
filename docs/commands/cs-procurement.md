@@ -1,13 +1,13 @@
 ---
 title: "/cs-procurement — Slash Command for AI Coding Agents"
-description: "Spend categorization + supplier rationalization + purchasing-cycle analysis. NOT vendor performance scoring (sibling vendor-management). NOT. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Spend categorization + supplier rationalization + purchasing-cycle analysis. NOT vendor performance scoring (sibling vendor-management). NOT. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-procurement
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/business-operations/commands/cs-procurement.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/business-operations/commands/cs-procurement.md">Source</a></span>
 </div>
 
 

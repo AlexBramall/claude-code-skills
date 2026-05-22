@@ -1,6 +1,6 @@
 ---
 title: "/hub:eval — Evaluate Agent Results — Agent Skill for Codex & OpenClaw"
-description: "Evaluate and rank agent results by metric or LLM judge for an AgentHub session. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Evaluate and rank agent results by metric or LLM judge for an AgentHub session. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /hub:eval — Evaluate Agent Results
@@ -8,7 +8,7 @@ description: "Evaluate and rank agent results by metric or LLM judge for an Agen
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `eval`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/eval/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/skills/eval/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "MDR 2017/745 Specialist — Agent Skill for Compliance"
-description: "EU MDR 2017/745 compliance specialist for medical device classification, technical documentation, clinical evidence, and post-market surveillance. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "EU MDR 2017/745 compliance specialist for medical device classification, technical documentation, clinical evidence, and post-market surveillance. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # MDR 2017/745 Specialist
@@ -8,7 +8,7 @@ description: "EU MDR 2017/745 compliance specialist for medical device classific
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-shield-check-outline: Regulatory & Quality</span>
 <span class="meta-badge">:material-identifier: `mdr-745-specialist`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/mdr-745-specialist/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/ra-qm-team/skills/mdr-745-specialist/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

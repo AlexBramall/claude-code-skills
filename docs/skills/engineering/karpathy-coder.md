@@ -1,6 +1,6 @@
 ---
 title: "Karpathy Coder — Active Coding Discipline — Agent Skill for Codex & OpenClaw"
-description: "Use when writing, reviewing, or committing code to enforce Karpathy's 4 coding principles — surface assumptions before coding, keep it simple, make. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when writing, reviewing, or committing code to enforce Karpathy's 4 coding principles — surface assumptions before coding, keep it simple, make. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Karpathy Coder — Active Coding Discipline
@@ -8,7 +8,7 @@ description: "Use when writing, reviewing, or committing code to enforce Karpath
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `karpathy-coder`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/karpathy-coder/skills/karpathy-coder/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/karpathy-coder/skills/karpathy-coder/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -127,7 +127,7 @@ Installs via plugin for Claude Code. For other tools, copy the principles into y
 | Claude Code | `CLAUDE.md` (auto-loaded by plugin) |
 | Codex CLI | `AGENTS.md` |
 | Cursor | `AGENTS.md` or `.cursorrules` |
-| Antigravity / OpenCode / Gemini CLI | `AGENTS.md` |
+| Antigravity / OpenCode  | `AGENTS.md` |
 
 ## Related skills (chains via `context: fork`)
 

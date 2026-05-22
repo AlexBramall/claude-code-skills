@@ -1,6 +1,6 @@
 ---
 title: "Customer Success Manager — Agent Skill for Growth"
-description: "Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer success. Use. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer success. Use. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Customer Success Manager
@@ -8,7 +8,7 @@ description: "Monitors customer health, predicts churn risk, and identifies expa
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-trending-up: Business & Growth</span>
 <span class="meta-badge">:material-identifier: `customer-success-manager`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-growth/skills/customer-success-manager/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-growth/skills/customer-success-manager/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

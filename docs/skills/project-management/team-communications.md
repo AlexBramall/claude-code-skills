@@ -1,6 +1,6 @@
 ---
 title: "Internal Comms — Agent Skill for PM"
-description: "Write internal company communications — 3P updates (Progress/Plans/Problems), company-wide newsletters, FAQ roundups, incident reports, leadership. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Write internal company communications — 3P updates (Progress/Plans/Problems), company-wide newsletters, FAQ roundups, incident reports, leadership. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Internal Comms
@@ -8,7 +8,7 @@ description: "Write internal company communications — 3P updates (Progress/Pla
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-clipboard-check-outline: Project Management</span>
 <span class="meta-badge">:material-identifier: `team-communications`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/team-communications/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/project-management/skills/team-communications/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

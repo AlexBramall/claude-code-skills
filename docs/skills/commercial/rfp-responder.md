@@ -1,6 +1,6 @@
 ---
 title: "rfp-responder — Claude Code Plugin & Agent Skill"
-description: "Use when an RFP, RFI, RFQ, security questionnaire, vendor questionnaire, or proposal request arrives and the team needs a structured response . Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when an RFP, RFI, RFQ, security questionnaire, vendor questionnaire, or proposal request arrives and the team needs a structured response . Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # rfp-responder
@@ -8,7 +8,7 @@ description: "Use when an RFP, RFI, RFQ, security questionnaire, vendor question
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-handshake-outline: Commercial</span>
 <span class="meta-badge">:material-identifier: `rfp-responder`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/rfp-responder/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/skills/rfp-responder/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

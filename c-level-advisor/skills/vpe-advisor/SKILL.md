@@ -4,7 +4,7 @@ description: "VP of Engineering advisory for startups: delivery throughput (DORA
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: c-level
   domain: vp-engineering-leadership
   updated: 2026-05-13

@@ -1,6 +1,6 @@
 ---
 title: "PR Review Expert — Agent Skill for Codex & OpenClaw"
-description: "Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # PR Review Expert
@@ -8,7 +8,7 @@ description: "Use when the user asks to review pull requests, analyze code chang
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `pr-review-expert`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/pr-review-expert/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/pr-review-expert/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

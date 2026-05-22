@@ -122,7 +122,7 @@ Installs via plugin for Claude Code. For other tools, copy the principles into y
 | Claude Code | `CLAUDE.md` (auto-loaded by plugin) |
 | Codex CLI | `AGENTS.md` |
 | Cursor | `AGENTS.md` or `.cursorrules` |
-| Antigravity / OpenCode / Gemini CLI | `AGENTS.md` |
+| Antigravity / OpenCode  | `AGENTS.md` |
 
 ## Related skills (chains via `context: fork`)
 

@@ -24,7 +24,7 @@ The skill **refuses** to proceed without Q4 because the alternative is producing
 Usually one of:
 - "I haven't thought about it yet" → push back once: "Then guess. Commit to a position you can update."
 - "I want to be neutral" → false neutrality. Everyone has a prior; surfacing it is healthier than pretending not to.
-- "I'm just curious" → use a different tool (web search, ChatGPT). Dossier is for decisions.
+- "I'm just curious" → use a different tool (web search). Dossier is for decisions.
 
 ### Implicit-hypothesis fallback
 

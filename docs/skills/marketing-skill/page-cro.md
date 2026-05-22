@@ -1,6 +1,6 @@
 ---
 title: "Page Conversion Rate Optimization (CRO) — Agent Skill for Marketing"
-description: "When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Page Conversion Rate Optimization (CRO)
@@ -8,7 +8,7 @@ description: "When the user wants to optimize, improve, or increase conversions 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `page-cro`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/page-cro/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/page-cro/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Marketing Context — Agent Skill for Marketing"
-description: "Create and maintain the marketing context document that all marketing skills read before starting. Use when the user mentions 'marketing context,'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Create and maintain the marketing context document that all marketing skills read before starting. Use when the user mentions 'marketing context,'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Marketing Context
@@ -8,7 +8,7 @@ description: "Create and maintain the marketing context document that all market
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `marketing-context`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/marketing-context/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/marketing-context/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

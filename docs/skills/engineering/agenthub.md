@@ -1,6 +1,6 @@
 ---
 title: "AgentHub — Multi-Agent Collaboration — Agent Skill for Codex & OpenClaw"
-description: "Multi-agent collaboration plugin that spawns N parallel subagents competing on the same task via git worktree isolation. Agents work independently. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Multi-agent collaboration plugin that spawns N parallel subagents competing on the same task via git worktree isolation. Agents work independently. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # AgentHub — Multi-Agent Collaboration
@@ -8,7 +8,7 @@ description: "Multi-agent collaboration plugin that spawns N parallel subagents 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `agenthub`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/agenthub/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/skills/agenthub/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

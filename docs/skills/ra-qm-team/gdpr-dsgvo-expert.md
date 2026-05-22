@@ -1,6 +1,6 @@
 ---
 title: "GDPR/DSGVO Expert — Agent Skill for Compliance"
-description: "GDPR and German DSGVO compliance automation. Scans codebases for privacy risks, generates DPIA documentation, tracks data subject rights requests. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "GDPR and German DSGVO compliance automation. Scans codebases for privacy risks, generates DPIA documentation, tracks data subject rights requests. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # GDPR/DSGVO Expert
@@ -8,7 +8,7 @@ description: "GDPR and German DSGVO compliance automation. Scans codebases for p
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-shield-check-outline: Regulatory & Quality</span>
 <span class="meta-badge">:material-identifier: `gdpr-dsgvo-expert`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

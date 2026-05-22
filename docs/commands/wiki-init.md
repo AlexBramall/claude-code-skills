@@ -1,13 +1,13 @@
 ---
 title: "/wiki-init — Slash Command for AI Coding Agents"
-description: "Bootstrap a fresh LLM Wiki vault with the three-layer structure, schema files, and starter templates. Usage /wiki-init <path> --topic '<topic>'. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Bootstrap a fresh LLM Wiki vault with the three-layer structure, schema files, and starter templates. Usage /wiki-init <path> --topic '<topic>'. Slash command for Claude Code, Codex CLI."
 ---
 
 # /wiki-init
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/wiki-init.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/wiki-init.md">Source</a></span>
 </div>
 
 

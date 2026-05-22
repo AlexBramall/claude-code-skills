@@ -1,6 +1,6 @@
 ---
 title: "Atlassian Jira Expert — Agent Skill for PM"
-description: "Atlassian Jira expert for creating and managing projects, planning, product discovery, JQL queries, workflows, custom fields, automation, reporting. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Atlassian Jira expert for creating and managing projects, planning, product discovery, JQL queries, workflows, custom fields, automation, reporting. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Atlassian Jira Expert
@@ -8,7 +8,7 @@ description: "Atlassian Jira expert for creating and managing projects, planning
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-clipboard-check-outline: Project Management</span>
 <span class="meta-badge">:material-identifier: `jira-expert`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/jira-expert/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/project-management/skills/jira-expert/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

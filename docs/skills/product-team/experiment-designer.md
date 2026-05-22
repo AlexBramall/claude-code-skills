@@ -1,6 +1,6 @@
 ---
 title: "Experiment Designer — Agent Skill for Product Teams"
-description: "Use when planning product experiments, writing testable hypotheses, estimating sample size, prioritizing tests, or interpreting A/B outcomes with. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when planning product experiments, writing testable hypotheses, estimating sample size, prioritizing tests, or interpreting A/B outcomes with. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Experiment Designer
@@ -8,7 +8,7 @@ description: "Use when planning product experiments, writing testable hypotheses
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `experiment-designer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/experiment-designer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/experiment-designer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

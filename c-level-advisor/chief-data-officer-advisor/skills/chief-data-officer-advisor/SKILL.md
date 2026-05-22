@@ -4,7 +4,7 @@ description: "Chief Data Officer advisory for startups: AI training data rights 
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: c-level
   domain: chief-data-officer-leadership
   updated: 2026-05-12

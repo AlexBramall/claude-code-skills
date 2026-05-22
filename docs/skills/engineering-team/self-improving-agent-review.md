@@ -1,6 +1,6 @@
 ---
 title: "/si:review — Analyze Auto-Memory — Agent Skill & Codex Plugin"
-description: "Analyze auto-memory for promotion candidates, stale entries, consolidation opportunities, and health metrics. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Analyze auto-memory for promotion candidates, stale entries, consolidation opportunities, and health metrics. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /si:review — Analyze Auto-Memory
@@ -8,7 +8,7 @@ description: "Analyze auto-memory for promotion candidates, stale entries, conso
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `review`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/self-improving-agent/skills/review/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/self-improving-agent/skills/review/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

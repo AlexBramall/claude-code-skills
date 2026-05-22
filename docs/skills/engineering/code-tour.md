@@ -1,6 +1,6 @@
 ---
 title: "Code Tour — Agent Skill for Codex & OpenClaw"
-description: "Use when the user asks to create a CodeTour .tour file — persona-targeted, step-by-step walkthroughs that link to real files and line numbers. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user asks to create a CodeTour .tour file — persona-targeted, step-by-step walkthroughs that link to real files and line numbers. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Code Tour
@@ -8,7 +8,7 @@ description: "Use when the user asks to create a CodeTour .tour file — persona
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `code-tour`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/code-tour/skills/code-tour/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/code-tour/skills/code-tour/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

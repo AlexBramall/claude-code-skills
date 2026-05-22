@@ -1,6 +1,6 @@
 ---
 title: "Regulatory Affairs & Quality Management Skills — Agent Skill for Compliance"
-description: "12 regulatory & QM agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. ISO 13485 QMS, MDR 2017/745, FDA 510(k)/PMA, ISO."
+description: "12 regulatory & QM agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw. ISO 13485 QMS, MDR 2017/745, FDA 510(k)/PMA, ISO."
 ---
 
 # Regulatory Affairs & Quality Management Skills
@@ -8,7 +8,7 @@ description: "12 regulatory & QM agent skills and plugins for Claude Code, Codex
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-shield-check-outline: Regulatory & Quality</span>
 <span class="meta-badge">:material-identifier: `ra-qm-skills`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/ra-qm-skills/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/ra-qm-team/skills/ra-qm-skills/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -27,7 +27,7 @@ description: "12 regulatory & QM agent skills and plugins for Claude Code, Codex
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/ra-qm-team
+npx agent-skills-cli add alexbramall/claude-skills/ra-qm-team
 ```
 
 ## Skills Overview

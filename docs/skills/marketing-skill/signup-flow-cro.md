@@ -1,6 +1,6 @@
 ---
 title: "Signup Flow CRO — Agent Skill for Marketing"
-description: "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions 'signup. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions 'signup. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Signup Flow CRO
@@ -8,7 +8,7 @@ description: "When the user wants to optimize signup, registration, account crea
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `signup-flow-cro`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/signup-flow-cro/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/signup-flow-cro/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

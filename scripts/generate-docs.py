@@ -236,7 +236,7 @@ def strip_content(content):
     return content
 
 
-GITHUB_BASE = "https://github.com/alirezarezvani/claude-skills/tree/main"
+GITHUB_BASE = "https://github.com/alexbramall/claude-skills/tree/main"
 
 
 def rewrite_skill_internal_links(content, skill_rel_path):
@@ -330,7 +330,7 @@ def generate_skill_page(skill, domain_key):
     seo_title = f"{title} — {seo_suffix}"
 
     fm_desc = extract_description_from_frontmatter(skill_md_path)
-    desc_platforms = "Claude Code, Codex CLI, Gemini CLI, OpenClaw"
+    desc_platforms = "Claude Code, Codex CLI, OpenClaw"
     if fm_desc:
         # Strip quotes and clean
         clean = fm_desc.strip("'\"").replace('"', "'")
@@ -361,7 +361,7 @@ description: "{description}"
 <div class="page-meta" markdown>
 <span class="meta-badge">{domain_icon} {domain_name}</span>
 <span class="meta-badge">:material-identifier: `{skill["name"]}`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/{skill["rel_path"]}/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/{skill["rel_path"]}/SKILL.md">Source</a></span>
 </div>
 
 '''
@@ -512,7 +512,7 @@ def main():
         domain_seo_ctx = DOMAIN_SEO_CONTEXT.get(domain_key, f"agent skills for {domain_name}")
         index_content = f'''---
 title: "{domain_name} Skills — Agent Skills & Codex Plugins"
-description: "{skill_count} {domain_name.lower()} skills — {domain_seo_ctx}. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+description: "{skill_count} {domain_name.lower()} skills — {domain_seo_ctx}. Works with Claude Code, Codex CLI, and OpenClaw."
 ---
 
 <div class="domain-header" markdown>
@@ -587,9 +587,9 @@ description: "{skill_count} {domain_name.lower()} skills — {domain_seo_ctx}. W
                     agent_clean = agent_fm_desc.strip("'\"").replace('"', "'")
                     if len(agent_clean) > 150:
                         agent_clean = agent_clean[:150].rsplit(" ", 1)[0].rstrip(".,;:—-")
-                    agent_desc = f"{agent_clean}. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+                    agent_desc = f"{agent_clean}. Agent-native orchestrator for Claude Code and Codex."
                 else:
-                    agent_desc = f"{title} — agent-native AI orchestrator for {domain_label}. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+                    agent_desc = f"{title} — agent-native AI orchestrator for {domain_label}. Works with Claude Code, Codex CLI, and OpenClaw."
 
                 page = f'''---
 title: "{agent_seo_title}"
@@ -601,7 +601,7 @@ description: "{agent_desc}"
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">{domain_icon} {domain_label}</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/{rel}">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/{rel}">Source</a></span>
 </div>
 
 {content_clean}'''
@@ -675,9 +675,9 @@ description: "{agent_desc}"
                     agent_clean = agent_fm_desc.strip("'\"").replace('"', "'")
                     if len(agent_clean) > 150:
                         agent_clean = agent_clean[:150].rsplit(" ", 1)[0].rstrip(".,;:—-")
-                    agent_desc = f"{agent_clean}. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+                    agent_desc = f"{agent_clean}. Agent-native orchestrator for Claude Code and Codex."
                 else:
-                    agent_desc = f"{title} — agent-native AI orchestrator for {domain_label}. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+                    agent_desc = f"{title} — agent-native AI orchestrator for {domain_label}. Works with Claude Code, Codex CLI, and OpenClaw."
 
                 page = f'''---
 title: "{agent_seo_title}"
@@ -689,7 +689,7 @@ description: "{agent_desc}"
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">{domain_icon} {domain_label}</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/{rel}">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/{rel}">Source</a></span>
 </div>
 
 {content_clean}'''
@@ -714,7 +714,7 @@ description: "{agent_desc}"
 
         idx = f'''---
 title: "AI Coding Agents — Agent-Native Orchestrators & Codex Skills"
-description: "{agent_count} agent-native orchestrators for Claude Code, Codex CLI, and Gemini CLI — multi-skill AI agents across engineering, product, marketing, and more."
+description: "{agent_count} agent-native orchestrators for Claude Code and Codex CLI — multi-skill AI agents across engineering, product, marketing, and more."
 ---
 
 <div class="domain-header" markdown>
@@ -760,9 +760,9 @@ description: "{agent_count} agent-native orchestrators for Claude Code, Codex CL
                 cmd_clean = cmd_fm_desc.strip("'\"").replace('"', "'")
                 if len(cmd_clean) > 150:
                     cmd_clean = cmd_clean[:150].rsplit(" ", 1)[0].rstrip(".,;:—-")
-                cmd_desc = f"{cmd_clean}. Slash command for Claude Code, Codex CLI, Gemini CLI."
+                cmd_desc = f"{cmd_clean}. Slash command for Claude Code and Codex CLI."
             else:
-                cmd_desc = f"/{cmd_name} — slash command for Claude Code, Codex CLI, and Gemini CLI. Run directly in your AI coding agent."
+                cmd_desc = f"/{cmd_name} — slash command for Claude Code and Codex CLI. Run directly in your AI coding agent."
 
             page = f'''---
 title: "/{cmd_name} — Slash Command for AI Coding Agents"
@@ -773,7 +773,7 @@ description: "{cmd_desc}"
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/{rel}">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/{rel}">Source</a></span>
 </div>
 
 {content_clean}'''
@@ -831,9 +831,9 @@ description: "{cmd_desc}"
                 cmd_clean = cmd_fm_desc.strip("'\"").replace('"', "'")
                 if len(cmd_clean) > 150:
                     cmd_clean = cmd_clean[:150].rsplit(" ", 1)[0].rstrip(".,;:—-")
-                cmd_desc = f"{cmd_clean}. Slash command for Claude Code, Codex CLI, Gemini CLI."
+                cmd_desc = f"{cmd_clean}. Slash command for Claude Code and Codex CLI."
             else:
-                cmd_desc = f"/{cmd_name} — slash command for Claude Code, Codex CLI, and Gemini CLI. Run directly in your AI coding agent."
+                cmd_desc = f"/{cmd_name} — slash command for Claude Code and Codex CLI. Run directly in your AI coding agent."
 
             page = f'''---
 title: "/{cmd_name} — Slash Command for AI Coding Agents"
@@ -844,7 +844,7 @@ description: "{cmd_desc}"
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/{rel}">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/{rel}">Source</a></span>
 </div>
 
 {content_clean}'''
@@ -873,7 +873,7 @@ description: "{cmd_desc}"
 
         idx = f'''---
 title: "Slash Commands — AI Coding Agent Commands & Codex Shortcuts"
-description: "{cmd_count} slash commands for Claude Code, Codex CLI, and Gemini CLI — sprint planning, tech debt analysis, PRDs, OKRs, and more."
+description: "{cmd_count} slash commands for Claude Code and Codex CLI — sprint planning, tech debt analysis, PRDs, OKRs, and more."
 ---
 
 <div class="domain-header" markdown>

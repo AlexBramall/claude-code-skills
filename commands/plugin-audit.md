@@ -260,7 +260,7 @@ Present results as a structured table:
 ║  Phase 4 — Scripts            ✅ {n}/{n} PASS                ║
 ║  Phase 5 — Security           ✅ PASS (0 critical, 0 high)   ║
 ║  Phase 6 — Marketplace        ✅ plugin.json valid            ║
-║  Phase 7 — Ecosystem          ✅ Codex + Gemini synced        ║
+║  Phase 7 — Ecosystem          ✅ Codex synced                  ║
 ║  Phase 8 — Code Review        ✅ {domain} review passed       ║
 ║                                                              ║
 ║  VERDICT: ✅ PASS — Ready for merge/publish                  ║

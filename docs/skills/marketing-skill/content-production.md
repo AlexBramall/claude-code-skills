@@ -1,6 +1,6 @@
 ---
 title: "Content Production — Agent Skill for Marketing"
-description: "Full content production pipeline — takes a topic from blank page to published-ready piece. Use when you need to execute content: write a blog post. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Full content production pipeline — takes a topic from blank page to published-ready piece. Use when you need to execute content: write a blog post. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Content Production
@@ -8,7 +8,7 @@ description: "Full content production pipeline — takes a topic from blank page
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `content-production`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/content-production/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/content-production/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -85,7 +85,7 @@ Collect 3-5 credible, citable sources before drafting. Prioritize:
 
 ### Step 3 — Produce the Content Brief
 
-Fill in the [Content Brief Template](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/content-production/templates/content-brief-template.md). The brief defines:
+Fill in the [Content Brief Template](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/content-production/templates/content-brief-template.md). The brief defines:
 - Target keyword + secondary keywords
 - Reader profile and their job-to-be-done
 - Angle and unique point of view
@@ -94,7 +94,7 @@ Fill in the [Content Brief Template](https://github.com/alirezarezvani/claude-sk
 - Internal links to include
 - Competitive pieces to beat
 
-See [references/content-brief-guide.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/content-production/references/content-brief-guide.md) for how to write a brief that actually produces better drafts.
+See [references/content-brief-guide.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/content-production/references/content-brief-guide.md) for how to write a brief that actually produces better drafts.
 
 ---
 
@@ -192,7 +192,7 @@ Write:
 
 ### Quality Gates — Don't Publish Until These Pass
 
-See [references/optimization-checklist.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/content-production/references/optimization-checklist.md) for the full pre-publish checklist.
+See [references/optimization-checklist.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/content-production/references/optimization-checklist.md) for the full pre-publish checklist.
 
 Core gates:
 - [ ] Primary keyword appears naturally 3-5x (not stuffed)
@@ -245,6 +245,6 @@ When reviewing drafts: flag issues → explain impact → give specific fix. Don
 
 - **content-strategy**: Use when deciding *what* to write — topics, calendar, pillar structure. NOT for writing the actual piece (that's this skill).
 - **content-humanizer**: Use after drafting when the piece sounds robotic or AI-generated. Run this before the optimization pass.
-- **ai-seo**: Use when optimizing specifically for AI search citation (ChatGPT, Perplexity, AI Overviews) in addition to traditional SEO.
+- **ai-seo**: Use when optimizing specifically for AI search citation (Perplexity, AI Overviews) in addition to traditional SEO.
 - **copywriting**: Use for landing pages, CTAs, and conversion copy. NOT for long-form content (that's this skill).
 - **seo-audit**: Use when auditing an existing content library for SEO gaps. NOT for single-piece production.

@@ -1,6 +1,6 @@
 ---
 title: "Growth Marketer Agent Personality — AI Coding Agent & Codex Skill"
-description: "Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, and finds. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, and finds. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Growth Marketer Agent Personality
@@ -8,7 +8,7 @@ description: "Growth marketing specialist for bootstrapped startups and indie ha
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Personas</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/personas/growth-marketer.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/personas/growth-marketer.md">Source</a></span>
 </div>
 
 

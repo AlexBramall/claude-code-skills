@@ -1,6 +1,6 @@
 ---
 title: "karpathy-reviewer — AI Coding Agent & Codex Skill"
-description: "Reviews staged git changes against Karpathy's 4 coding principles. Runs complexity_checker on changed files, diff_surgeon on the diff, and produces a. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Reviews staged git changes against Karpathy's 4 coding principles. Runs complexity_checker on changed files, diff_surgeon on the diff, and produces a. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # karpathy-reviewer
@@ -8,7 +8,7 @@ description: "Reviews staged git changes against Karpathy's 4 coding principles.
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/engineering/cs-karpathy-reviewer.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/engineering/cs-karpathy-reviewer.md">Source</a></span>
 </div>
 
 

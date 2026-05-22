@@ -1,13 +1,13 @@
 ---
 title: "/seo-auditor — Slash Command for AI Coding Agents"
-description: "Scan and optimize documentation files for SEO. Audits README.md files and docs/ pages for meta tags, headings, keywords, readability, duplicate. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Scan and optimize documentation files for SEO. Audits README.md files and docs/ pages for meta tags, headings, keywords, readability, duplicate. Slash command for Claude Code, Codex CLI."
 ---
 
 # /seo-auditor
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/seo-auditor.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/seo-auditor.md">Source</a></span>
 </div>
 
 
@@ -162,7 +162,7 @@ Based on the page's purpose and domain:
 
 | Page Type | Primary Keywords | Secondary Keywords |
 |-----------|-----------------|-------------------|
-| Homepage (docs/index.md) | "Claude Code Skills", "agent plugins" | "Codex skills", "Gemini CLI", "OpenClaw" |
+| Homepage (docs/index.md) | "Claude Code Skills", "agent plugins" | "Codex skills", "OpenClaw" |
 | Skill pages | Skill name + "Claude Code" | "agent skill", "Codex plugin", domain terms |
 | Agent pages | Agent name + "AI coding agent" | "Claude Code", "orchestrator" |
 | Command pages | Command name + "slash command" | "Claude Code", "AI coding" |

@@ -6,7 +6,7 @@ PreToolUse hook that checks Edit/Write/MultiEdit operations for security
 anti-patterns and emits a structured warning before the tool runs.
 
 Ported from David Dworken's MIT-licensed plugin at:
-  https://github.com/alirezarezvani/aeo-box/blob/main/.claude/plugins/security-guidance/
+  https://github.com/alexbramall/aeo-box/blob/main/.claude/plugins/security-guidance/
 
 Modifications from upstream:
   - Verbatim pattern table preserved (12 patterns)

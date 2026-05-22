@@ -1,6 +1,6 @@
 ---
 title: "Product Strategist — Agent Skill for Product Teams"
-description: "Strategic product leadership toolkit for Head of Product covering OKR cascade generation, quarterly planning, competitive landscape analysis, product. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Strategic product leadership toolkit for Head of Product covering OKR cascade generation, quarterly planning, competitive landscape analysis, product. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Product Strategist
@@ -8,7 +8,7 @@ description: "Strategic product leadership toolkit for Head of Product covering 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `product-strategist`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/product-strategist/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/product-strategist/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

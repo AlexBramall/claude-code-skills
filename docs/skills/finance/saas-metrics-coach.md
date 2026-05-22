@@ -1,6 +1,6 @@
 ---
 title: "SaaS Metrics Coach — Agent Skill for Finance"
-description: "SaaS financial health advisor. Use when a user shares revenue or customer numbers, or mentions ARR, MRR, churn, LTV, CAC, NRR, or asks how their SaaS. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "SaaS financial health advisor. Use when a user shares revenue or customer numbers, or mentions ARR, MRR, churn, LTV, CAC, NRR, or asks how their SaaS. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # SaaS Metrics Coach
@@ -8,7 +8,7 @@ description: "SaaS financial health advisor. Use when a user shares revenue or c
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-calculator-variant: Finance</span>
 <span class="meta-badge">:material-identifier: `saas-metrics-coach`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/finance/skills/saas-metrics-coach/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/finance/skills/saas-metrics-coach/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

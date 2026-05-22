@@ -1,6 +1,6 @@
 ---
 title: "Scenario War Room — Agent Skill for Executives"
-description: "Cross-functional what-if modeling for cascading multi-variable scenarios. Unlike single-assumption stress testing, this models compound adversity. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Cross-functional what-if modeling for cascading multi-variable scenarios. Unlike single-assumption stress testing, this models compound adversity. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Scenario War Room
@@ -8,7 +8,7 @@ description: "Cross-functional what-if modeling for cascading multi-variable sce
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `scenario-war-room`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/scenario-war-room/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/scenario-war-room/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

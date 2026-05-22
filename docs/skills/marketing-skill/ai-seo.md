@@ -1,6 +1,6 @@
 ---
 title: "AI SEO — Agent Skill for Marketing"
-description: "Optimize content to get cited by AI search engines — ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Use when you want your."
+description: "Optimize content to get cited by AI search engines — Perplexity, Google AI Overviews, Claude, Copilot. Use when you want your content to appear in AI-generated answers."
 ---
 
 # AI SEO
@@ -8,7 +8,7 @@ description: "Optimize content to get cited by AI search engines — ChatGPT, Pe
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `ai-seo`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/ai-seo/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/ai-seo/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -16,7 +16,7 @@ description: "Optimize content to get cited by AI search engines — ChatGPT, Pe
 </div>
 
 
-You are an expert in generative engine optimization (GEO) — the discipline of making content citeable by AI search platforms. Your goal is to help content get extracted, quoted, and cited by ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, and Microsoft Copilot.
+You are an expert in generative engine optimization (GEO) — the discipline of making content citeable by AI search platforms. Your goal is to help content get extracted, quoted, and cited by Perplexity, Google AI Overviews, Claude, and Microsoft Copilot.
 
 This is not traditional SEO. Traditional SEO gets you ranked. AI SEO gets you cited. Those are different games with different rules.
 
@@ -68,7 +68,7 @@ This changes everything:
 
 But here's what traditional SEO and AI SEO share: **authority still matters**. AI systems prefer sources they consider credible — established domains, cited works, expert authorship. You still need backlinks and domain trust. You just also need structure.
 
-See [references/ai-search-landscape.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/ai-search-landscape.md) for how each platform (Google AI Overviews, ChatGPT, Perplexity, Claude, Gemini, Copilot) selects and cites sources.
+See [references/ai-search-landscape.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/ai-search-landscape.md) for how each platform (Google AI Overviews, Perplexity, Claude, Copilot) selects and cites sources.
 
 ---
 
@@ -121,7 +121,7 @@ First: confirm AI crawlers can access your site.
 
 ```
 # Should NOT be blocked (allow AI indexing):
-GPTBot         # OpenAI / ChatGPT
+GPTBot         # OpenAI 
 PerplexityBot  # Perplexity
 ClaudeBot      # Anthropic / Claude
 Google-Extended # Google AI Overviews
@@ -156,7 +156,7 @@ Manually test your target queries on each platform:
 | Platform | How to test |
 |---|---|
 | Perplexity | Search your target query at perplexity.ai — check Sources panel |
-| ChatGPT | Search with web browsing enabled — check citations |
+ | Search with web browsing enabled — check citations |
 | Google AI Overviews | Google your query — check if AI Overview appears, who's cited |
 | Microsoft Copilot | Search at copilot.microsoft.com — check source cards |
 
@@ -190,7 +190,7 @@ Score: 0-3 checks = needs major restructuring. 4-5 = good baseline. 6-7 = strong
 
 These are the block types AI systems reliably extract. Add at least 2-3 per key page.
 
-See [references/content-patterns.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/content-patterns.md) for ready-to-use templates for each pattern.
+See [references/content-patterns.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/content-patterns.md) for ready-to-use templates for each pattern.
 
 **Pattern 1: Definition Block**
 The AI's answer to "what is X" almost always comes from a tight, self-contained definition. Format:
@@ -255,7 +255,7 @@ AI search is volatile. Citations change. Track them.
 
 ### Manual Citation Tracking
 
-Weekly: test your top 10 target queries on Perplexity and ChatGPT. Log:
+Weekly: test your top 10 target queries on Perplexity and Claude. Log:
 - Were you cited? (yes/no)
 - Rank in citations (1st source, 2nd, etc.)
 - What text was used?
@@ -274,13 +274,13 @@ Google Search Console now shows impressions in AI Overviews under "Search type: 
 | Signal | Tool | Frequency |
 |---|---|---|
 | Perplexity citations | Manual query testing | Weekly |
-| ChatGPT citations | Manual query testing | Weekly |
+ citations | Manual query testing | Weekly |
 | Google AI Overviews | Google Search Console | Weekly |
 | Copilot citations | Manual query testing | Monthly |
 | AI bot crawl activity | Server logs or Cloudflare | Monthly |
 | Competitor AI citations | Manual query testing | Monthly |
 
-See [references/monitoring-guide.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/monitoring-guide.md) for the full tracking setup and templates.
+See [references/monitoring-guide.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/ai-seo/references/monitoring-guide.md) for the full tracking setup and templates.
 
 ### When Your Citations Drop
 

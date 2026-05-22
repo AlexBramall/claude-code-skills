@@ -1,6 +1,6 @@
 ---
 title: "Engineering Advanced Skills (POWERFUL Tier) — Agent Skill for Codex & OpenClaw"
-description: "25 advanced engineering agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Agent design, RAG, MCP servers, CI/CD."
+description: "25 advanced engineering agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw. Agent design, RAG, MCP servers, CI/CD."
 ---
 
 # Engineering Advanced Skills (POWERFUL Tier)
@@ -8,7 +8,7 @@ description: "25 advanced engineering agent skills and plugins for Claude Code, 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `engineering-advanced-skills`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/engineering-advanced-skills/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/engineering-advanced-skills/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -27,7 +27,7 @@ description: "25 advanced engineering agent skills and plugins for Claude Code, 
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/engineering
+npx agent-skills-cli add alexbramall/claude-skills/engineering
 ```
 
 ## Skills Overview

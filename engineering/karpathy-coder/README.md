@@ -17,7 +17,7 @@ Not just guidelines — ships Python tools that **detect** violations, a review 
 
 ```bash
 # Install as Claude Code plugin
-/plugin marketplace add alirezarezvani/claude-skills
+/plugin marketplace add alexbramall/claude-skills
 /plugin install karpathy-coder@claude-code-skills
 
 # Run before committing
@@ -93,7 +93,7 @@ See `references/enforcement-patterns.md` for setup instructions at each level.
 
 ## Cross-tool compatibility
 
-The tools are pure Python stdlib. The principles work in any AGENTS.md-aware CLI (Codex, Cursor, Antigravity, OpenCode, Gemini CLI).
+The tools are pure Python stdlib. The principles work in any AGENTS.md-aware CLI (Codex, Cursor, Antigravity, OpenCode).
 
 ## Attribution
 

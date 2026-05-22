@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Tenant Manager — Agent Skill & Codex Plugin"
-description: "Microsoft 365 tenant administration for Global Administrators. Automate M365 tenant setup, Office 365 admin tasks, Azure AD user management, Exchange. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Microsoft 365 tenant administration for Global Administrators. Automate M365 tenant setup, Office 365 admin tasks, Azure AD user management, Exchange. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Microsoft 365 Tenant Manager
@@ -8,7 +8,7 @@ description: "Microsoft 365 tenant administration for Global Administrators. Aut
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `ms365-tenant-manager`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/ms365-tenant-manager/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/ms365-tenant-manager/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

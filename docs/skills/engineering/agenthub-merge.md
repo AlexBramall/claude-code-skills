@@ -1,6 +1,6 @@
 ---
 title: "/hub:merge — Merge Winner — Agent Skill for Codex & OpenClaw"
-description: "Merge the winning agent's branch into base, archive losers, and clean up worktrees. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Merge the winning agent's branch into base, archive losers, and clean up worktrees. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /hub:merge — Merge Winner
@@ -8,7 +8,7 @@ description: "Merge the winning agent's branch into base, archive losers, and cl
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `merge`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/merge/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/skills/merge/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Senior Data Engineer — Agent Skill & Codex Plugin"
-description: "Data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure. Expertise in Python, SQL, Spark, Airflow, dbt. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure. Expertise in Python, SQL, Spark, Airflow, dbt. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Senior Data Engineer
@@ -8,7 +8,7 @@ description: "Data engineering skill for building scalable data pipelines, ETL/E
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `senior-data-engineer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/senior-data-engineer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/senior-data-engineer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

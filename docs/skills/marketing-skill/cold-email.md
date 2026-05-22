@@ -1,6 +1,6 @@
 ---
 title: "Cold Email Outreach — Agent Skill for Marketing"
-description: "When the user wants to write, improve, or build a sequence of B2B cold outreach emails to prospects who haven't asked to hear from them. Use when the. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to write, improve, or build a sequence of B2B cold outreach emails to prospects who haven't asked to hear from them. Use when the. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Cold Email Outreach
@@ -8,7 +8,7 @@ description: "When the user wants to write, improve, or build a sequence of B2B 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `cold-email`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/cold-email/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/cold-email/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

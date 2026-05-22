@@ -1,13 +1,13 @@
 ---
 title: "/chaos-experiment — Slash Command for AI Coding Agents"
-description: "Interactive wizard to design and validate a chaos engineering experiment. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Interactive wizard to design and validate a chaos engineering experiment. Slash command for Claude Code, Codex CLI."
 ---
 
 # /chaos-experiment
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/chaos-experiment.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/chaos-experiment.md">Source</a></span>
 </div>
 
 

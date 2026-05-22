@@ -1,6 +1,6 @@
 ---
 title: "/ar:run — Single Experiment Iteration — Agent Skill for Codex & OpenClaw"
-description: "Run a single experiment iteration. Edit the target file, evaluate, keep or discard. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Run a single experiment iteration. Edit the target file, evaluate, keep or discard. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /ar:run — Single Experiment Iteration
@@ -8,7 +8,7 @@ description: "Run a single experiment iteration. Edit the target file, evaluate,
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `run`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/autoresearch-agent/skills/run/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/autoresearch-agent/skills/run/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

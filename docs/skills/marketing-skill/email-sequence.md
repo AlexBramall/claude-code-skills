@@ -1,6 +1,6 @@
 ---
 title: "Email Sequence Design — Agent Skill for Marketing"
-description: "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Email Sequence Design
@@ -8,7 +8,7 @@ description: "When the user wants to create or optimize an email sequence, drip 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `email-sequence`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/email-sequence/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/email-sequence/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -91,15 +91,15 @@ What to measure and benchmarks
 
 ## Tool Integrations
 
-For implementation, see the [tools registry](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/REGISTRY.md). Key email tools:
+For implementation, see the [tools registry](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/REGISTRY.md). Key email tools:
 
 | Tool | Best For | MCP | Guide |
 |------|----------|:---:|-------|
-| **Customer.io** | Behavior-based automation | - | [customer-io.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/integrations/customer-io.md) |
-| **Mailchimp** | SMB email marketing | ✓ | [mailchimp.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/integrations/mailchimp.md) |
-| **Resend** | Developer-friendly transactional | ✓ | [resend.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/integrations/resend.md) |
-| **SendGrid** | Transactional email at scale | - | [sendgrid.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/integrations/sendgrid.md) |
-| **Kit** | Creator/newsletter focused | - | [kit.md](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/tools/integrations/kit.md) |
+| **Customer.io** | Behavior-based automation | - | [customer-io.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/integrations/customer-io.md) |
+| **Mailchimp** | SMB email marketing | ✓ | [mailchimp.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/integrations/mailchimp.md) |
+| **Resend** | Developer-friendly transactional | ✓ | [resend.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/integrations/resend.md) |
+| **SendGrid** | Transactional email at scale | - | [sendgrid.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/integrations/sendgrid.md) |
+| **Kit** | Creator/newsletter focused | - | [kit.md](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/tools/integrations/kit.md) |
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: 313 Agent Skills for Codex, Gemini CLI & OpenClaw
-description: "313 production-ready Claude Code skills and agent plugins for 12 AI coding tools — including v2.7.3 AEO (Answer Engine Optimization for ChatGPT / Perplexity / Claude / Gemini / Mistral citation) + security-guidance PreToolUse hook, the v2.7.0 megaprompt-derived productivity / marketing / research stacks (capture, email-pair, reflect, landing, pulse, litreview, grants, dossier, patent, syllabus, notebooklm, research orchestrator), and the v2.6.0 Matt Pocock productivity quartet (write-a-skill, caveman, grill-me, handoff). Engineering, product, marketing, compliance, and finance agent skills for Claude Code, OpenAI Codex, Gemini CLI, Hermes Agent, Cursor, and OpenClaw."
+title: 313 Agent Skills for Codex & OpenClaw
+description: "313 production-ready Claude Code skills and agent plugins for 10 AI coding tools — including v2.7.3 AEO (Answer Engine Optimization for Perplexity / Claude / Mistral citation) + security-guidance PreToolUse hook, the v2.7.0 megaprompt-derived productivity / marketing / research stacks (capture, email-pair, reflect, landing, pulse, litreview, grants, dossier, patent, syllabus, notebooklm, research orchestrator), and the v2.6.0 Matt Pocock productivity quartet (write-a-skill, caveman, grill-me, handoff). Engineering, product, marketing, compliance, and finance agent skills for Claude Code, OpenAI Codex, Hermes Agent, Cursor, and OpenClaw."
 hide:
   - toc
   - edit
@@ -19,7 +19,7 @@ hide:
 
 [Get Started](getting-started.md){ .md-button .md-button--primary }
 [Browse Skills](skills/index.md){ .md-button }
-[GitHub :fontawesome-brands-github:](https://github.com/alirezarezvani/claude-skills){ .md-button }
+[GitHub :fontawesome-brands-github:](https://github.com/alexbramall/claude-skills){ .md-button }
 
 </div>
 
@@ -30,7 +30,6 @@ hide:
 <div class="tools-grid">
   <a href="getting-started/#claude-code" class="tool-badge tool-claude">Claude Code</a>
   <a href="getting-started/#openai-codex" class="tool-badge tool-codex">OpenAI Codex</a>
-  <a href="getting-started/#gemini-cli" class="tool-badge tool-gemini">Gemini CLI</a>
   <a href="integrations/#cursor" class="tool-badge tool-cursor">Cursor</a>
   <a href="integrations/#aider" class="tool-badge tool-aider">Aider</a>
   <a href="integrations/#windsurf" class="tool-badge tool-windsurf">Windsurf</a>
@@ -93,7 +92,7 @@ hide:
 
     ---
 
-    One-command installable bundles for Claude Code, Codex CLI, Gemini CLI, and OpenClaw.
+    One-command installable bundles for Claude Code, Codex CLI, and OpenClaw.
 
     [:octicons-arrow-right-24: Plugin marketplace](plugins/index.md)
 
@@ -113,13 +112,6 @@ hide:
 
     [:octicons-arrow-right-24: Multi-tool setup](integrations.md)
 
--   :material-chat-outline:{ .lg .middle } **6 Custom GPTs**
-
-    ---
-
-    Use Agent Skills directly in ChatGPT — no setup needed. Solo Founder, SEO Audit, Content Strategy, CTO Advisor, and more.
-
-    [:octicons-arrow-right-24: Open GPTs](custom-gpts.md)
 
 </div>
 
@@ -225,7 +217,7 @@ hide:
 
     ---
 
-    Plugin marketplace for Claude Code. Sync scripts for Codex, Gemini, and Hermes Agent. Conversion script for 8 more tools.
+    Plugin marketplace for Claude Code. Sync scripts for Codex and Hermes Agent. Conversion script for 8 more tools.
 
 -   :material-puzzle:{ .lg .middle } **Self-contained**
 
@@ -255,7 +247,7 @@ hide:
 
     ```bash
     # Add the marketplace
-    /plugin marketplace add alirezarezvani/claude-skills
+    /plugin marketplace add alexbramall/claude-skills
 
     # Install any skill bundle
     /plugin install engineering-skills@claude-code-skills
@@ -264,20 +256,13 @@ hide:
 === "OpenAI Codex"
 
     ```bash
-    npx agent-skills-cli add alirezarezvani/claude-skills --agent codex
-    ```
-
-=== "Gemini CLI"
-
-    ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
-    cd claude-skills && ./scripts/gemini-install.sh
+    npx agent-skills-cli add alexbramall/claude-skills --agent codex
     ```
 
 === "Hermes Agent"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     python scripts/sync-hermes-skills.py --verbose
     # Skills appear in /skills and /<skill-name> automatically
@@ -286,7 +271,7 @@ hide:
 === "Cursor / Windsurf / Aider"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool cursor    # or windsurf, aider
     ./scripts/install.sh --tool cursor --target /path/to/project

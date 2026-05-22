@@ -1,6 +1,6 @@
 ---
 title: "Financial Analyst Skill — Agent Skill for Finance"
-description: "Performs financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction for strategic decision-making. Use when. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Performs financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction for strategic decision-making. Use when. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Financial Analyst Skill
@@ -8,7 +8,7 @@ description: "Performs financial ratio analysis, DCF valuation, budget variance 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-calculator-variant: Finance</span>
 <span class="meta-badge">:material-identifier: `financial-analyst`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/finance/skills/financial-analyst/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/finance/skills/financial-analyst/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

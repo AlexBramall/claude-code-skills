@@ -1,6 +1,6 @@
 ---
 title: "Programmatic SEO — Agent Skill for Marketing"
-description: "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions 'programmatic SEO,' 'template. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions 'programmatic SEO,' 'template. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Programmatic SEO
@@ -8,7 +8,7 @@ description: "When the user wants to create SEO-driven pages at scale using temp
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `programmatic-seo`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/programmatic-seo/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/programmatic-seo/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

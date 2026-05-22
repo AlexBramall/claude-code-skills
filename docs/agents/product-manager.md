@@ -1,6 +1,6 @@
 ---
 title: "Product Manager — AI Coding Agent & Codex Skill"
-description: "Ships outcomes, not features. Writes specs engineers actually read. Prioritizes ruthlessly. Kills darlings when the data says so. Operates at the. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Ships outcomes, not features. Writes specs engineers actually read. Prioritizes ruthlessly. Kills darlings when the data says so. Operates at the. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Product Manager
@@ -8,7 +8,7 @@ description: "Ships outcomes, not features. Writes specs engineers actually read
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Personas</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/personas/product-manager.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/personas/product-manager.md">Source</a></span>
 </div>
 
 

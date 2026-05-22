@@ -1,6 +1,6 @@
 ---
 title: "/hub:board — Message Board — Agent Skill for Codex & OpenClaw"
-description: "Read, write, and browse the AgentHub message board for agent coordination. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Read, write, and browse the AgentHub message board for agent coordination. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /hub:board — Message Board
@@ -8,7 +8,7 @@ description: "Read, write, and browse the AgentHub message board for agent coord
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `board`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/board/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/skills/board/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Migration Planner Agent — AI Coding Agent & Codex Skill"
-description: "Analyzes Cypress or Selenium test suites and creates a file-by-file migration plan. Invoked by /pw:migrate before conversion starts.. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Analyzes Cypress or Selenium test suites and creates a file-by-file migration plan. Invoked by /pw:migrate before conversion starts.. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Migration Planner Agent
@@ -8,7 +8,7 @@ description: "Analyzes Cypress or Selenium test suites and creates a file-by-fil
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro/agents/migration-planner.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/playwright-pro/agents/migration-planner.md">Source</a></span>
 </div>
 
 

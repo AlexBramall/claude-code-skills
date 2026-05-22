@@ -1,6 +1,6 @@
 ---
 title: "Agent Designer - Multi-Agent System Architecture — Agent Skill for Codex & OpenClaw"
-description: "Use when the user asks to design multi-agent systems, create agent architectures, define agent communication patterns, or build autonomous agent. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user asks to design multi-agent systems, create agent architectures, define agent communication patterns, or build autonomous agent. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Agent Designer - Multi-Agent System Architecture
@@ -8,7 +8,7 @@ description: "Use when the user asks to design multi-agent systems, create agent
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `agent-designer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/agent-designer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/agent-designer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

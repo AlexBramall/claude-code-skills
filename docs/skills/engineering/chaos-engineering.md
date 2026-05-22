@@ -1,6 +1,6 @@
 ---
 title: "Chaos Engineering — Agent Skill for Codex & OpenClaw"
-description: "Use when planning, running, or learning from chaos engineering experiments. Triggers on 'chaos experiment', 'fault injection', 'gameday', 'resilience. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when planning, running, or learning from chaos engineering experiments. Triggers on 'chaos experiment', 'fault injection', 'gameday', 'resilience. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Chaos Engineering
@@ -8,7 +8,7 @@ description: "Use when planning, running, or learning from chaos engineering exp
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `chaos-engineering`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/chaos-engineering/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/chaos-engineering/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

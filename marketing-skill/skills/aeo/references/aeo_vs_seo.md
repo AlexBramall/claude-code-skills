@@ -60,7 +60,7 @@ If you're already doing well at SEO with E-E-A-T discipline, you're 70% of the w
 ### Invest in SEO + AEO together when:
 
 - The page is a definitive resource on a topic (definitions, comparisons, frameworks)
-- Your audience uses both Google AND ChatGPT/Perplexity for the same query
+- Your audience uses both Google AND Perplexity for the same query
 - You have author credentials to deploy
 - The topic is evergreen (E-E-A-T pays off over time)
 
@@ -90,7 +90,7 @@ If you're already doing well at SEO with E-E-A-T discipline, you're 70% of the w
 |---|---|---|
 | Google organic search | ~62% | ~52% |
 | Google AI Overviews (no click) | ~10% | ~15% |
-| ChatGPT, Perplexity, Claude (no click but cited) | ~12% | ~20% |
+| Perplexity, Claude (no click but cited) | ~12% | ~20% |
 | Direct, social, paid, other | ~16% | ~13% |
 
 **Takeaway:** ~22% of high-intent query value happens in LLM responses where the only signal you control is **being cited**. Ignoring AEO means abandoning this share to competitors.
@@ -117,9 +117,9 @@ False. Google AI Overviews use Google search as the retrieval layer. SEO investm
 
 False. AEO also requires citation density discipline, fact-first writing, primary-source positioning, and editorial standards in ways that SEO doesn't.
 
-### "Optimize for ChatGPT and you optimize for everything"
+### "Optimize for one LLM and you optimize for everything"
 
-Partially false. There's high correlation (~73%) but per-LLM optimizations exist (especially for Perplexity vs Gemini). Track per-LLM citation rates, not just aggregate.
+Partially false. There's high correlation (~73%) but per-LLM optimizations exist (especially for Perplexity vs Mistral). Track per-LLM citation rates, not just aggregate.
 
 ### "AEO doesn't matter — LLMs are unreliable"
 

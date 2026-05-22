@@ -1,6 +1,6 @@
 ---
 title: "Agent Plugin Marketplace — Codex & OpenClaw Plugins"
-description: "55 installable agent plugins for Claude Code, Codex CLI, Gemini CLI, and OpenClaw. 9 domain bundles + 46 standalone packages covering engineering, marketing, product, c-level, compliance, finance, productivity, and research. One-command install for any skill bundle."
+description: "55 installable agent plugins for Claude Code, Codex CLI, and OpenClaw. 9 domain bundles + 46 standalone packages covering engineering, marketing, product, c-level, compliance, finance, productivity, and research. One-command install for any skill bundle."
 ---
 
 <div class="skills-hero" markdown>
@@ -9,7 +9,7 @@ description: "55 installable agent plugins for Claude Code, Codex CLI, Gemini CL
 
 **55 installable plugins** — 9 domain bundles + 46 standalone packages distributed via Claude Code plugin registry and ClawHub.
 
-<p class="skills-hero-sub">Install entire skill domains or individual tools with a single command. Compatible with Claude Code, OpenAI Codex, Gemini CLI, and OpenClaw.</p>
+<p class="skills-hero-sub">Install entire skill domains or individual tools with a single command. Compatible with Claude Code, OpenAI Codex, and OpenClaw.</p>
 
 </div>
 
@@ -41,7 +41,7 @@ description: "55 installable agent plugins for Claude Code, Codex CLI, Gemini CL
 
     ---
 
-    Claude Code, OpenAI Codex, Gemini CLI, OpenClaw — single repo, all platforms
+    Claude Code, OpenAI Codex, OpenClaw — single repo, all platforms
 
 </div>
 
@@ -53,7 +53,7 @@ description: "55 installable agent plugins for Claude Code, Codex CLI, Gemini CL
 
     ```bash
     # Add the marketplace
-    /plugin marketplace add alirezarezvani/claude-skills
+    /plugin marketplace add alexbramall/claude-skills
 
     # Install a domain bundle
     /plugin install engineering-skills@claude-code-skills
@@ -65,23 +65,15 @@ description: "55 installable agent plugins for Claude Code, Codex CLI, Gemini CL
 === "OpenAI Codex"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/codex-install.sh
-    ```
-
-=== "Gemini CLI"
-
-    ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
-    cd claude-skills
-    python3 scripts/sync-gemini-skills.py --verbose
     ```
 
 === "OpenClaw"
 
     ```bash
-    curl -sL https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/scripts/openclaw-install.sh | bash
+    curl -sL https://raw.githubusercontent.com/alexbramall/claude-skills/main/scripts/openclaw-install.sh | bash
     ```
 
 ---
@@ -367,7 +359,6 @@ Two approved extension fields permitted (per CLAUDE.md ClawHub rule #5):
 |----------|:-:|:-:|:-:|:-:|
 | **Claude Code** | :material-check: | :material-check: | :material-check: | :material-check: |
 | **OpenAI Codex** | :material-check: | :material-check: | :material-close: | :material-close: |
-| **Gemini CLI** | :material-check: | :material-check: | :material-close: | :material-close: |
 | **OpenClaw** | :material-check: | :material-check: | :material-close: | :material-close: |
 
 !!! tip "Full feature support"
@@ -461,4 +452,4 @@ Two approved extension fields permitted (per CLAUDE.md ClawHub rule #5):
     [ClawHub](https://clawhub.com) is the public registry for Claude Code plugins. Think of it like npm for AI agent skills. The `cs-` prefix is used only when a plugin slug conflicts with another publisher.
 
 ??? question "Can I use skills without installing anything?"
-    Yes. We have [6 Custom GPTs for ChatGPT](../custom-gpts.md) that package Agent Skills into a conversational interface — no installation, no API keys. Just click and chat.
+    Yes. Clone the repository and run any of the Python tools directly — they are all stdlib-only and need no installation.

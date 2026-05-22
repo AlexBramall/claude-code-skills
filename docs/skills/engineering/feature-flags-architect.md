@@ -1,6 +1,6 @@
 ---
 title: "Feature Flags Architect — Agent Skill for Codex & OpenClaw"
-description: "Use when adding, retiring, or auditing feature flags. Triggers on 'add a flag', 'ship behind a flag', 'rollout plan', 'kill switch', 'stale flags'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when adding, retiring, or auditing feature flags. Triggers on 'add a flag', 'ship behind a flag', 'rollout plan', 'kill switch', 'stale flags'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Feature Flags Architect
@@ -8,7 +8,7 @@ description: "Use when adding, retiring, or auditing feature flags. Triggers on 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `feature-flags-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/feature-flags-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/feature-flags-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

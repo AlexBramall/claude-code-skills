@@ -1,6 +1,6 @@
 ---
 title: "knowledge-ops — Claude Code Plugin & Agent Skill"
-description: "Use when a Head of Ops, Knowledge Manager, or TPM-Internal needs to author, validate, or clean up company SOPs and internal runbooks (procurement. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when a Head of Ops, Knowledge Manager, or TPM-Internal needs to author, validate, or clean up company SOPs and internal runbooks (procurement. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # knowledge-ops
@@ -8,7 +8,7 @@ description: "Use when a Head of Ops, Knowledge Manager, or TPM-Internal needs t
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `knowledge-ops`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/knowledge-ops/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/knowledge-ops/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

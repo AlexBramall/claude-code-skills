@@ -139,7 +139,7 @@ Every v2.8.0 SKILL.md ships a **"Forcing-question library"** section: 5–7 cite
 
 Final housekeeping to take v2.8.0 from "Sprint 2 complete" to "release-ready":
 
-- **Cross-platform sync** — `scripts/sync-codex-skills.py`, `scripts/sync-gemini-skills.py`, and `scripts/sync-hermes-skills.py` extended to recognize `business-operations/` and `commercial/` top-level domains. Codex symlinks regenerated for 15 new skills; Gemini index expanded by 30 entries.
+- **Cross-platform sync** — `scripts/sync-codex-skills.py` and `scripts/sync-hermes-skills.py` extended to recognize `business-operations/` and `commercial/` top-level domains. Codex symlinks regenerated for 15 new skills.
 - **Docs generation** — `scripts/generate-docs.py` extended with Pass 2 command discovery walking `<domain>/commands/<cmd>.md` (v2.8.0 pattern) AND `<domain>/<skill>/commands/<cmd>.md` (v2.7.0 pattern). Now generates 311 skill pages + 75 agent pages + 69 command pages (was 311 + 73 + 34) across **14 domains**. The previously-missing v2.7.0 commands (capture, pulse, landing, etc.) plus all v2.8.0 commands now have rendered MkDocs pages.
 - **MkDocs nav** — `mkdocs.yml` updated with new "Business Operations" and "Commercial" sections (14 sub-skill entries), 2 new orchestrator agents, and 17 new slash commands.
 - **Plugin manifest validation** — both `business-operations/.claude-plugin/plugin.json` and `commercial/.claude-plugin/plugin.json` pass `scripts/check_plugin_json.py --all` cleanly (recognized `source` extension field per PR #690).
@@ -186,11 +186,11 @@ This is the second round of the same Claude Code path-validator tightening (roun
 
 ### Added
 
-**Ported `alirezarezvani/aeo-box` after a full component audit.** Two new skills, one preserved megaprompt, and a Hermes Agent install/configure walkthrough.
+**Ported `alexbramall/aeo-box` after a full component audit.** Two new skills, one preserved megaprompt, and a Hermes Agent install/configure walkthrough.
 
 #### `marketing-skill/skills/aeo/` — Answer Engine Optimization
 
-A discipline distinct from SEO. AEO optimizes content for **citation** in LLM-generated responses (ChatGPT, Perplexity, Claude, Gemini, Mistral); SEO optimizes for search rankings. New 8th pod in marketing-skill.
+A discipline distinct from SEO. AEO optimizes content for **citation** in LLM-generated responses (Perplexity, Claude, Mistral); SEO optimizes for search rankings. New 8th pod in marketing-skill.
 
 - `aeo_audit.py` — E-E-A-T + structure scoring, 0-100 composite with letter grade. 8 industries with calibrated thresholds (YMYL industries 85+, SaaS/b2b/media 70, ecommerce 65).
 - `aeo_optimizer.py` — Content rewriting in 3 modes (conservative/balanced/aggressive). Auto-injects schema.org Article + FAQPage JSON-LD.
@@ -825,7 +825,7 @@ The `general-counsel-advisor` skill and `cs-general-counsel-advisor` agent are *
 - **17 /cs:* slash commands** delivered as sub-skills under `c-level-agents/skills/`:
   - **Forcing-question office hours (8):** `/cs:office-hours` (YC-style 6-question intake), `/cs:cfo-review`, `/cs:cmo-review`, `/cs:cpo-review`, `/cs:cro-review`, `/cs:cto-review`, `/cs:ciso-review`, `/cs:gc-review` (General Counsel — a lane gstack has zero of)
   - **Strategic sprint pipeline (5):** `/cs:brief` → `/cs:boardroom` (6-phase deliberation with Phase 2 isolation + devil's advocate pass) → `/cs:decide` (two-layer memory log with preserved dissent) → `/cs:execute` (90-day plan with weekly milestones + DRIs) → `/cs:post-mortem` (scored against pre-committed criteria and revisited dissent)
-  - **Meta + safety (4):** `/cs:founder-mode` (auto-router — the killer command), `/cs:onboard` (12-question founder interview → `~/.claude/company-context.md`), `/cs:cross-eval` (multi-model consensus with graceful degradation to Claude-only adversarial mode when Codex/Gemini absent), `/cs:freeze` (cooldown lock on irreversible decisions with `/cs:unfreeze` audit trail)
+  - **Meta + safety (4):** `/cs:founder-mode` (auto-router — the killer command), `/cs:onboard` (12-question founder interview → `~/.claude/company-context.md`), `/cs:cross-eval` (multi-model consensus with graceful degradation to Claude-only adversarial mode when Codex absent), `/cs:freeze` (cooldown lock on irreversible decisions with `/cs:unfreeze` audit trail)
 - **References:** `c-level-agents/references/persona-voices.md` (voice specs per role — moderate aggression: bookend opening + closing, neutral analysis body) and `c-level-agents/references/llm-wiki-bridge.md` (Markdown-only persistent memory via `llm-wiki` — the answer to gstack's gbrain Postgres+pgvector dependency).
 - **c-level-skills marketplace entry** description expanded and version bumped to v2.5.0 to reflect the bundled plugin layer.
 
@@ -902,7 +902,7 @@ Garry Tan's `gstack` (~66K stars) demonstrated the power of slash-command-first,
 - **MkDocs docs site:** 269 generated pages, 301 HTML pages
 - All domain plugin.json files updated to v2.2.0
 - Marketplace description updated with new skill counts
-- Codex CLI and Gemini CLI indexes re-synced
+- Codex CLI index re-synced
 
 ### Documentation
 - Root CLAUDE.md, README.md, docs/index.md, docs/getting-started.md updated with new counts
@@ -941,7 +941,7 @@ Garry Tan's `gstack` (~66K stars) demonstrated the power of slash-command-first,
 
 ### Added
 - `landing-page-generator/SKILL.md` — Brand voice analysis as prerequisite step in generation workflow
-- Codex and Gemini skill indexes re-synced with updated SKILL.md content
+- Codex skill index re-synced with updated SKILL.md content
 
 ### Backward Compatibility
 - `--format html` still works for landing page scaffolder (TSX is new default)
@@ -1284,11 +1284,11 @@ Major rewrite of existing skills following Anthropic's agent skills specificatio
 
 ---
 
-[Unreleased]: https://github.com/alirezarezvani/claude-skills/compare/v2.1.2...HEAD
-[2.1.2]: https://github.com/alirezarezvani/claude-skills/compare/v2.1.1...v2.1.2
-[2.1.1]: https://github.com/alirezarezvani/claude-skills/compare/v2.0.0...v2.1.1
-[2.0.0]: https://github.com/alirezarezvani/claude-skills/compare/v1.0.2...v2.0.0
-[1.1.0]: https://github.com/alirezarezvani/claude-skills/compare/v1.0.1...v1.1.0
-[1.0.2]: https://github.com/alirezarezvani/claude-skills/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/alirezarezvani/claude-skills/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/alirezarezvani/claude-skills/releases/tag/v1.0.0
+[Unreleased]: https://github.com/alexbramall/claude-skills/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/alexbramall/claude-skills/compare/v2.1.1...v2.1.2
+[2.1.1]: https://github.com/alexbramall/claude-skills/compare/v2.0.0...v2.1.1
+[2.0.0]: https://github.com/alexbramall/claude-skills/compare/v1.0.2...v2.0.0
+[1.1.0]: https://github.com/alexbramall/claude-skills/compare/v1.0.1...v1.1.0
+[1.0.2]: https://github.com/alexbramall/claude-skills/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/alexbramall/claude-skills/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/alexbramall/claude-skills/releases/tag/v1.0.0

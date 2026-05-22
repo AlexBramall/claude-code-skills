@@ -2,9 +2,9 @@
 
 **313 production-ready Claude Code skills, plugins, and agent skills for 12 AI coding tools.**
 
-The most comprehensive open-source library of Claude Code skills and agent plugins — also works with OpenAI Codex, Gemini CLI, Cursor, and 7 more coding agents. Reusable expertise packages covering engineering, DevOps, marketing (incl. v2.7.3 AEO — Answer Engine Optimization for LLM citation), security (PreToolUse hooks), compliance, C-level advisory (incl. founder-mode CFO/CMO/CRO/CPO/COO/CHRO/CISO/GC/CDO/CAIO/CCO/VPE personas + 21 /cs:* slash commands), productivity (capture/email/reflect), and a complete research stack (litreview/grants/dossier/patent/syllabus/pulse/notebooklm + hybrid router).
+The most comprehensive open-source library of Claude Code skills and agent plugins — also works with OpenAI Codex, Cursor, and 7 more coding agents. Reusable expertise packages covering engineering, DevOps, marketing (incl. v2.7.3 AEO — Answer Engine Optimization for LLM citation), security (PreToolUse hooks), compliance, C-level advisory (incl. founder-mode CFO/CMO/CRO/CPO/COO/CHRO/CISO/GC/CDO/CAIO/CCO/VPE personas + 21 /cs:* slash commands), productivity (capture/email/reflect), and a complete research stack (litreview/grants/dossier/patent/syllabus/pulse/notebooklm + hybrid router).
 
-**Works with:** Claude Code · OpenAI Codex · Gemini CLI · OpenClaw · Hermes Agent[^hermes] · Cursor · Aider · Windsurf · Kilo Code · OpenCode · Augment · Antigravity
+**Works with:** Claude Code · OpenAI Codex  · OpenClaw · Hermes Agent[^hermes] · Cursor · Aider · Windsurf · Kilo Code · OpenCode · Augment · Antigravity
 
 [^hermes]: Hermes Agent is **BYO-sync tier**: the repo ships a pre-generated `.hermes/skills/claude-skills/` tree (305 skills across 12 domains as of v2.7.3), but you run `python scripts/sync-hermes-skills.py` once locally to install into `~/.hermes/skills/`. Uses the same agentskills.io SKILL.md standard — no format conversion.
 
@@ -13,7 +13,7 @@ The most comprehensive open-source library of Claude Code skills and agent plugi
 [![Agents](https://img.shields.io/badge/Agents-46+-blue?style=for-the-badge)](#agents)
 [![Personas](https://img.shields.io/badge/Personas-7-purple?style=for-the-badge)](#personas)
 [![Commands](https://img.shields.io/badge/Commands-60+-orange?style=for-the-badge)](#commands)
-[![Stars](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=for-the-badge)](https://github.com/alirezarezvani/claude-skills/stargazers)
+[![Stars](https://img.shields.io/github/stars/alexbramall/claude-skills?style=for-the-badge)](https://github.com/alexbramall/claude-skills/stargazers)
 [![SkillCheck Validated](https://img.shields.io/badge/SkillCheck-Validated-4c1?style=for-the-badge)](https://getskillcheck.com)
 
 > **5,200+ GitHub stars** — the most comprehensive open-source Claude Code skills & agent plugins library.
@@ -28,7 +28,7 @@ Claude Code skills (also called agent skills or coding agent plugins) are modula
 - **Python tools** — ~402 CLI scripts (all stdlib-only, zero pip installs)
 - **Reference docs** — templates, checklists, and domain-specific knowledge
 
-**One repo, eleven platforms.** Works natively as Claude Code plugins, Codex agent skills, Gemini CLI skills, and converts to 8 more tools via `scripts/convert.sh`. All ~402 Python tools run anywhere Python runs.
+**One repo, ten platforms.** Works natively as Claude Code plugins, Codex agent skills, and converts to 8 more tools via `scripts/convert.sh`. All ~402 Python tools run anywhere Python runs.
 
 ### Skills vs Agents vs Personas
 
@@ -45,25 +45,11 @@ All three work together. See [Orchestration](#orchestration) for how to combine 
 
 ## Quick Install
 
-### Gemini CLI (New)
-
-```bash
-# Clone the repository
-git clone https://github.com/alirezarezvani/claude-skills.git
-cd claude-skills
-
-# Run the setup script
-./scripts/gemini-install.sh
-
-# Start using skills
-> activate_skill(name="senior-architect")
-```
-
 ### Claude Code (Recommended)
 
 ```bash
 # Add the marketplace
-/plugin marketplace add alirezarezvani/claude-skills
+/plugin marketplace add alexbramall/claude-skills
 
 # Install by domain
 /plugin install engineering-skills@claude-code-skills          # 24 core engineering
@@ -86,20 +72,20 @@ cd claude-skills
 ### OpenAI Codex
 
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills --agent codex
+npx agent-skills-cli add alexbramall/claude-skills --agent codex
 # Or: git clone + ./scripts/codex-install.sh
 ```
 
 ### OpenClaw
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/scripts/openclaw-install.sh)
+bash <(curl -s https://raw.githubusercontent.com/alexbramall/claude-skills/main/scripts/openclaw-install.sh)
 ```
 
 ### Manual Installation
 
 ```bash
-git clone https://github.com/alirezarezvani/claude-skills.git
+git clone https://github.com/alexbramall/claude-skills.git
 # Copy any skill folder to ~/.claude/skills/ (Claude Code) or ~/.codex/skills/ (Codex)
 ```
 
@@ -117,7 +103,7 @@ git clone https://github.com/alirezarezvani/claude-skills.git
 | **Windsurf** | `.windsurf/skills/` | `./scripts/install.sh --tool windsurf --target .` |
 | **OpenCode** | `.opencode/skills/` | `./scripts/install.sh --tool opencode --target .` |
 | **Augment** | `.augment/rules/` | `./scripts/install.sh --tool augment --target .` |
-| **Antigravity** | `~/.gemini/antigravity/skills/` | `./scripts/install.sh --tool antigravity` |
+| **Antigravity** | `~/.antigravity/skills/` | `./scripts/install.sh --tool antigravity` |
 | **Hermes Agent** | `~/.hermes/skills/` | `python scripts/sync-hermes-skills.py --verbose` |
 
 **How it works:**
@@ -330,8 +316,8 @@ python3 product-team/landing-page-generator/scripts/landing_page_scaffolder.py c
 
 | Project | Description |
 |---------|-------------|
-| [**Claude Code Skills & Agents Factory**](https://github.com/alirezarezvani/claude-code-skills-agents-factory) | Methodology for building skills at scale |
-| [**Claude Code Tresor**](https://github.com/alirezarezvani/claude-code-tresor) | Productivity toolkit with 60+ prompt templates |
+| [**Alex Bramall on GitHub**](https://github.com/AlexBramall) | More projects and methodology |
+| [**Claude Code Tresor**](https://github.com/alexbramall/claude-code-tresor) | Productivity toolkit with 60+ prompt templates |
 | [**Product Manager Skills**](https://github.com/Digidai/product-manager-skills) | Senior PM agent with 6 knowledge domains, 12 templates, 30+ frameworks — discovery, strategy, delivery, SaaS metrics, career coaching, AI product craft |
 | [**toprank**](https://github.com/nowork-studio/toprank) | 9 SEO and Google Ads skills for Claude Code — connects Google Search Console, PageSpeed Insights, and Google Ads API; ships meta tag, schema markup, and keyword bid fixes to source or CMS. MIT, 107 stars |
 
@@ -340,10 +326,10 @@ python3 product-team/landing-page-generator/scripts/landing_page_scaffolder.py c
 ## FAQ
 
 **How do I install Claude Code plugins?**
-Add the marketplace with `/plugin marketplace add alirezarezvani/claude-skills`, then install any skill bundle with `/plugin install <name>@claude-code-skills`.
+Add the marketplace with `/plugin marketplace add alexbramall/claude-skills`, then install any skill bundle with `/plugin install <name>@claude-code-skills`.
 
 **Do these skills work with OpenAI Codex / Cursor / Windsurf / Aider?**
-Yes. Skills work natively with 12 tools: Claude Code, OpenAI Codex, Gemini CLI, OpenClaw, Hermes Agent, Cursor, Aider, Windsurf, Kilo Code, OpenCode, Augment, and Antigravity. Hermes Agent uses the same agentskills.io SKILL.md standard — run `python scripts/sync-hermes-skills.py` to install. For other tools run `./scripts/convert.sh --tool all` then `./scripts/install.sh --tool <name>`. See [Multi-Tool Integrations](https://alirezarezvani.github.io/claude-skills/integrations/) for details.
+Yes. Skills work natively with 12 tools: Claude Code, OpenAI Codex, OpenClaw, Hermes Agent, Cursor, Aider, Windsurf, Kilo Code, OpenCode, Augment, and Antigravity. Hermes Agent uses the same agentskills.io SKILL.md standard — run `python scripts/sync-hermes-skills.py` to install. For other tools run `./scripts/convert.sh --tool all` then `./scripts/install.sh --tool <name>`. See [Multi-Tool Integrations](https://alexbramall.github.io/claude-skills/integrations/) for details.
 
 **Will updating break my installation?**
 No. We follow semantic versioning and maintain backward compatibility within patch releases. Existing script arguments, plugin source paths, and SKILL.md structures are never changed in patch versions. See the [CHANGELOG](CHANGELOG.md) for details on each release.
@@ -352,7 +338,7 @@ No. We follow semantic versioning and maintain backward compatibility within pat
 Yes. All ~402 Python CLI tools use the standard library only — zero pip installs required. Every script is verified to run with `--help`.
 
 **How do I create my own Claude Code skill?**
-Each skill is a folder with a `SKILL.md` (frontmatter + instructions), optional `scripts/`, `references/`, and `assets/`. See the [Skills & Agents Factory](https://github.com/alirezarezvani/claude-code-skills-agents-factory) for a step-by-step guide.
+Each skill is a folder with a `SKILL.md` (frontmatter + instructions), optional `scripts/`, `references/`, and `assets/`.
 
 ---
 
@@ -376,8 +362,8 @@ MIT — see [LICENSE](LICENSE) for details.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=alirezarezvani/claude-skills&type=Date)](https://star-history.com/#alirezarezvani/claude-skills&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=alexbramall/claude-skills&type=Date)](https://star-history.com/#alexbramall/claude-skills&Date)
 
 ---
 
-**Built by [Alireza Rezvani](https://alirezarezvani.com)** · [Medium](https://alirezarezvani.medium.com) · [Twitter](https://twitter.com/nginitycloud)
+**Built by [Alex Bramall](https://alexbramall.com)** · [Medium](https://alexbramall.medium.com) · [Twitter](https://twitter.com/nginitycloud)

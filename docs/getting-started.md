@@ -1,6 +1,6 @@
 ---
-title: Install Agent Skills — Codex, Gemini CLI, OpenClaw Setup
-description: "How to install 313 Claude Code skills and agent plugins for 12 AI coding tools. Step-by-step setup for Claude Code, OpenAI Codex, Gemini CLI, OpenClaw, Cursor, Aider, Windsurf, and more. v2.7.3 adds AEO (Answer Engine Optimization) + security-guidance PreToolUse hook."
+title: Install Agent Skills — Codex, OpenClaw Setup
+description: "How to install 313 Claude Code skills and agent plugins for 12 AI coding tools. Step-by-step setup for Claude Code, OpenAI Codex, OpenClaw, Cursor, Aider, Windsurf, and more. v2.7.3 adds AEO (Answer Engine Optimization) + security-guidance PreToolUse hook."
 ---
 
 # Getting Started
@@ -14,7 +14,7 @@ Choose your platform and follow the steps:
     <ol class="install-steps">
       <li>
         <strong>Add the marketplace</strong>
-        <pre><code>/plugin marketplace add alirezarezvani/claude-skills</code></pre>
+        <pre><code>/plugin marketplace add alexbramall/claude-skills</code></pre>
       </li>
       <li>
         <strong>Install the skills you need</strong>
@@ -28,33 +28,20 @@ Choose your platform and follow the steps:
 === "OpenAI Codex"
 
     ```bash
-    npx agent-skills-cli add alirezarezvani/claude-skills --agent codex
+    npx agent-skills-cli add alexbramall/claude-skills --agent codex
     ```
 
     Or clone and install manually:
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     ./scripts/codex-install.sh
-    ```
-
-=== "Gemini CLI"
-
-    ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
-    ./scripts/gemini-install.sh
-    ```
-
-    Or use the sync script to generate the skills index:
-
-    ```bash
-    python3 scripts/sync-gemini-skills.py
     ```
 
 === "OpenClaw"
 
     ```bash
-    bash <(curl -s https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/scripts/openclaw-install.sh)
+    bash <(curl -s https://raw.githubusercontent.com/alexbramall/claude-skills/main/scripts/openclaw-install.sh)
     ```
 
 === "Hermes Agent"
@@ -62,7 +49,7 @@ Choose your platform and follow the steps:
     [Hermes Agent](https://github.com/NousResearch/hermes-agent) uses the same agentskills.io SKILL.md standard — no format conversion needed.
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     python scripts/sync-hermes-skills.py --verbose
     ```
@@ -80,7 +67,7 @@ Choose your platform and follow the steps:
 === "Cursor"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool cursor
     ./scripts/install.sh --tool cursor --target /path/to/project
@@ -89,7 +76,7 @@ Choose your platform and follow the steps:
 === "Aider"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool aider
     ./scripts/install.sh --tool aider --target /path/to/project
@@ -98,7 +85,7 @@ Choose your platform and follow the steps:
 === "Windsurf"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool windsurf
     ./scripts/install.sh --tool windsurf --target /path/to/project
@@ -107,7 +94,7 @@ Choose your platform and follow the steps:
 === "Kilo Code"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool kilocode
     ./scripts/install.sh --tool kilocode --target /path/to/project
@@ -116,7 +103,7 @@ Choose your platform and follow the steps:
 === "OpenCode"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool opencode
     ./scripts/install.sh --tool opencode --target /path/to/project
@@ -125,7 +112,7 @@ Choose your platform and follow the steps:
 === "Augment"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool augment
     ./scripts/install.sh --tool augment --target /path/to/project
@@ -134,7 +121,7 @@ Choose your platform and follow the steps:
 === "Antigravity"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     ./scripts/convert.sh --tool antigravity
     ./scripts/install.sh --tool antigravity
@@ -143,7 +130,7 @@ Choose your platform and follow the steps:
 === "Manual"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     # Copy any skill folder to ~/.claude/skills/
     ```
 
@@ -249,7 +236,7 @@ my-skill/
   assets/        # Templates (optional)
 ```
 
-See the [Skills & Agents Factory](https://github.com/alirezarezvani/claude-code-skill-factory) for a complete guide.
+See the [Skills & Agents Factory](https://github.com/alexbramall/claude-code-skill-factory) for a complete guide.
 
 <hr class="section-divider">
 
@@ -270,11 +257,6 @@ See the [Skills & Agents Factory](https://github.com/alirezarezvani/claude-code-
 ??? question "Will upgrading to v2.2.0 break my setup?"
     No. v2.2.0 is fully backward compatible. Existing SKILL.md files, scripts, and references are unchanged. New skills (security suite, self-eval) are additive only.
 
-??? question "Does this work with Gemini CLI?"
-    Yes. Run `./scripts/gemini-install.sh` to set up skills for Gemini CLI. A sync script (`scripts/sync-gemini-skills.py`) generates the skills index automatically.
-
 ??? question "Does this work with Cursor, Windsurf, Aider, or other tools?"
     Yes. All 313 skills can be converted to native formats for Cursor, Aider, Kilo Code, Windsurf, OpenCode, Augment, and Antigravity. Run `./scripts/convert.sh --tool all` and then install with `./scripts/install.sh --tool <name>`. See [Multi-Tool Integrations](integrations.md) for details.
 
-??? question "Can I use Agent Skills in ChatGPT?"
-    Yes. We have [6 Custom GPTs](custom-gpts.md) that bring Agent Skills directly into ChatGPT — no installation needed. Just click and start chatting.

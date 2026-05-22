@@ -1,6 +1,6 @@
 ---
 title: "C-Level Advisory Ecosystem — Agent Skill for Executives"
-description: "10 C-level advisory agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. CEO, CTO, COO, CPO, CMO, CFO, CRO, CISO, CHRO."
+description: "10 C-level advisory agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw. CEO, CTO, COO, CPO, CMO, CFO, CRO, CISO, CHRO."
 ---
 
 # C-Level Advisory Ecosystem
@@ -8,7 +8,7 @@ description: "10 C-level advisory agent skills and plugins for Claude Code, Code
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `c-level-skills`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/c-level-skills/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/c-level-skills/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

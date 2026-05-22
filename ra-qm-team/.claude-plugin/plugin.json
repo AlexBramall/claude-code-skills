@@ -1,13 +1,13 @@
 {
   "name": "ra-qm-skills",
-  "description": "14 regulatory affairs & quality management skills for HealthTech/MedTech: ISO 13485 QMS, MDR 2017/745, FDA 510(k)/PMA, GDPR/DSGVO, ISO 27001 ISMS, SOC 2, CAPA management, risk management, clinical evaluation, and more. Agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw.",
+  "description": "14 regulatory affairs & quality management skills for HealthTech/MedTech: ISO 13485 QMS, MDR 2017/745, FDA 510(k)/PMA, GDPR/DSGVO, ISO 27001 ISMS, SOC 2, CAPA management, risk management, clinical evaluation, and more. Agent skill and plugin for Claude Code, Codex, Cursor, OpenClaw.",
   "version": "2.2.3",
   "author": {
-    "name": "Alireza Rezvani",
-    "url": "https://alirezarezvani.com"
+    "name": "Alex Bramall",
+    "url": "https://alexbramall.com"
   },
-  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team",
-  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "homepage": "https://github.com/alexbramall/claude-skills/tree/main/ra-qm-team",
+  "repository": "https://github.com/alexbramall/claude-skills",
   "license": "MIT",
   "skills": ["./skills"]
 }

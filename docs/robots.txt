@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alirezarezvani.github.io/claude-skills/sitemap.xml
+Sitemap: https://alexbramall.github.io/claude-skills/sitemap.xml

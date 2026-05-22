@@ -5,7 +5,7 @@ description: "Install Claude Code skills and agent plugins in Hermes Agent, Curs
 
 # Multi-Tool Integrations
 
-All 311 skills in this repository work natively with **8 AI coding tools** beyond Claude Code, Codex, Gemini CLI, and OpenClaw. Hermes Agent uses the same agentskills.io SKILL.md standard — no conversion needed. For the other 7 tools, a conversion script adapts the format each tool expects while preserving skill instructions, workflows, and supporting files.
+All 311 skills in this repository work natively with **8 AI coding tools** beyond Claude Code, Codex, and OpenClaw. Hermes Agent uses the same agentskills.io SKILL.md standard — no conversion needed. For the other 7 tools, a conversion script adapts the format each tool expects while preserving skill instructions, workflows, and supporting files.
 
 <div class="grid cards" markdown>
 
@@ -82,7 +82,7 @@ All 311 skills in this repository work natively with **8 AI coding tools** beyon
 ### 1. Convert
 
 ```bash
-git clone https://github.com/alirezarezvani/claude-skills.git
+git clone https://github.com/alexbramall/claude-skills.git
 cd claude-skills
 
 # Convert all skills for all tools (~15 seconds)
@@ -594,7 +594,7 @@ If you don't have Hermes Agent installed yet, set it up first:
 === "Sync script (recommended)"
 
     ```bash
-    git clone https://github.com/alirezarezvani/claude-skills.git
+    git clone https://github.com/alexbramall/claude-skills.git
     cd claude-skills
     python scripts/sync-hermes-skills.py --verbose
     ```

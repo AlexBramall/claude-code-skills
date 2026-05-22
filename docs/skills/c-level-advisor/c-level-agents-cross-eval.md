@@ -1,6 +1,6 @@
 ---
 title: "/cs:cross-eval — Multi-Model Consensus — Agent Skill for Executives"
-description: "/cs:cross-eval <memo> — Multi-model consensus on a board memo or strategy brief. Claude + Codex + Gemini cross-review with graceful degradation."
+description: "/cs:cross-eval <memo> — Multi-model consensus on a board memo or strategy brief. Claude + Codex cross-review with graceful degradation."
 ---
 
 # /cs:cross-eval — Multi-Model Consensus
@@ -8,7 +8,7 @@ description: "/cs:cross-eval <memo> — Multi-model consensus on a board memo or
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `cross-eval`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/cross-eval/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/cross-eval/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -36,8 +36,6 @@ The command tries to invoke each available model in order:
 
 1. **Claude** (primary, always available) — the boardroom's native voice
 2. **Codex / OpenAI** (if `OPENAI_API_KEY` or `codex` CLI available)
-3. **Gemini** (if `GEMINI_API_KEY` or `gemini` CLI available)
-
 If only Claude is available, the command runs **Claude-only with adversarial mode** — same model, different prompt seeds — and clearly labels the output as single-model.
 
 ## Workflow
@@ -59,14 +57,13 @@ Saved to `~/.claude/cross-eval/YYYY-MM-DD-<slug>.md`:
 # Cross-Eval: <memo title>
 **Date:** YYYY-MM-DD
 **Memo reviewed:** <link>
-**Models invoked:** Claude / Codex / Gemini (or noted fallbacks)
+**Models invoked:** Claude / Codex (or noted fallbacks)
 
 ## Vote Tally
 | Model | Vote | Confidence |
 |---|---|---|
 | Claude | APPROVE | High |
 | Codex | DEFER | Med |
-| Gemini | APPROVE | Low |
 
 ## Consensus Concerns (≥2 models flagged)
 1. <concern> — flagged by Claude + Codex
@@ -74,7 +71,6 @@ Saved to `~/.claude/cross-eval/YYYY-MM-DD-<slug>.md`:
 
 ## Divergent Concerns (1 model flagged)
 - <Codex only:> <concern> — worth a second look
-- <Gemini only:> <concern> — likely noise, but check
 
 ## Consensus Supports (≥2 models endorsed)
 1. <support>
@@ -92,7 +88,7 @@ Saved to `~/.claude/cross-eval/YYYY-MM-DD-<slug>.md`:
 
 ## Why This Matters
 
-Single-model recommendations have systematic biases. Claude trends helpful and may under-weight risk. Codex (OpenAI) trends more cautious on emerging-market and regulatory topics. Gemini trends more cautious on technical scale claims. Disagreement is signal, not noise.
+Single-model recommendations have systematic biases. Claude trends helpful and may under-weight risk. Codex (OpenAI) trends more cautious on emerging-market and regulatory topics. Disagreement is signal, not noise.
 
 This is the **safety net before irreversibility** — not a replacement for outside counsel or a real board.
 
@@ -118,7 +114,7 @@ This is weaker than true multi-model. Treat the result as suggestive, not conclu
 
 ## Related
 
-- Skills: [`board-meeting`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/board-meeting/SKILL.md), [`executive-mentor`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor)
+- Skills: [`board-meeting`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/board-meeting/SKILL.md), [`executive-mentor`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/executive-mentor)
 - Inspiration: gstack's `/codex` cross-review pattern (adapted to business memos)
 
 ---

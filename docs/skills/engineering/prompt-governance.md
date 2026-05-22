@@ -1,6 +1,6 @@
 ---
 title: "Prompt Governance — Agent Skill for Codex & OpenClaw"
-description: "Use when managing prompts in production at scale: versioning prompts, running A/B tests on prompts, building prompt registries, preventing prompt. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when managing prompts in production at scale: versioning prompts, running A/B tests on prompts, building prompt registries, preventing prompt. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Prompt Governance
@@ -8,7 +8,7 @@ description: "Use when managing prompts in production at scale: versioning promp
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `prompt-governance`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/prompt-governance/skills/prompt-governance/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/prompt-governance/skills/prompt-governance/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

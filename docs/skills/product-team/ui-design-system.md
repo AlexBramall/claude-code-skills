@@ -1,6 +1,6 @@
 ---
 title: "UI Design System — Agent Skill for Product Teams"
-description: "UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, and. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, and. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # UI Design System
@@ -8,7 +8,7 @@ description: "UI design system toolkit for Senior UI Designer including design t
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `ui-design-system`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/ui-design-system/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/ui-design-system/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

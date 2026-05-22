@@ -2,8 +2,8 @@
 """
 citation_tracker.py — Local-first citation ledger for AEO.
 
-Tracks when/where your content gets cited by LLMs (ChatGPT, Perplexity,
-Claude, Gemini, Mistral). Stores entries in ~/.aeo-data/citations.json
+Tracks when/where your content gets cited by LLMs (Perplexity,
+Claude, Mistral). Stores entries in ~/.aeo-data/citations.json
 (local, no telemetry). Stdlib only.
 
 Actions:
@@ -238,8 +238,8 @@ def _run_sample():
         add_citation("https://example.com/blog/aeo-guide", "perplexity",
                      "what is answer engine optimization", "2026-05-10",
                      notes="cited in first half of response")
-        add_citation("https://example.com/blog/aeo-guide", "chatgpt",
-                     "how to optimize content for ChatGPT", "2026-05-12")
+        add_citation("https://example.com/blog/aeo-guide", "mistral",
+                     "how to optimize content for LLM citation", "2026-05-12")
         add_citation("https://example.com/blog/aeo-guide", "claude",
                      "AEO vs SEO differences", "2026-05-15")
         add_citation("https://example.com/blog/aeo-guide", "perplexity",

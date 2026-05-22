@@ -1,6 +1,6 @@
 ---
 title: "CHRO Advisor — Agent Skill for Executives"
-description: "People leadership for scaling companies. Hiring strategy, compensation design, org structure, culture, and retention. Use when building hiring plans. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "People leadership for scaling companies. Hiring strategy, compensation design, org structure, culture, and retention. Use when building hiring plans. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # CHRO Advisor
@@ -8,7 +8,7 @@ description: "People leadership for scaling companies. Hiring strategy, compensa
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `chro-advisor`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/chro-advisor/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/chro-advisor/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

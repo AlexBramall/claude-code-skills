@@ -13,7 +13,7 @@ All plugins listed here are open-source (MIT), tested in production, and install
 
 ## What's the Difference Between Plugins and Skills?
 
-**Claude Code plugins** use the `.claude-plugin/plugin.json` format and install via `/plugin install`. **Agent skills** use `SKILL.md` files and work across Claude Code, Codex, Gemini CLI, Cursor, and 8 other coding agents.
+**Claude Code plugins** use the `.claude-plugin/plugin.json` format and install via `/plugin install`. **Agent skills** use `SKILL.md` files and work across Claude Code, Codex, Cursor, and 8 other coding agents.
 
 This repo provides **both formats** — every skill includes a `.claude-plugin` directory for native Claude Code plugin support, plus a `SKILL.md` for cross-platform compatibility.
 
@@ -23,7 +23,7 @@ This repo provides **both formats** — every skill includes a `.claude-plugin` 
 
 ```bash
 # Install the full marketplace (all 192 skills as Claude Code plugins)
-claude /plugin install https://github.com/alirezarezvani/claude-skills
+claude /plugin install https://github.com/alexbramall/claude-skills
 
 # Install by domain
 claude /plugin install engineering-skills
@@ -101,7 +101,6 @@ Every plugin in this collection works across multiple AI coding agents:
 |------|--------|---------------|
 | Claude Code | `.claude-plugin` | `/plugin install` |
 | OpenAI Codex | `.codex/skills/` | `./scripts/codex-install.sh` |
-| Gemini CLI | `.gemini/skills/` | `./scripts/gemini-install.sh` |
 | Cursor | `.cursor/skills/` | `./scripts/convert.sh --tool cursor` |
 | OpenClaw | `clawhub install` | Via ClawHub marketplace |
 | Aider, Windsurf, Kilo Code, OpenCode, Augment, Antigravity | Converted formats | `./scripts/convert.sh --tool <name>` |
@@ -110,11 +109,10 @@ Every plugin in this collection works across multiple AI coding agents:
 
 ## Related Resources
 
-- [Full Skill Catalog](https://github.com/alirezarezvani/claude-skills) — all 192 skills
+- [Full Skill Catalog](https://github.com/alexbramall/claude-skills) — all 192 skills
 - [Agent Skills for Codex](./agent-skills-for-codex.md) — Codex-specific guide
-- [Gemini CLI Skills Guide](./gemini-cli-skills-guide.md) — Gemini CLI setup
 - [Cursor Skills Guide](./cursor-skills-guide.md) — Cursor integration
 
 ---
 
-*Last updated: March 2026 · [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)*
+*Last updated: March 2026 · [alexbramall/claude-skills](https://github.com/alexbramall/claude-skills)*

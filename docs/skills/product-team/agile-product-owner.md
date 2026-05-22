@@ -1,6 +1,6 @@
 ---
 title: "Agile Product Owner — Agent Skill for Product Teams"
-description: "Agile product ownership for backlog management and sprint execution. Covers user story writing, acceptance criteria, sprint planning, and velocity. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Agile product ownership for backlog management and sprint execution. Covers user story writing, acceptance criteria, sprint planning, and velocity. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Agile Product Owner
@@ -8,7 +8,7 @@ description: "Agile product ownership for backlog management and sprint executio
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `agile-product-owner`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/agile-product-owner/skills/agile-product-owner/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/agile-product-owner/skills/agile-product-owner/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

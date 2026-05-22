@@ -1,6 +1,6 @@
 ---
 title: "internal-comms — Tactical Internal Change-Management Authoring — Claude Code Plugin & Agent Skill"
-description: "Use when a Head of People Ops, BizOps lead, or Internal Communications owner needs to draft and sequence an internal-only change-management. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when a Head of People Ops, BizOps lead, or Internal Communications owner needs to draft and sequence an internal-only change-management. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # internal-comms — Tactical Internal Change-Management Authoring
@@ -8,7 +8,7 @@ description: "Use when a Head of People Ops, BizOps lead, or Internal Communicat
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `internal-comms`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/internal-comms/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/internal-comms/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

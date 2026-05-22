@@ -1,6 +1,6 @@
 ---
 title: "BeHuman — Self-Mirror Consciousness Loop — Agent Skill for Codex & OpenClaw"
-description: "Use when the user wants more human-like AI responses — less robotic, less listy, more authentic. Triggers: 'behuman', 'be real', 'like a human'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user wants more human-like AI responses — less robotic, less listy, more authentic. Triggers: 'behuman', 'be real', 'like a human'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # BeHuman — Self-Mirror Consciousness Loop
@@ -8,7 +8,7 @@ description: "Use when the user wants more human-like AI responses — less robo
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `behuman`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/behuman/skills/behuman/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/behuman/skills/behuman/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "/cs:cmo-review — CMO Forcing Questions — Agent Skill for Executives"
-description: "/cs:cmo-review <plan> — Narrative-first interrogation of positioning, ICP, message house, and channel mix. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "/cs:cmo-review <plan> — Narrative-first interrogation of positioning, ICP, message house, and channel mix. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /cs:cmo-review — CMO Forcing Questions
@@ -8,7 +8,7 @@ description: "/cs:cmo-review <plan> — Narrative-first interrogation of positio
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `cmo-review`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/cmo-review/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/c-level-agents/skills/cmo-review/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -103,9 +103,9 @@ One-sentence statement: <here>
 
 ## Related
 
-- Agent: [`cs-cmo-advisor`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/c-level-agents/agents/cs-cmo-advisor.md)
-- Skill: [`cmo-advisor`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/cmo-advisor/SKILL.md)
-- Execution domain: [`marketing-skill`](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill)
+- Agent: [`cs-cmo-advisor`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/c-level-agents/agents/cs-cmo-advisor.md)
+- Skill: [`cmo-advisor`](https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/cmo-advisor/SKILL.md)
+- Execution domain: [`marketing-skill`](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill)
 
 ---
 

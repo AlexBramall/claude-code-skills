@@ -1,6 +1,6 @@
 ---
 title: "Helm Chart Builder — Agent Skill for Codex & OpenClaw"
-description: "Helm chart development agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — chart scaffolding, values design, template."
+description: "Helm chart development agent skill and plugin for Claude Code, Codex, Cursor, OpenClaw — chart scaffolding, values design, template."
 ---
 
 # Helm Chart Builder
@@ -8,7 +8,7 @@ description: "Helm chart development agent skill and plugin for Claude Code, Cod
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `helm-chart-builder`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -430,7 +430,7 @@ Flag these without being asked:
 
 ### One-liner (any tool)
 ```bash
-git clone https://github.com/alirezarezvani/claude-skills.git
+git clone https://github.com/alexbramall/claude-skills.git
 cp -r claude-skills/engineering/helm-chart-builder ~/.claude/skills/
 ```
 

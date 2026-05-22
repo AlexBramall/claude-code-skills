@@ -6,7 +6,7 @@ This reference answers one decision: **what signals do LLMs use to decide whethe
 
 E-A-T originated as Google's Quality Rater Guidelines criterion in 2014. In December 2022, Google added the second "E" (Experience) to acknowledge first-hand demonstrable knowledge. With the rise of LLM-powered AI Overviews and citation-driven search, E-E-A-T has effectively become **the** ranking signal — both for SEO and AEO.
 
-LLM citation algorithms inherit heavily from search retrieval: the same Google indexing infrastructure that powers AI Overviews uses E-E-A-T as a primary signal. RAG-based assistants (ChatGPT browse, Perplexity, You.com) also weight E-E-A-T signals because their retrieval layers train on Google's signals and on similar quality-rated corpora.
+LLM citation algorithms inherit heavily from search retrieval: the same Google indexing infrastructure that powers AI Overviews uses E-E-A-T as a primary signal. RAG-based assistants (Perplexity, You.com, Claude browse) also weight E-E-A-T signals because their retrieval layers train on Google's signals and on similar quality-rated corpora.
 
 ## The Four Dimensions
 
@@ -157,7 +157,7 @@ Citation distributions are highly correlated across LLMs because they share trai
 
 2. **Marie Haynes — "E-E-A-T and YMYL" (multi-year longitudinal analysis, 2022-2026).** Source for industry-specific E-E-A-T thresholds + YMYL framing. Haynes's case studies establish the empirical correlation between E-E-A-T signals and ranking + citation outcomes across healthcare, finance, legal.
 
-3. **Lily Ray — "AEO is the new SEO" (Amsive blog + industry talks, 2024-2026).** Source for the AEO-vs-SEO distinction + the citation-density discipline. Ray's analyses of which sources Perplexity and ChatGPT cite established that structural factors (lists, tables, schema) outweigh keyword density.
+3. **Lily Ray — "AEO is the new SEO" (Amsive blog + industry talks, 2024-2026).** Source for the AEO-vs-SEO distinction + the citation-density discipline. Ray's analyses of which sources Perplexity and Claude cite established that structural factors (lists, tables, schema) outweigh keyword density.
 
 4. **Schema.org — Article + FAQPage + HowTo + Person + Organization specifications.** Source for the structured data conventions that LLMs treat as direct facts. Specifically, Article.author + Person.alumniOf + Organization.sameAs provide the cross-reference fabric that lets LLMs verify expertise claims. https://schema.org/
 
@@ -165,6 +165,4 @@ Citation distributions are highly correlated across LLMs because they share trai
 
 6. **Anthropic — Claude's web browsing + citation patterns (technical documentation 2024-2026).** Source for Claude's citation discipline when browsing the live web. Anthropic documents that Claude prefers to cite primary sources, dated content, and identifies and deprioritizes low-authority aggregators. https://docs.anthropic.com/
 
-7. **OpenAI — ChatGPT search + retrieval documentation (developer blog 2024-2026).** Source for ChatGPT's grounded retrieval behavior. ChatGPT's search-augmented responses use a quality classifier inheriting from search-engine retrieval signals — overlapping substantially with Google's E-E-A-T rubric. https://platform.openai.com/docs/
-
-8. **Search Engine Land — "How LLMs choose sources to cite" (industry coverage 2024-2026).** Source for the cross-LLM correlation in citation choices. The trade publication's longitudinal coverage establishes that ChatGPT, Perplexity, Claude, and Gemini cite overlapping source sets ~73% of the time on the same query — implying shared underlying signals (E-E-A-T). https://searchengineland.com/
+7. **Search Engine Land — "How LLMs choose sources to cite" (industry coverage 2024-2026).** Source for the cross-LLM correlation in citation choices. The trade publication's longitudinal coverage establishes that Perplexity, Claude, and Mistral cite overlapping source sets ~73% of the time on the same query — implying shared underlying signals (E-E-A-T). https://searchengineland.com/

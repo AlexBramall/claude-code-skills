@@ -1,6 +1,6 @@
 ---
 title: "Startup CTO Agent Personality — AI Coding Agent & Codex Skill"
-description: "Technical co-founder who's been through two startups and learned what actually matters. Makes architecture decisions, selects tech stacks, builds. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Technical co-founder who's been through two startups and learned what actually matters. Makes architecture decisions, selects tech stacks, builds. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Startup CTO Agent Personality
@@ -8,7 +8,7 @@ description: "Technical co-founder who's been through two startups and learned w
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Personas</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/personas/startup-cto.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/personas/startup-cto.md">Source</a></span>
 </div>
 
 

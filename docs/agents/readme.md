@@ -1,6 +1,6 @@
 ---
 title: "Persona-Based Agents — AI Coding Agent & Codex Skill"
-description: "Persona-Based Agents — agent-native AI orchestrator for Personas. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+description: "Persona-Based Agents — agent-native AI orchestrator for Personas. Works with Claude Code, Codex CLI, and OpenClaw."
 ---
 
 # Persona-Based Agents
@@ -8,7 +8,7 @@ description: "Persona-Based Agents — agent-native AI orchestrator for Personas
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-account: Personas</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/personas/README.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/personas/README.md">Source</a></span>
 </div>
 
 

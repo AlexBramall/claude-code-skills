@@ -1,6 +1,6 @@
 ---
 title: "Procurement Optimizer — Spend Categorization + Supplier Rationalization — Claude Code Plugin & Agent Skill"
-description: "Use when running an annual SaaS audit, doing category-level spend review, or rationalizing the supplier base — when the user needs to do a spend. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when running an annual SaaS audit, doing category-level spend review, or rationalizing the supplier base — when the user needs to do a spend. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Procurement Optimizer — Spend Categorization + Supplier Rationalization
@@ -8,7 +8,7 @@ description: "Use when running an annual SaaS audit, doing category-level spend 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `procurement-optimizer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/procurement-optimizer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/procurement-optimizer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Experiment Runner Agent — AI Coding Agent & Codex Skill"
-description: "Experiment Runner Agent — agent-native AI orchestrator for Engineering - POWERFUL. Works with Claude Code, Codex CLI, Gemini CLI, and OpenClaw."
+description: "Experiment Runner Agent — agent-native AI orchestrator for Engineering - POWERFUL. Works with Claude Code, Codex CLI, and OpenClaw."
 ---
 
 # Experiment Runner Agent
@@ -8,7 +8,7 @@ description: "Experiment Runner Agent — agent-native AI orchestrator for Engin
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/autoresearch-agent/agents/experiment-runner.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/autoresearch-agent/agents/experiment-runner.md">Source</a></span>
 </div>
 
 

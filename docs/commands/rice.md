@@ -1,13 +1,13 @@
 ---
 title: "/rice — Slash Command for AI Coding Agents"
-description: "RICE feature prioritization with scoring and capacity planning. Usage: /rice prioritize <features.csv> [options]. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "RICE feature prioritization with scoring and capacity planning. Usage: /rice prioritize <features.csv> [options]. Slash command for Claude Code, Codex CLI."
 ---
 
 # /rice
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/rice.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/rice.md">Source</a></span>
 </div>
 
 

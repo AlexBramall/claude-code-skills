@@ -1,13 +1,13 @@
 ---
 title: "/cs-grill-commercial — Slash Command for AI Coding Agents"
-description: "Matt Pocock-style docs-anchored grilling for a Commercial plan, deal, pricing decision, or forecast. Walks the user's plan against the SaaS pricing. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Matt Pocock-style docs-anchored grilling for a Commercial plan, deal, pricing decision, or forecast. Walks the user's plan against the SaaS pricing. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-grill-commercial
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-grill-commercial.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-grill-commercial.md">Source</a></span>
 </div>
 
 

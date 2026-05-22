@@ -1,6 +1,6 @@
 ---
 title: "CEO Advisor — Agent Skill for Executives"
-description: "Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Use when planning strategy. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Use when planning strategy. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # CEO Advisor
@@ -8,7 +8,7 @@ description: "Executive leadership guidance for strategic decision-making, organ
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `ceo-advisor`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/ceo-advisor/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/ceo-advisor/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

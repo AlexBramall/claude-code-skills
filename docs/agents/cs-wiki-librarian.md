@@ -1,6 +1,6 @@
 ---
 title: "wiki-librarian — AI Coding Agent & Codex Skill"
-description: "Dispatched sub-agent that answers queries against an LLM Wiki vault. Reads index.md first, drills into 3-10 relevant pages across categories. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Dispatched sub-agent that answers queries against an LLM Wiki vault. Reads index.md first, drills into 3-10 relevant pages across categories. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # wiki-librarian
@@ -8,7 +8,7 @@ description: "Dispatched sub-agent that answers queries against an LLM Wiki vaul
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/engineering/cs-wiki-librarian.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/engineering/cs-wiki-librarian.md">Source</a></span>
 </div>
 
 

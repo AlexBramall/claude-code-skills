@@ -1,6 +1,6 @@
 ---
 title: "/em:postmortem — Honest Analysis of What Went Wrong — Agent Skill for Executives"
-description: "/em -postmortem — Honest Analysis of What Went Wrong. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "/em -postmortem — Honest Analysis of What Went Wrong. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /em:postmortem — Honest Analysis of What Went Wrong
@@ -8,7 +8,7 @@ description: "/em -postmortem — Honest Analysis of What Went Wrong. Agent skil
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `postmortem`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/postmortem/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/postmortem/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

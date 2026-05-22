@@ -1,13 +1,13 @@
 ---
 title: "/cs-internal-comms — Slash Command for AI Coding Agents"
-description: "Internal-only change-management comms using ADKAR (Prosci) + Kotter's 8-step. NOT marketing (external) and NOT executive narrative strategy. Direct. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Internal-only change-management comms using ADKAR (Prosci) + Kotter's 8-step. NOT marketing (external) and NOT executive narrative strategy. Direct. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-internal-comms
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/business-operations/commands/cs-internal-comms.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/business-operations/commands/cs-internal-comms.md">Source</a></span>
 </div>
 
 

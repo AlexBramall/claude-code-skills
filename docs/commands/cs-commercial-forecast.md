@@ -1,13 +1,13 @@
 ---
 title: "/cs-commercial-forecast — Slash Command for AI Coding Agents"
-description: "Forward bookings / billings / ARR forecast with funnel + cohort math + conversion-assumption disclosure. NOT financial close (finance). Direct. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Forward bookings / billings / ARR forecast with funnel + cohort math + conversion-assumption disclosure. NOT financial close (finance). Direct. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-commercial-forecast
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-commercial-forecast.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-commercial-forecast.md">Source</a></span>
 </div>
 
 

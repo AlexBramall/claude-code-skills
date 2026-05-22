@@ -1,6 +1,6 @@
 ---
 title: "commercial-forecaster — Claude Code Plugin & Agent Skill"
-description: "Use when building a quarterly bookings forecast, ARR projection, pipeline forecast, NRR projection, or commit/best-case/pipe-only board number . Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when building a quarterly bookings forecast, ARR projection, pipeline forecast, NRR projection, or commit/best-case/pipe-only board number . Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # commercial-forecaster
@@ -8,7 +8,7 @@ description: "Use when building a quarterly bookings forecast, ARR projection, p
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-handshake-outline: Commercial</span>
 <span class="meta-badge">:material-identifier: `commercial-forecaster`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/commercial-forecaster/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/skills/commercial-forecaster/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

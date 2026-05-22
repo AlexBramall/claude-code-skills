@@ -1,13 +1,13 @@
 ---
 title: "/cs-litreview — Slash Command for AI Coding Agents"
-description: "/cs:litreview <research-question> — Academic literature orientation. Grill-me intake (question + framework + depth), Consensus recon, framework. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "/cs:litreview <research-question> — Academic literature orientation. Grill-me intake (question + framework + depth), Consensus recon, framework. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-litreview
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/research/litreview/commands/cs-litreview.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/research/litreview/commands/cs-litreview.md">Source</a></span>
 </div>
 
 
@@ -137,9 +137,9 @@ python ../skills/litreview/scripts/citation_tracker.py --action close --session 
 
 ## Related
 
-- Agent: [`cs-litreview`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/agents/cs-litreview.md)
-- Skill: [`litreview`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/SKILL.md)
-- Source spec: [`megaprompts/09-litreview-megaprompt.md`](https://github.com/alirezarezvani/claude-skills/tree/main/megaprompts/09-litreview-megaprompt.md)
+- Agent: [`cs-litreview`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/agents/cs-litreview.md)
+- Skill: [`litreview`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/SKILL.md)
+- Source spec: [`megaprompts/09-litreview-megaprompt.md`](https://github.com/alexbramall/claude-skills/tree/main/megaprompts/09-litreview-megaprompt.md)
 - Sibling: `/cs:pulse` (research pack)
 - Future siblings: `/cs:grants`, `/cs:patent`, `/cs:dossier`, `/cs:syllabus`
 

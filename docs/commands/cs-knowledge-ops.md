@@ -1,13 +1,13 @@
 ---
 title: "/cs-knowledge-ops — Slash Command for AI Coding Agents"
-description: "Company SOP + runbook authoring with 5W2H completeness checks. NOT personal PKM (that's llm-wiki). NOT engineering-specific runbooks. Direct. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Company SOP + runbook authoring with 5W2H completeness checks. NOT personal PKM (that's llm-wiki). NOT engineering-specific runbooks. Direct. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-knowledge-ops
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/business-operations/commands/cs-knowledge-ops.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/business-operations/commands/cs-knowledge-ops.md">Source</a></span>
 </div>
 
 

@@ -4,7 +4,7 @@ description: "EU AI Act (Regulation (EU) 2024/1689) operational compliance for c
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: ra-qm-team
   domain: eu-ai-act-compliance
   updated: 2026-05-13

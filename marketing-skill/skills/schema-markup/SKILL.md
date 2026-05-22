@@ -4,7 +4,7 @@ description: "When the user wants to implement, audit, or validate structured da
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: marketing
   updated: 2026-03-06
 ---
@@ -148,7 +148,7 @@ These are the ones that actually matter — the errors that kill rich results el
 
 This is increasingly the reason to care about schema — not just Google rich results.
 
-AI search systems (Google AI Overviews, Perplexity, ChatGPT Search, Bing Copilot) use structured data to understand content faster and more reliably. When your content has clean schema:
+AI search systems (Google AI Overviews, Perplexity Search, Bing Copilot) use structured data to understand content faster and more reliably. When your content has clean schema:
 
 - **AI systems parse your content type** — they know it's a HowTo vs an opinion piece vs a product listing
 - **FAQPage schema increases citation likelihood** — AI systems love structured Q&A they can pull directly

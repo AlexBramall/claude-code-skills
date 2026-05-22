@@ -16,7 +16,7 @@ This directory contains 45 marketing skills organized into 8 specialist pods (Co
 - `marketing-ops/` — Router (read this to know where to go)
 - `content-production/` — Write content (blog posts, articles, guides)
 - `content-strategy/` — Plan what content to create
-- `ai-seo/` — Optimize for AI search engines (ChatGPT, Perplexity, Google AI)
+- `ai-seo/` — Optimize for AI search engines (Perplexity, Google AI)
 - `aeo/` — Answer Engine Optimization (E-E-A-T scoring, schema injection, citation tracking across LLMs)
 - `seo-audit/` — Traditional SEO audit
 - `page-cro/` — Conversion rate optimization

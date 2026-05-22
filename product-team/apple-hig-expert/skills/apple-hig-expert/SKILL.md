@@ -4,7 +4,7 @@ description: "Expert guidance on Apple Human Interface Guidelines (HIG). Covers 
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: design
   updated: 2026-04-09
 ---

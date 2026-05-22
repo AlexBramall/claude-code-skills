@@ -1,13 +1,13 @@
 ---
 title: "/okr — Slash Command for AI Coding Agents"
-description: "Generate OKR cascades from company strategy to team objectives. Usage: /okr generate <strategy>. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Generate OKR cascades from company strategy to team objectives. Usage: /okr generate <strategy>. Slash command for Claude Code, Codex CLI."
 ---
 
 # /okr
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/okr.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/okr.md">Source</a></span>
 </div>
 
 

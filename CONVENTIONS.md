@@ -93,11 +93,11 @@ If your skill includes a `.claude-plugin/plugin.json`, use this **exact schema**
   "description": "One-line description matching SKILL.md",
   "version": "2.1.2",
   "author": {
-    "name": "Alireza Rezvani",
-    "url": "https://alirezarezvani.com"
+    "name": "Alex Bramall",
+    "url": "https://alexbramall.com"
   },
-  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/<domain>/<skill>",
-  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "homepage": "https://github.com/alexbramall/claude-skills/tree/main/<domain>/<skill>",
+  "repository": "https://github.com/alexbramall/claude-skills",
   "license": "MIT",
   "skills": "./"
 }
@@ -167,7 +167,7 @@ engineering-team/playwright-pro/
 
 **Sub-skill rules:**
 - Sub-skills are documented within their parent's docs page, NOT as standalone pages.
-- Sub-skills do NOT get their own Codex/Gemini symlinks.
+- Sub-skills do NOT get their own Codex symlinks.
 - Sub-skills do NOT count toward the official skill total.
 - Do not create new sub-skill structures unless extending an existing compound skill.
 
@@ -197,7 +197,7 @@ Platform copies are handled by automated scripts. **Do not create or modify thes
 | Platform | Directory | Script |
 |----------|-----------|--------|
 | Codex CLI | `.codex/skills/` | `python3 scripts/sync-codex-skills.py` |
-| Gemini CLI | `.gemini/skills/` | `python3 scripts/sync-gemini-skills.py` |
+ | `.gemini/skills/` | `python3 scripts/sync-gemini-skills.py` |
 | Cursor/Aider/etc. | `integrations/` (gitignored) | `scripts/convert.sh --tool all` |
 
 After your skill is merged, maintainers run these scripts to sync all platforms.

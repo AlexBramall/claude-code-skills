@@ -20,11 +20,11 @@ Most teams treat flags as throwaway `if`-statements. This skill treats them as a
 /plugin install feature-flags-architect
 
 # Or clone the repo
-git clone https://github.com/alirezarezvani/claude-skills.git
+git clone https://github.com/alexbramall/claude-skills.git
 cd claude-skills/engineering/feature-flags-architect
 ```
 
-### Other tools (Codex CLI, Cursor, Antigravity, OpenCode, Gemini CLI)
+### Other tools (Codex CLI, Cursor, Antigravity, OpenCode)
 
 The skill ships with a `context: fork` SKILL.md, so it loads via the standard skill mechanism each tool supports. See cross-tool compatibility in the SKILL.md frontmatter.
 

@@ -1,6 +1,6 @@
 ---
 title: "Ship Gate — Agent Skill for Codex & OpenClaw"
-description: "Pre-production audit that scans a codebase for security, database, deployment, code quality, AI/LLM, dependency, frontend, and observability issues. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Pre-production audit that scans a codebase for security, database, deployment, code quality, AI/LLM, dependency, frontend, and observability issues. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Ship Gate
@@ -8,7 +8,7 @@ description: "Pre-production audit that scans a codebase for security, database,
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `ship-gate`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/ship-gate/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/ship-gate/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -78,7 +78,6 @@ Auth detection:
 AI/LLM detection:
   "openai" in dependencies                -> OpenAI
   "@anthropic-ai/sdk" in dependencies     -> Claude API
-  "@google/generative-ai" in deps         -> Gemini
 ```
 
 Report detected stack before proceeding. This determines which checks

@@ -1,6 +1,6 @@
 # AI Citation Readiness
 
-How to optimize content so AI platforms (Perplexity, ChatGPT, Google AI Overviews, Claude) cite your pages in their answers. This is the emerging "second SEO" — ranking in AI-generated answers, not just Google blue links.
+How to optimize content so AI platforms (Perplexity, Google AI Overviews, Claude) cite your pages in their answers. This is the emerging "second SEO" — ranking in AI-generated answers, not just Google blue links.
 
 ## Why this matters
 

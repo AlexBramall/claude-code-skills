@@ -1,6 +1,6 @@
 ---
 title: "Playwright Pro — Agent Skill & Codex Plugin"
-description: "Production-grade Playwright testing toolkit. Use when the user mentions Playwright tests, end-to-end testing, browser automation, fixing flaky tests. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Production-grade Playwright testing toolkit. Use when the user mentions Playwright tests, end-to-end testing, browser automation, fixing flaky tests. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Playwright Pro
@@ -8,7 +8,7 @@ description: "Production-grade Playwright testing toolkit. Use when the user men
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `pw`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro/skills/pw/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/playwright-pro/skills/pw/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

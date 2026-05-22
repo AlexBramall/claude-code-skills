@@ -1,6 +1,6 @@
 ---
 title: "LLM Wiki — Second Brain for Claude Code + Obsidian — Agent Skill for Codex & OpenClaw"
-description: "Use when building or maintaining a persistent personal knowledge base (second brain) in Obsidian where an LLM incrementally ingests sources, updates. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when building or maintaining a persistent personal knowledge base (second brain) in Obsidian where an LLM incrementally ingests sources, updates. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # LLM Wiki — Second Brain for Claude Code + Obsidian
@@ -8,7 +8,7 @@ description: "Use when building or maintaining a persistent personal knowledge b
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `llm-wiki`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-wiki/skills/llm-wiki/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/llm-wiki/skills/llm-wiki/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -121,7 +121,7 @@ The vault's **schema** lives in CLAUDE.md (Claude Code) or AGENTS.md (Codex/Curs
 
 ```
 CLAUDE.md       → Claude Code
-AGENTS.md       → Codex CLI, Cursor, Antigravity, OpenCode, Gemini CLI
+AGENTS.md       → Codex CLI, Cursor, Antigravity, OpenCode
 .cursorrules    → legacy Cursor (pre-AGENTS.md)
 ```
 

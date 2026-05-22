@@ -1,6 +1,6 @@
 ---
 title: "wiki-ingestor — AI Coding Agent & Codex Skill"
-description: "Dispatched sub-agent that ingests a new source into an LLM Wiki vault. Reads the source, proposes TL;DR and key claims, identifies which. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Dispatched sub-agent that ingests a new source into an LLM Wiki vault. Reads the source, proposes TL;DR and key claims, identifies which. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # wiki-ingestor
@@ -8,7 +8,7 @@ description: "Dispatched sub-agent that ingests a new source into an LLM Wiki va
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-wiki/agents/wiki-ingestor.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/llm-wiki/agents/wiki-ingestor.md">Source</a></span>
 </div>
 
 

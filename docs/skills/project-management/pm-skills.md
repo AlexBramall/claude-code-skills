@@ -1,6 +1,6 @@
 ---
 title: "Project Management Skills — Agent Skill for PM"
-description: "6 project management agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. Senior PM, scrum master, Jira expert (JQL)."
+description: "6 project management agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw. Senior PM, scrum master, Jira expert (JQL)."
 ---
 
 # Project Management Skills
@@ -8,7 +8,7 @@ description: "6 project management agent skills and plugins for Claude Code, Cod
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-clipboard-check-outline: Project Management</span>
 <span class="meta-badge">:material-identifier: `pm-skills`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/project-management/skills/pm-skills/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/project-management/skills/pm-skills/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -27,7 +27,7 @@ description: "6 project management agent skills and plugins for Claude Code, Cod
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/project-management
+npx agent-skills-cli add alexbramall/claude-skills/project-management
 ```
 
 ## Skills Overview

@@ -1,6 +1,6 @@
 ---
 title: "Test Architect Agent — AI Coding Agent & Codex Skill"
-description: "Plans test strategy for complex applications. Invoked by /pw:generate and /pw:coverage when the app has multiple routes, complex state, or requires a. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Plans test strategy for complex applications. Invoked by /pw:generate and /pw:coverage when the app has multiple routes, complex state, or requires a. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # Test Architect Agent
@@ -8,7 +8,7 @@ description: "Plans test strategy for complex applications. Invoked by /pw:gener
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro/agents/test-architect.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/playwright-pro/agents/test-architect.md">Source</a></span>
 </div>
 
 

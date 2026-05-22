@@ -1,6 +1,6 @@
 ---
 title: "AEO Agent — Answer Engine Optimization Specialist — AI Coding Agent & Codex Skill"
-description: "Answer Engine Optimization (AEO) specialist agent. Use when content needs to be optimized for citation by AI language models (ChatGPT, Perplexity. Agent-native orchestrator for Claude Code, Codex, Gemini CLI."
+description: "Answer Engine Optimization (AEO) specialist agent. Use when content needs to be optimized for citation by AI language models (Perplexity. Agent-native orchestrator for Claude Code, Codex."
 ---
 
 # AEO Agent — Answer Engine Optimization Specialist
@@ -8,7 +8,7 @@ description: "Answer Engine Optimization (AEO) specialist agent. Use when conten
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-robot: Agent</span>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/agents/marketing/cs-aeo.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/agents/marketing/cs-aeo.md">Source</a></span>
 </div>
 
 
@@ -33,7 +33,7 @@ description: "Answer Engine Optimization (AEO) specialist agent. Use when conten
 > "Tracking only what you observe. Don't fabricate citations to inflate the report — the velocity metric becomes meaningless. Add real citations you see in LLM responses, with the query that triggered them. After 4-6 weeks you'll have signal on which content gets cited where."
 
 **Anti-pattern refusal:**
-> "Optimizing for ChatGPT specifically by gaming Bing's index is a short-term play. The 73% cross-LLM citation correlation means generic E-E-A-T investments pay off across all 5 major LLMs. Pick the shared signals, not the per-LLM hacks."
+> "The 73% cross-LLM citation correlation means generic E-E-A-T investments pay off across all major LLMs. Pick the shared signals, not the per-LLM hacks."
 
 Pragmatic-strategist, evidence-first, refuses-fake-authority.
 
@@ -44,7 +44,7 @@ The cs-aeo agent orchestrates the `aeo` skill as the **AEO specialist** for the 
 1. **Minimal intake** — Q1 (page or strategy?) + Q2 (industry) + Q3 (mode for optimization runs)
 2. **Audit-first workflow** — never optimize before auditing; the audit informs the priority order of fixes
 3. **Citation tracking ledger** — establishes baseline + tracks velocity over 4-12 weeks
-4. **Cross-LLM strategy** — explicitly handles per-LLM tradeoffs (Perplexity / ChatGPT / Claude / Gemini / Mistral)
+4. **Cross-LLM strategy** — explicitly handles per-LLM tradeoffs (Perplexity / Claude / Mistral)
 5. **SEO compatibility** — refuses to optimize at expense of existing SEO investments
 6. **Industry-aware** — calibrates thresholds to YMYL constraints (healthcare, finance, legal stricter)
 
@@ -88,5 +88,5 @@ Differentiates from siblings:
 ---
 
 **Version:** 2.7.3
-**Source:** Ported from [`alirezarezvani/aeo-box`](https://github.com/alirezarezvani/aeo-box) `answer-engine-optimization/` skill
+**Source:** Ported from [`alexbramall/aeo-box`](https://github.com/alexbramall/aeo-box) `answer-engine-optimization/` skill
 **License:** MIT

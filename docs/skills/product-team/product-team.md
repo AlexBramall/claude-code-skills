@@ -1,6 +1,6 @@
 ---
 title: "Product Team Skills — Agent Skill for Product Teams"
-description: "10 product agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw. PM toolkit (RICE), agile PO, product strategist (OKR), UX."
+description: "10 product agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw. PM toolkit (RICE), agile PO, product strategist (OKR), UX."
 ---
 
 # Product Team Skills
@@ -8,7 +8,7 @@ description: "10 product agent skills and plugins for Claude Code, Codex, Gemini
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `product-team`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -27,7 +27,7 @@ description: "10 product agent skills and plugins for Claude Code, Codex, Gemini
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/product-team
+npx agent-skills-cli add alexbramall/claude-skills/product-team
 ```
 
 ## Skills Overview

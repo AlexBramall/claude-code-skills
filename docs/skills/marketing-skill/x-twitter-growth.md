@@ -1,6 +1,6 @@
 ---
 title: "X/Twitter Growth Engine — Agent Skill for Marketing"
-description: "X/Twitter growth engine for building audience, crafting viral content, and analyzing engagement. Use when the user wants to grow on X/Twitter, write. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "X/Twitter growth engine for building audience, crafting viral content, and analyzing engagement. Use when the user wants to grow on X/Twitter, write. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # X/Twitter Growth Engine
@@ -8,7 +8,7 @@ description: "X/Twitter growth engine for building audience, crafting viral cont
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `x-twitter-growth`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/x-twitter-growth/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/x-twitter-growth/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

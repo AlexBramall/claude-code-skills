@@ -1,6 +1,6 @@
 ---
 title: "pricing-strategist — Claude Code Plugin & Agent Skill"
-description: "Use when designing or revisiting product pricing — selecting a pricing model (subscription seat-based, usage-based, value-based, freemium, or. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when designing or revisiting product pricing — selecting a pricing model (subscription seat-based, usage-based, value-based, freemium, or. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # pricing-strategist
@@ -8,7 +8,7 @@ description: "Use when designing or revisiting product pricing — selecting a p
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-handshake-outline: Commercial</span>
 <span class="meta-badge">:material-identifier: `pricing-strategist`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/pricing-strategist/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/skills/pricing-strategist/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

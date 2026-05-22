@@ -1,6 +1,6 @@
 ---
 title: "Spec to Repo — Agent Skill for Product Teams"
-description: "Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a starter', 'turn this idea into code'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a starter', 'turn this idea into code'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Spec to Repo
@@ -8,7 +8,7 @@ description: "Use when the user says 'build me an app', 'create a project from t
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-lightbulb-outline: Product</span>
 <span class="meta-badge">:material-identifier: `spec-to-repo`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/spec-to-repo/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/product-team/skills/spec-to-repo/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -156,9 +156,9 @@ skill-name/
   "name": "skill-name",
   "description": "One-line description",
   "version": "1.0.0",
-  "author": "alirezarezvani",
-  "homepage": "https://github.com/alirezarezvani/claude-skills",
-  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "author": "alexbramall",
+  "homepage": "https://github.com/alexbramall/claude-skills",
+  "repository": "https://github.com/alexbramall/claude-skills",
   "license": "MIT",
   "skills": "./"
 }
@@ -185,14 +185,11 @@ skill-name/
 - Ensure compatible with OpenClaw's skill loading (YAML frontmatter triggers)
 - Publish to ClawHub: `clawhub publish ./skill-name`
 
-### 7d. Gemini CLI Skill
 ```
 skill-name/
-├── SKILL.md           # Gemini-compatible (same base)
+├── SKILL.md           # Cross-tool compatible (same base)
 └── (same scripts, references, assets)
 ```
-- Ensure compatible with Gemini CLI's `activate_skill` tool.
-- Run `./scripts/gemini-install.sh` to update the local `.gemini/skills/` index.
 
 ## Phase 8: Deploy
 
@@ -200,12 +197,10 @@ skill-name/
 ```bash
 # Claude Code marketplace (via plugin in repo)
 # Users install with:
-/plugin marketplace add alirezarezvani/claude-skills
+/plugin marketplace add alexbramall/claude-skills
 /plugin install skill-name@claude-code-skills
 ```
 
-### Gemini CLI setup
-```bash
 # Users setup with:
 ./scripts/gemini-install.sh
 ```
@@ -224,7 +219,7 @@ clawhub publish ./category/skill-name
 ### Codex CLI Registry
 ```bash
 # Users install with:
-npx agent-skills-cli add alirezarezvani/claude-skills --skill skill-name
+npx agent-skills-cli add alexbramall/claude-skills --skill skill-name
 ```
 
 ---
@@ -270,7 +265,7 @@ description: <what this command does>
 ```bash
 # 1. Register marketplace (if not already)
 # In Claude Code:
-/plugin marketplace add alirezarezvani/claude-skills
+/plugin marketplace add alexbramall/claude-skills
 
 # 2. Install the skill
 /plugin install <skill-name>@claude-code-skills
@@ -301,7 +296,6 @@ description: <what this command does>
 
 ### 9e. Cross-Platform Verify
 - **Claude Code**: Install from marketplace, trigger, run workflow
-- **Gemini CLI**: Run `scripts/gemini-install.sh`, activate skill, verify instructions
 - **Codex CLI**: Load AGENTS.md, run test prompt
 - **OpenClaw**: Load skill, verify frontmatter triggers
 
@@ -433,7 +427,6 @@ If a deployed skill breaks:
 [ ] Assets: templates, sample data, expected outputs
 [ ] Benchmark: with-skill vs baseline, pass rate ≥85%, delta ≥30%
 [ ] Description optimization: run_loop.py, 20 trigger queries
-[ ] Gemini CLI: ./scripts/gemini-install.sh, activate_skill(name="skill-name") verified
 [ ] Codex: AGENTS.md / codex.md
 [ ] OpenClaw: frontmatter triggers verified
 [ ] README.md updated (category + root)

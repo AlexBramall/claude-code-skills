@@ -75,7 +75,7 @@ Maximize eval_score on the test suite. Higher is better (0-100).
 
 ## Evaluation
 - evaluate.py runs the prompt against 20 test cases
-- Each test case is scored 1-10 by your CLI tool (Claude, Codex, or Gemini)
+- Each test case is scored 1-10 by your CLI tool (Claude or Codex)
 - quality_score = average * 10 (maps to 10-100)
 - Run log shows which test cases failed
 

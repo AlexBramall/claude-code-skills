@@ -1,13 +1,13 @@
 ---
 title: "/cs-pricing-strategy — Slash Command for AI Coding Agents"
-description: "Pricing model selection (subscription / usage / value / hybrid), Van Westendorp WTP analysis, packaging design. Recommends a model + range, never a. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Pricing model selection (subscription / usage / value / hybrid), Van Westendorp WTP analysis, packaging design. Recommends a model + range, never a. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-pricing-strategy
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-pricing-strategy.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-pricing-strategy.md">Source</a></span>
 </div>
 
 

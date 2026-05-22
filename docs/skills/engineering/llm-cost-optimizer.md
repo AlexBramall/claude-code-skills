@@ -1,6 +1,6 @@
 ---
 title: "LLM Cost Optimizer — Agent Skill for Codex & OpenClaw"
-description: "Use proactively whenever LLM API costs come up -- or should. Triggers include: 'my AI costs are too high', 'optimize token usage', 'which model. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use proactively whenever LLM API costs come up -- or should. Triggers include: 'my AI costs are too high', 'optimize token usage', 'which model. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # LLM Cost Optimizer
@@ -8,7 +8,7 @@ description: "Use proactively whenever LLM API costs come up -- or should. Trigg
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `llm-cost-optimizer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -71,7 +71,7 @@ Sort by: feature × model × token count. Usually 2–3 endpoints drive the majo
 
 | Complexity | Characteristics | Right Model Tier |
 |---|---|---|
-| Simple | Classification, extraction, yes/no, short output | Small (Haiku, GPT-4o-mini, Gemini Flash) |
+| Simple | Classification, extraction, yes/no, short output | Small (Haiku, GPT-4o-mini) |
 | Medium | Summarization, structured output, moderate reasoning | Mid (Sonnet, GPT-4o) |
 | Complex | Multi-step reasoning, code gen, long context | Large (Opus, o3) |
 

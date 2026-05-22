@@ -1,13 +1,13 @@
 ---
 title: "/cs-landing — Slash Command for AI Coding Agents"
-description: "/cs:landing <product-or-brief> — Generate a premium single-file HTML landing page with GSAP 3D animations, scroll-triggered reveals, and. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "/cs:landing <product-or-brief> — Generate a premium single-file HTML landing page with GSAP 3D animations, scroll-triggered reveals, and. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-landing
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/marketing/landing/commands/cs-landing.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/marketing/landing/commands/cs-landing.md">Source</a></span>
 </div>
 
 
@@ -118,9 +118,9 @@ python ../skills/landing/scripts/html_validator.py \
 
 ## Related
 
-- Agent: [`cs-landing`](https://github.com/alirezarezvani/claude-skills/tree/main/marketing/landing/agents/cs-landing.md)
-- Skill: [`landing`](https://github.com/alirezarezvani/claude-skills/tree/main/marketing/landing/skills/landing/SKILL.md)
-- Source spec: [`megaprompts/04-landing-megaprompt.md`](https://github.com/alirezarezvani/claude-skills/tree/main/megaprompts/04-landing-megaprompt.md)
+- Agent: [`cs-landing`](https://github.com/alexbramall/claude-skills/tree/main/marketing/landing/agents/cs-landing.md)
+- Skill: [`landing`](https://github.com/alexbramall/claude-skills/tree/main/marketing/landing/skills/landing/SKILL.md)
+- Source spec: [`megaprompts/04-landing-megaprompt.md`](https://github.com/alexbramall/claude-skills/tree/main/megaprompts/04-landing-megaprompt.md)
 - Sibling (different optimization): `product-team/skills/landing-page-generator/`
 - Adjacent v2 commands: `/cs:capture`, `/cs:pulse`, `/cs:inbox-setup`, `/cs:inbox-triage`
 

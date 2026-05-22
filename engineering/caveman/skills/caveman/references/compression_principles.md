@@ -84,7 +84,7 @@ Matt's claim is ~75% — this is the upper bound on extremely verbose responses 
 
 | Response type | Realistic compression |
 |---|---|
-| ChatGPT-style verbose response | 50-75% |
+-style verbose response | 50-75% |
 | Already-concise technical answer | 10-25% |
 | Code-heavy response (most text is code) | 5-15% |
 | Single-sentence answer | 0-30% |

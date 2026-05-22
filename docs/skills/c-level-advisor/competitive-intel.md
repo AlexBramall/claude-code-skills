@@ -1,6 +1,6 @@
 ---
 title: "Competitive Intelligence — Agent Skill for Executives"
-description: "Systematic competitor tracking that feeds CMO positioning, CRO battlecards, and CPO roadmap decisions. Use when analyzing competitors, building sales. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Systematic competitor tracking that feeds CMO positioning, CRO battlecards, and CPO roadmap decisions. Use when analyzing competitors, building sales. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Competitive Intelligence
@@ -8,7 +8,7 @@ description: "Systematic competitor tracking that feeds CMO positioning, CRO bat
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `competitive-intel`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/competitive-intel/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/competitive-intel/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

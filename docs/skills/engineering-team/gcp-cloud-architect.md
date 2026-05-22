@@ -1,6 +1,6 @@
 ---
 title: "GCP Cloud Architect — Agent Skill & Codex Plugin"
-description: "Design GCP architectures for startups and enterprises. Use when asked to design Google Cloud infrastructure, deploy to GKE or Cloud Run, configure. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Design GCP architectures for startups and enterprises. Use when asked to design Google Cloud infrastructure, deploy to GKE or Cloud Run, configure. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # GCP Cloud Architect
@@ -8,7 +8,7 @@ description: "Design GCP architectures for startups and enterprises. Use when as
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `gcp-cloud-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/gcp-cloud-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/gcp-cloud-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

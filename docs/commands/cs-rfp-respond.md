@@ -1,13 +1,13 @@
 ---
 title: "/cs-rfp-respond — Slash Command for AI Coding Agents"
-description: "Structured RFP/RFI/RFQ response with win-theme injection and proof-point matrix. NOT free-form proposal authoring (that's. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Structured RFP/RFI/RFQ response with win-theme injection and proof-point matrix. NOT free-form proposal authoring (that's. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-rfp-respond
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/commercial/commands/cs-rfp-respond.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/commercial/commands/cs-rfp-respond.md">Source</a></span>
 </div>
 
 

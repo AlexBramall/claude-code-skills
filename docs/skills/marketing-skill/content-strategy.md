@@ -1,6 +1,6 @@
 ---
 title: "Content Strategy — Agent Skill for Marketing"
-description: "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Content Strategy
@@ -8,7 +8,7 @@ description: "When the user wants to plan a content strategy, decide what conten
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `content-strategy`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/content-strategy/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/content-strategy/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

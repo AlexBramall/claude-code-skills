@@ -1,6 +1,6 @@
 ---
 title: "Interview System Designer — Agent Skill for Codex & OpenClaw"
-description: "This skill should be used when the user asks to 'design interview processes', 'create hiring pipelines', 'calibrate interview loops', 'generate. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "This skill should be used when the user asks to 'design interview processes', 'create hiring pipelines', 'calibrate interview loops', 'generate. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Interview System Designer
@@ -8,7 +8,7 @@ description: "This skill should be used when the user asks to 'design interview 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `interview-system-designer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/interview-system-designer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/skills/interview-system-designer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

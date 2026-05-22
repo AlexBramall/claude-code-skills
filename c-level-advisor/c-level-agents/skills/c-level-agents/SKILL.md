@@ -4,7 +4,7 @@ description: "Founder-mode executive team. 8 cs-* C-suite agents (CFO, CMO, CRO,
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: c-level
   domain: executive-orchestration
   updated: 2026-05-12

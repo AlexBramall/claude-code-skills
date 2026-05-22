@@ -1,6 +1,6 @@
 ---
 title: "/hub:spawn — Launch Parallel Agents — Agent Skill for Codex & OpenClaw"
-description: "Launch N parallel subagents in isolated git worktrees to compete on the session task. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Launch N parallel subagents in isolated git worktrees to compete on the session task. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /hub:spawn — Launch Parallel Agents
@@ -8,7 +8,7 @@ description: "Launch N parallel subagents in isolated git worktrees to compete o
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `spawn`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/spawn/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/agenthub/skills/spawn/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "CAPA Officer — Agent Skill for Compliance"
-description: "CAPA system management for medical device QMS. Covers root cause analysis, corrective action planning, effectiveness verification, and CAPA metrics. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "CAPA system management for medical device QMS. Covers root cause analysis, corrective action planning, effectiveness verification, and CAPA metrics. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # CAPA Officer
@@ -8,7 +8,7 @@ description: "CAPA system management for medical device QMS. Covers root cause a
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-shield-check-outline: Regulatory & Quality</span>
 <span class="meta-badge">:material-identifier: `capa-officer`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/capa-officer/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/ra-qm-team/skills/capa-officer/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

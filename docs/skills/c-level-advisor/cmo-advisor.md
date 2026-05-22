@@ -1,6 +1,6 @@
 ---
 title: "CMO Advisor — Agent Skill for Executives"
-description: "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, and marketing org design. Use when. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, and marketing org design. Use when. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # CMO Advisor
@@ -8,7 +8,7 @@ description: "Marketing leadership for scaling companies. Brand positioning, gro
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `cmo-advisor`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/cmo-advisor/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/cmo-advisor/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Onboarding CRO — Agent Skill for Marketing"
-description: "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Onboarding CRO
@@ -8,7 +8,7 @@ description: "When the user wants to optimize post-signup onboarding, user activ
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `onboarding-cro`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/onboarding-cro/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/onboarding-cro/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

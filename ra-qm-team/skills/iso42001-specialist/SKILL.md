@@ -4,7 +4,7 @@ description: "ISO/IEC 42001:2023 AI Management System (AIMS) specialist for comp
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: ra-qm-team
   domain: ai-management-system-compliance
   updated: 2026-05-13

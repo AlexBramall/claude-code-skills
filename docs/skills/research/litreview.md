@@ -1,6 +1,6 @@
 ---
 title: "Litreview — Academic Literature Orientation — Agent Skill for Research Workflows"
-description: "Academic literature orientation skill that searches papers via Consensus, builds a strategic search plan using PICO (default) or SPIDER /. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Academic literature orientation skill that searches papers via Consensus, builds a strategic search plan using PICO (default) or SPIDER /. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Litreview — Academic Literature Orientation
@@ -8,7 +8,7 @@ description: "Academic literature orientation skill that searches papers via Con
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-magnify: Research</span>
 <span class="meta-badge">:material-identifier: `litreview`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -30,7 +30,7 @@ Inherited from the research-pack convention; locked verbatim per PR #657's cross
 - **Retry policy.** On failure → wait 3s → retry once → log. After 3 consecutive failures: stop, alert user, share what was collected.
 - **Plan-tier detection.** Parse first-search response for "Showing top 10" / "upgrade" → free tier (10/search). 20 returned → Pro (20/search). Calculate theoretical ceiling and surface at checkpoint so user can recalibrate.
 
-See [`references/search_budget_allocation.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) for the sequential-execution rationale + plan-tier signals.
+See [`references/search_budget_allocation.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) for the sequential-execution rationale + plan-tier signals.
 
 ## Error Handling
 
@@ -70,7 +70,7 @@ Each question carries explicit "why I'm asking". Stop condition: max 3 before Ph
 
 Forcing choice with default ("you pick"). The skill surfaces its own framework recommendation after the recon search so user can override. Use `scripts/framework_recommender.py` for the heuristic.
 
-See [`references/framework_selection.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/framework_selection.md) for PICO / SPIDER / Decomposition canon.
+See [`references/framework_selection.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/framework_selection.md) for PICO / SPIDER / Decomposition canon.
 
 ### Q3 (depends on Q1) — Tentative depth
 
@@ -153,7 +153,7 @@ Surface the **practical constraint**: detected plan tier + theoretical ceiling.
 
 ## Phase 3: Targeted Searches
 
-Sequential (1 query/sec), budget per depth tier. See [`references/search_budget_allocation.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) for full canon.
+Sequential (1 query/sec), budget per depth tier. See [`references/search_budget_allocation.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) for full canon.
 
 ### Quick scan (5 searches)
 - 5 sub-area searches (one per sub-area)
@@ -186,7 +186,7 @@ These feed the "Start Here" + "Key Research Groups" + "Bibliography" DOCX sectio
 
 ## Phase 4: DOCX Research Guide
 
-Generate via Node.js + `docx` library. 8 sections (see [`references/docx_8_sections.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/docx_8_sections.md) for full spec):
+Generate via Node.js + `docx` library. 8 sections (see [`references/docx_8_sections.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/docx_8_sections.md) for full spec):
 
 1. **Topic Overview** — single tight paragraph (4-6 sentences)
 2. **Start Here — Priority Reading Order** — 5-7 papers ordered: best recent review → foundational → 2-3 frontier → gap/controversy. Each: hyperlinked title + authors/year + 1-sentence contribution + 1-sentence "what to look for"
@@ -233,9 +233,9 @@ Plus:
 
 ## References
 
-- [`references/framework_selection.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/framework_selection.md) — PICO / SPIDER / Decomposition canon (7+ sources)
-- [`references/search_budget_allocation.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) — depth tiers + cross-search intelligence + sequential execution rationale (7+ sources)
-- [`references/docx_8_sections.md`](https://github.com/alirezarezvani/claude-skills/tree/main/research/litreview/skills/litreview/references/docx_8_sections.md) — research guide DOCX spec + technical requirements (7+ sources)
+- [`references/framework_selection.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/framework_selection.md) — PICO / SPIDER / Decomposition canon (7+ sources)
+- [`references/search_budget_allocation.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/search_budget_allocation.md) — depth tiers + cross-search intelligence + sequential execution rationale (7+ sources)
+- [`references/docx_8_sections.md`](https://github.com/alexbramall/claude-skills/tree/main/research/litreview/skills/litreview/references/docx_8_sections.md) — research guide DOCX spec + technical requirements (7+ sources)
 
 ## Anti-Patterns To Reject
 
@@ -252,5 +252,5 @@ Plus:
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/09-litreview-megaprompt.md`](https://github.com/alirezarezvani/claude-skills/tree/main/megaprompts/09-litreview-megaprompt.md)
+**Source spec:** [`megaprompts/09-litreview-megaprompt.md`](https://github.com/alexbramall/claude-skills/tree/main/megaprompts/09-litreview-megaprompt.md)
 **Build pattern:** Path B (direct conversion). Sibling of `pulse` (research-pack shape).

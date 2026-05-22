@@ -55,7 +55,7 @@ The scripts are pure Python stdlib — they run anywhere. Only the **schema load
 | Cursor (legacy) | `.cursorrules` |
 | Antigravity (Google) | `AGENTS.md` |
 | OpenCode / Pi | `AGENTS.md` |
-| Gemini CLI | `AGENTS.md` |
+ | `AGENTS.md` |
 
 `init_vault.py --tool all` installs all three. You can run multiple CLIs against the same vault.
 

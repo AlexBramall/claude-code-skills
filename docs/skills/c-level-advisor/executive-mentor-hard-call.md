@@ -1,6 +1,6 @@
 ---
 title: "/em:hard-call — Framework for Decisions With No Good Options — Agent Skill for Executives"
-description: "/em -hard-call — Framework for Decisions With No Good Options. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "/em -hard-call — Framework for Decisions With No Good Options. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /em:hard-call — Framework for Decisions With No Good Options
@@ -8,7 +8,7 @@ description: "/em -hard-call — Framework for Decisions With No Good Options. A
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `hard-call`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/hard-call/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

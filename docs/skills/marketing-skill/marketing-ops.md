@@ -1,6 +1,6 @@
 ---
 title: "Marketing Ops — Agent Skill for Marketing"
-description: "Central router for the marketing skill ecosystem. Use when unsure which marketing skill to use, when orchestrating a multi-skill campaign, or when. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Central router for the marketing skill ecosystem. Use when unsure which marketing skill to use, when orchestrating a multi-skill campaign, or when. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Marketing Ops
@@ -8,7 +8,7 @@ description: "Central router for the marketing skill ecosystem. Use when unsure 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `marketing-ops`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/marketing-ops/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/marketing-ops/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -53,7 +53,7 @@ User wants to assess their marketing → you run a cross-functional audit touchi
 | Trigger | Route to | NOT this |
 |---------|----------|----------|
 | "SEO audit," "technical SEO," "on-page SEO" | **seo-audit** | Not ai-seo (that's for AI search engines) |
-| "AI search," "ChatGPT visibility," "Perplexity," "AEO" | **ai-seo** | Not seo-audit (that's traditional SEO) |
+| "AI search," "AI visibility," "Perplexity," "AEO" | **ai-seo** | Not seo-audit (that's traditional SEO) |
 | "Schema markup," "structured data," "JSON-LD," "rich snippets" | **schema-markup** | |
 | "Site structure," "URL structure," "navigation," "sitemap" | **site-architecture** | |
 | "Programmatic SEO," "pages at scale," "template pages" | **programmatic-seo** | |

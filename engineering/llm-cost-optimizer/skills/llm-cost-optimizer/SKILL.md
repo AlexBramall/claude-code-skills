@@ -60,7 +60,7 @@ Sort by: feature × model × token count. Usually 2–3 endpoints drive the majo
 
 | Complexity | Characteristics | Right Model Tier |
 |---|---|---|
-| Simple | Classification, extraction, yes/no, short output | Small (Haiku, GPT-4o-mini, Gemini Flash) |
+| Simple | Classification, extraction, yes/no, short output | Small (Haiku, GPT-4o-mini) |
 | Medium | Summarization, structured output, moderate reasoning | Mid (Sonnet, GPT-4o) |
 | Complex | Multi-step reasoning, code gen, long context | Large (Opus, o3) |
 

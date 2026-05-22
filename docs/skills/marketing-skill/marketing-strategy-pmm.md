@@ -1,6 +1,6 @@
 ---
 title: "Marketing Strategy & PMM — Agent Skill for Marketing"
-description: "Product marketing skill for positioning, GTM strategy, competitive intelligence, and product launches. Use when the user asks about product. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Product marketing skill for positioning, GTM strategy, competitive intelligence, and product launches. Use when the user asks about product. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Marketing Strategy & PMM
@@ -8,7 +8,7 @@ description: "Product marketing skill for positioning, GTM strategy, competitive
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `marketing-strategy-pmm`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/marketing-strategy-pmm/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/marketing-strategy-pmm/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

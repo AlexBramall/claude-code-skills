@@ -1,6 +1,6 @@
 ---
 title: "COO Advisor — Agent Skill for Executives"
-description: "Operations leadership for scaling companies. Process design, OKR execution, operational cadence, and scaling playbooks. Use when designing. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Operations leadership for scaling companies. Process design, OKR execution, operational cadence, and scaling playbooks. Use when designing. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # COO Advisor
@@ -8,7 +8,7 @@ description: "Operations leadership for scaling companies. Process design, OKR e
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `coo-advisor`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/coo-advisor/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/coo-advisor/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

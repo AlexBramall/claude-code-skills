@@ -1,6 +1,6 @@
 ---
 title: "SEO Audit — Agent Skill for Marketing"
-description: "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions 'SEO audit,' 'technical SEO,' 'why am I. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions 'SEO audit,' 'technical SEO,' 'why am I. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # SEO Audit
@@ -8,7 +8,7 @@ description: "When the user wants to audit, review, or diagnose SEO issues on th
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `seo-audit`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/seo-audit/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/seo-audit/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -78,10 +78,10 @@ Same format as above
 
 ## References
 
-- [SEO Audit Reference](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/seo-audit-reference.md): Full audit framework, scoring, and remediation patterns
-- [Core Web Vitals Thresholds](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/cwv-thresholds.md): LCP/INP/CLS targets and triage rules
-- [E-E-A-T Framework](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/eeat-framework.md): Experience, Expertise, Authoritativeness, Trustworthiness checklist
-- [Schema Types](https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/schema-types.md): Structured data patterns by content type
+- [SEO Audit Reference](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/seo-audit-reference.md): Full audit framework, scoring, and remediation patterns
+- [Core Web Vitals Thresholds](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/cwv-thresholds.md): LCP/INP/CLS targets and triage rules
+- [E-E-A-T Framework](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/eeat-framework.md): Experience, Expertise, Authoritativeness, Trustworthiness checklist
+- [Schema Types](https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/seo-audit/references/schema-types.md): Structured data patterns by content type
 
 ---
 
@@ -116,7 +116,7 @@ Same format as above
 ## Related Skills
 
 - **programmatic-seo** — WHEN: user wants to build SEO pages at scale after the audit identifies keyword gaps. WHEN NOT: don't use for diagnosing existing issues; stay in seo-audit mode.
-- **ai-seo** — WHEN: user wants to optimize for AI answer engines (SGE, Perplexity, ChatGPT) in addition to traditional search. WHEN NOT: don't use for purely technical crawl/indexation issues.
+- **ai-seo** — WHEN: user wants to optimize for AI answer engines (SGE, Perplexity) in addition to traditional search. WHEN NOT: don't use for purely technical crawl/indexation issues.
 - **schema-markup** — WHEN: audit reveals missing structured data opportunities (FAQ, HowTo, Product, Review schemas). WHEN NOT: don't use as a standalone fix when core technical SEO is broken.
 - **site-architecture** — WHEN: audit uncovers poor internal linking, orphan pages, or crawl depth issues that need a structural redesign. WHEN NOT: don't involve when the audit scope is limited to on-page or content issues.
 - **content-strategy** — WHEN: audit reveals thin content, keyword gaps, or lack of topical authority requiring a content plan. WHEN NOT: don't use when the problem is purely technical (robots.txt, redirects, speed).

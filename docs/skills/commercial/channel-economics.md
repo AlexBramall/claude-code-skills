@@ -1,6 +1,6 @@
 ---
 title: "channel-economics — Claude Code Plugin & Agent Skill"
-description: "Use when reviewing or rebalancing direct vs. partner-led channel economics — computing fully-loaded cost-to-serve per channel, channel ROI with cash. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when reviewing or rebalancing direct vs. partner-led channel economics — computing fully-loaded cost-to-serve per channel, channel ROI with cash. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # channel-economics
@@ -8,7 +8,7 @@ description: "Use when reviewing or rebalancing direct vs. partner-led channel e
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-handshake-outline: Commercial</span>
 <span class="meta-badge">:material-identifier: `channel-economics`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commercial/skills/channel-economics/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commercial/skills/channel-economics/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

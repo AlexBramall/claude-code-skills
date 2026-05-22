@@ -1,6 +1,6 @@
 ---
 title: "Board Deck Builder — Agent Skill for Executives"
-description: "Assembles comprehensive board and investor update decks by pulling perspectives from all C-suite roles. Use when preparing board meetings, investor. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Assembles comprehensive board and investor update decks by pulling perspectives from all C-suite roles. Use when preparing board meetings, investor. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Board Deck Builder
@@ -8,7 +8,7 @@ description: "Assembles comprehensive board and investor update decks by pulling
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `board-deck-builder`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/board-deck-builder/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/board-deck-builder/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

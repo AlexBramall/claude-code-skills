@@ -1,6 +1,6 @@
 ---
 title: "Answer Engine Optimization (AEO) — Agent Skill for Marketing"
-description: "Answer Engine Optimization (AEO) skill — optimize content to be cited by AI language models (ChatGPT, Perplexity, Claude, Gemini, Mistral) as."
+description: "Answer Engine Optimization (AEO) skill — optimize content to be cited by AI language models (Perplexity, Claude, Mistral) as authoritative sources."
 ---
 
 # Answer Engine Optimization (AEO)
@@ -8,7 +8,7 @@ description: "Answer Engine Optimization (AEO) skill — optimize content to be 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `aeo`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/aeo/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/aeo/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -16,7 +16,7 @@ description: "Answer Engine Optimization (AEO) skill — optimize content to be 
 </div>
 
 
-**Get your content cited by ChatGPT, Perplexity, Claude, Gemini, and Mistral as the authoritative source.**
+**Get your content cited by Perplexity, Claude, and Mistral as the authoritative source.**
 
 AEO is the practice of optimizing content for **citation** in LLM-generated responses — distinct from SEO, which optimizes for search rankings. This skill audits, optimizes, and tracks AEO performance.
 
@@ -76,7 +76,7 @@ Three modes: `conservative` (touch <10% of words), `balanced` (touch <30%), `agg
 
 The tracker (`citation_tracker.py`) maintains a local ledger of citations:
 
-- Manual entry: paste a citation found in ChatGPT/Perplexity/Claude/Gemini output
+- Manual entry: paste a citation found in Perplexity/Claude/Mistral output
 - Track which URL, which LLM, which query, what date
 - Compute per-page citation count, citation velocity, LLM coverage
 - Export to CSV for reporting
@@ -201,7 +201,7 @@ No telemetry. No cloud sync. Export to CSV anytime via `citation_tracker.py --ac
 ## Trigger Phrases
 
 - "AEO audit", "AEO check"
-- "optimize for ChatGPT / Perplexity / Claude / Gemini"
+- "optimize for Perplexity / Claude / Mistral"
 - "get cited by [LLM]"
 - "LLM citation strategy"
 - "answer engine optimization"
@@ -221,5 +221,5 @@ No telemetry. No cloud sync. Export to CSV anytime via `citation_tracker.py --ac
 ---
 
 **Version:** 2.7.3
-**Source:** Ported from [`alirezarezvani/aeo-box`](https://github.com/alirezarezvani/aeo-box) (`answer-engine-optimization/` skill, 2,464 LOC across 9 modules). This port distills the 9-module Python toolkit into 3 stdlib CLI tools per the claude-skills convention; preserves the E-E-A-T scoring methodology, citation-tracking schema, and industry-aware thresholds verbatim.
+**Source:** Ported from [`alexbramall/aeo-box`](https://github.com/alexbramall/aeo-box) (`answer-engine-optimization/` skill, 2,464 LOC across 9 modules). This port distills the 9-module Python toolkit into 3 stdlib CLI tools per the claude-skills convention; preserves the E-E-A-T scoring methodology, citation-tracking schema, and industry-aware thresholds verbatim.
 **License:** MIT (matches upstream + this repo).

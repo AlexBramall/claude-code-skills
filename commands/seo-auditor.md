@@ -159,7 +159,7 @@ Based on the page's purpose and domain:
 
 | Page Type | Primary Keywords | Secondary Keywords |
 |-----------|-----------------|-------------------|
-| Homepage (docs/index.md) | "Claude Code Skills", "agent plugins" | "Codex skills", "Gemini CLI", "OpenClaw" |
+| Homepage (docs/index.md) | "Claude Code Skills", "agent plugins" | "Codex skills", "OpenClaw" |
 | Skill pages | Skill name + "Claude Code" | "agent skill", "Codex plugin", domain terms |
 | Agent pages | Agent name + "AI coding agent" | "Claude Code", "orchestrator" |
 | Command pages | Command name + "slash command" | "Claude Code", "AI coding" |

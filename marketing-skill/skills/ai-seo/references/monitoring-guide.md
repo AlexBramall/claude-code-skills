@@ -2,7 +2,7 @@
 
 How to track whether your content is getting cited by AI search engines — and what to do when citations change.
 
-The honest truth: AI citation monitoring is immature. There's no Google Search Console equivalent for Perplexity or ChatGPT. Most tracking is manual today. This guide covers what works now and what to watch for as tooling matures.
+The honest truth: AI citation monitoring is immature. There's no Google Search Console equivalent for Perplexity or other AI search platforms. Most tracking is manual today. This guide covers what works now and what to watch for as tooling matures.
 
 ---
 
@@ -73,33 +73,17 @@ Perplexity has no publisher dashboard. Manual testing is the only reliable metho
 
 ---
 
-### ChatGPT — Manual Testing Protocol
-
-**Requirements:** ChatGPT Plus (for web browsing) or ChatGPT with Search enabled.
-
-**Test protocol:**
-1. Start a new conversation (fresh context window)
-2. Enable browsing / search mode
-3. Ask your target query as a natural question
-4. Check citations in the response
-5. Click through to verify which pages are cited
-
-**Note:** ChatGPT citations vary by session. The same query may cite different sources on consecutive days. This is by design — treat it as probabilistic. Your goal is to appear in the citation set, not to appear every time.
-
-**What to test:**
-- Exact keyword queries ("best email marketing software")
-- Natural question queries ("what's the best email marketing software for small teams?")
-- Comparison queries ("mailchimp vs klaviyo")
-
-**Frequency:** Monthly (due to variability, weekly is too noisy to be useful).
-
----
-
 ### Microsoft Copilot — Manual Testing Protocol
 
 Access at copilot.microsoft.com or via Edge sidebar.
 
-Same protocol as ChatGPT. Look for source cards that appear with citations. Copilot integrates Bing's index, so if your Bing presence is strong, Copilot citations follow.
+**Test protocol:**
+1. Start a new conversation (fresh context window)
+2. Ask your target query as a natural question
+3. Check citations in the response
+4. Click through to verify which pages are cited
+
+Look for source cards that appear with citations. Copilot integrates Bing's index, so if your Bing presence is strong, Copilot citations follow.
 
 **Bing indexing check:** 
 - Submit sitemap to Bing Webmaster Tools
@@ -124,11 +108,11 @@ When AI answers queries, fewer users click through. Watch for:
 
 ### Direct Traffic Anomalies
 
-Some AI platforms (Claude, Gemini) show traffic as "direct" since users often copy/paste URLs rather than clicking. An increase in direct traffic to specific content pages (not your homepage) can signal AI-driven attention.
+Some AI platforms (Claude, Perplexity) show traffic as "direct" since users often copy/paste URLs rather than clicking. An increase in direct traffic to specific content pages (not your homepage) can signal AI-driven attention.
 
 ### Referral Traffic from AI Platforms
 
-Perplexity, ChatGPT, and Claude all send some referral traffic when users click cited sources. Set up in Google Analytics 4:
+Perplexity, and Claude all send some referral traffic when users click cited sources. Set up in Google Analytics 4:
 
 1. Create a custom dimension tracking referral source
 2. Filter for: `perplexity.ai`, `chat.openai.com`, `claude.ai`, `copilot.microsoft.com`

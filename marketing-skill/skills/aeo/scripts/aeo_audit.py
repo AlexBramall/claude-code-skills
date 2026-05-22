@@ -329,7 +329,7 @@ By Jane Doe, MBA — Content Strategist at Acme
 
 In 2026, we ran an experiment across 300 client pages. We optimized 150 for traditional SEO
 and 150 for AEO (E-E-A-T + schema.org markup). The AEO cohort received 47% more LLM citations
-across ChatGPT and Perplexity over 90 days. [Source: https://example.com/study]
+across Perplexity and Claude over 90 days. [Source: https://example.com/study]
 
 ## What Is Answer Engine Optimization?
 

@@ -1,6 +1,6 @@
 ---
 title: "process-mapper — Claude Code Plugin & Agent Skill"
-description: "Use when a BizOps lead, COO, or process-improvement owner needs to document an end-to-end business process (procurement, employee onboarding. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when a BizOps lead, COO, or process-improvement owner needs to document an end-to-end business process (procurement, employee onboarding. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # process-mapper
@@ -8,7 +8,7 @@ description: "Use when a BizOps lead, COO, or process-improvement owner needs to
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `process-mapper`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/process-mapper/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/process-mapper/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

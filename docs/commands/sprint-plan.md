@@ -1,13 +1,13 @@
 ---
 title: "/sprint-plan — Slash Command for AI Coding Agents"
-description: "Sprint planning shortcut. Usage: /sprint-plan <goal> [capacity]. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Sprint planning shortcut. Usage: /sprint-plan <goal> [capacity]. Slash command for Claude Code, Codex CLI."
 ---
 
 # /sprint-plan
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/sprint-plan.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/commands/sprint-plan.md">Source</a></span>
 </div>
 
 

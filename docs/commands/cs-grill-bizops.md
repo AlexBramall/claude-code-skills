@@ -1,13 +1,13 @@
 ---
 title: "/cs-grill-bizops — Slash Command for AI Coding Agents"
-description: "Matt Pocock-style docs-anchored grilling for a BizOps plan or design. Walks the user's plan against the BizOps canon (Lean, Theory of Constraints. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Matt Pocock-style docs-anchored grilling for a BizOps plan or design. Walks the user's plan against the BizOps canon (Lean, Theory of Constraints. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-grill-bizops
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/business-operations/commands/cs-grill-bizops.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/business-operations/commands/cs-grill-bizops.md">Source</a></span>
 </div>
 
 

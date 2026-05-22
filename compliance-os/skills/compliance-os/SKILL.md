@@ -4,7 +4,7 @@ description: "Compliance OS — meta-orchestrator that lets compliance teams CON
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: compliance-os
   domain: multi-framework-compliance-orchestration
   updated: 2026-05-13

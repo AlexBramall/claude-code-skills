@@ -1,13 +1,13 @@
 ---
 title: "/cs-capacity-plan — Slash Command for AI Coding Agents"
-description: "Model headcount + tooling capacity for ops teams (CX/Support/CS/BizOps/IT ops/Finance ops) using Erlang-C queueing math. Sizes the team around the. Slash command for Claude Code, Codex CLI, Gemini CLI."
+description: "Model headcount + tooling capacity for ops teams (CX/Support/CS/BizOps/IT ops/Finance ops) using Erlang-C queueing math. Sizes the team around the. Slash command for Claude Code, Codex CLI."
 ---
 
 # /cs-capacity-plan
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/2-claude-skills/tree/main/business-operations/commands/cs-capacity-plan.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/2-claude-skills/tree/main/business-operations/commands/cs-capacity-plan.md">Source</a></span>
 </div>
 
 

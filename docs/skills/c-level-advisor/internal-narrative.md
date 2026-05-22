@@ -1,6 +1,6 @@
 ---
 title: "Internal Narrative Builder — Agent Skill for Executives"
-description: "Build and maintain one coherent company story across all audiences — employees, investors, customers, candidates, and partners. Detects narrative. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Build and maintain one coherent company story across all audiences — employees, investors, customers, candidates, and partners. Detects narrative. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Internal Narrative Builder
@@ -8,7 +8,7 @@ description: "Build and maintain one coherent company story across all audiences
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `internal-narrative`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/internal-narrative/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/skills/internal-narrative/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

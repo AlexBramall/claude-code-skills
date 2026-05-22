@@ -1,6 +1,6 @@
 ---
 title: "Engineering Team Skills — Agent Skill & Codex Plugin"
-description: "23 engineering agent skills and plugins for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw, and 6 more tools. Architecture, frontend, backend, QA."
+description: "23 engineering agent skills and plugins for Claude Code, Codex, Cursor, OpenClaw, and 6 more tools. Architecture, frontend, backend, QA."
 ---
 
 # Engineering Team Skills
@@ -8,7 +8,7 @@ description: "23 engineering agent skills and plugins for Claude Code, Codex, Ge
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `engineering-team`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
@@ -27,7 +27,7 @@ description: "23 engineering agent skills and plugins for Claude Code, Codex, Ge
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/engineering-team
+npx agent-skills-cli add alexbramall/claude-skills/engineering-team
 ```
 
 ## Skills Overview

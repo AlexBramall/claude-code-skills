@@ -1,6 +1,6 @@
 ---
 title: "/ar:status — Experiment Dashboard — Agent Skill for Codex & OpenClaw"
-description: "Show experiment dashboard with results, active loops, and progress. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Show experiment dashboard with results, active loops, and progress. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /ar:status — Experiment Dashboard
@@ -8,7 +8,7 @@ description: "Show experiment dashboard with results, active loops, and progress
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-rocket-launch: Engineering - POWERFUL</span>
 <span class="meta-badge">:material-identifier: `status`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering/autoresearch-agent/skills/status/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering/autoresearch-agent/skills/status/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

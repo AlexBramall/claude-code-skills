@@ -1,6 +1,6 @@
 ---
 title: "capacity-planner — Claude Code Plugin & Agent Skill"
-description: "Use when an ops leader (Director of CX, Head of Support, VP Ops, Head of BizOps, Head of IT ops, Head of Finance ops) is sizing ops capacity. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Use when an ops leader (Director of CX, Head of Support, VP Ops, Head of BizOps, Head of IT ops, Head of Finance ops) is sizing ops capacity. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # capacity-planner
@@ -8,7 +8,7 @@ description: "Use when an ops leader (Director of CX, Head of Support, VP Ops, H
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-cog-outline: Business Operations</span>
 <span class="meta-badge">:material-identifier: `capacity-planner`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/business-operations/skills/capacity-planner/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/business-operations/skills/capacity-planner/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Site Architecture & Internal Linking — Agent Skill for Marketing"
-description: "When the user wants to audit, redesign, or plan their website's structure, URL hierarchy, navigation design, or internal linking strategy. Use when. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "When the user wants to audit, redesign, or plan their website's structure, URL hierarchy, navigation design, or internal linking strategy. Use when. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Site Architecture & Internal Linking
@@ -8,7 +8,7 @@ description: "When the user wants to audit, redesign, or plan their website's st
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-bullhorn-outline: Marketing</span>
 <span class="meta-badge">:material-identifier: `site-architecture`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/site-architecture/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/marketing-skill/skills/site-architecture/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

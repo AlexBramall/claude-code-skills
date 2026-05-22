@@ -4,7 +4,7 @@ description: "Central router for the marketing skill ecosystem. Use when unsure 
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: Alex Bramall
   category: marketing
   updated: 2026-03-06
 ---
@@ -48,7 +48,7 @@ User wants to assess their marketing → you run a cross-functional audit touchi
 | Trigger | Route to | NOT this |
 |---------|----------|----------|
 | "SEO audit," "technical SEO," "on-page SEO" | **seo-audit** | Not ai-seo (that's for AI search engines) |
-| "AI search," "ChatGPT visibility," "Perplexity," "AEO" | **ai-seo** | Not seo-audit (that's traditional SEO) |
+| "AI search," "AI visibility," "Perplexity," "AEO" | **ai-seo** | Not seo-audit (that's traditional SEO) |
 | "Schema markup," "structured data," "JSON-LD," "rich snippets" | **schema-markup** | |
 | "Site structure," "URL structure," "navigation," "sitemap" | **site-architecture** | |
 | "Programmatic SEO," "pages at scale," "template pages" | **programmatic-seo** | |

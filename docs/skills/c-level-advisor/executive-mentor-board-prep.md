@@ -1,6 +1,6 @@
 ---
 title: "/em:board-prep — Board Meeting Preparation — Agent Skill for Executives"
-description: "Board meeting preparation for the adversarial scenario, not the friendly one. Forces numbers-cold mastery, anticipates hard questions, builds a. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "Board meeting preparation for the adversarial scenario, not the friendly one. Forces numbers-cold mastery, anticipates hard questions, builds a. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # /em:board-prep — Board Meeting Preparation
@@ -8,7 +8,7 @@ description: "Board meeting preparation for the adversarial scenario, not the fr
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-account-tie: C-Level Advisory</span>
 <span class="meta-badge">:material-identifier: `board-prep`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>

@@ -1,6 +1,6 @@
 ---
 title: "Senior Architect — Agent Skill & Codex Plugin"
-description: "This skill should be used when the user asks to 'design system architecture', 'evaluate microservices vs monolith', 'create architecture diagrams'. Agent skill for Claude Code, Codex CLI, Gemini CLI, OpenClaw."
+description: "This skill should be used when the user asks to 'design system architecture', 'evaluate microservices vs monolith', 'create architecture diagrams'. Agent skill for Claude Code, Codex CLI, OpenClaw."
 ---
 
 # Senior Architect
@@ -8,7 +8,7 @@ description: "This skill should be used when the user asks to 'design system arc
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-code-braces: Engineering - Core</span>
 <span class="meta-badge">:material-identifier: `senior-architect`</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/senior-architect/SKILL.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/alexbramall/claude-skills/tree/main/engineering-team/skills/senior-architect/SKILL.md">Source</a></span>
 </div>
 
 <div class="install-banner" markdown>
